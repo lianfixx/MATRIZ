@@ -53,7 +53,7 @@ Privado: pide acceso a Emi o usa un conector de GitHub con su sesión.
 
 ### PRIVADO-IMPERIO (privado)
 
-https://github.com/lianfixx/PRIVADO-IMPERIO · último cambio: 26 nov 2026
+https://github.com/lianfixx/PRIVADO-IMPERIO · último cambio: 28 nov 2026
 
 Privado: pide acceso a Emi o usa un conector de GitHub con su sesión.
 

@@ -1,7 +1,7 @@
 ---
 tipo: "cerebro"
 repos: 6
-ultimo_cambio: 2026-11-26
+ultimo_cambio: 2026-11-28
 tags:
   - "cerebro"
 generado: "tools/generar.py · no editar a mano: se reescribe cada día"
@@ -20,7 +20,7 @@ Parte de la [[MATRIZ]].
 - [[cloudfare|cloudfare]] · público · 25 nov 2026
 - [[box-simular|box-simular]] · privado · 11 nov 2026
 - [[rea-ingenieria-inversa|rea-ingenieria-inversa]] · privado · 11 nov 2026
-- [[PRIVADO-IMPERIO|PRIVADO-IMPERIO]] · privado · 26 nov 2026
+- [[PRIVADO-IMPERIO|PRIVADO-IMPERIO]] · privado · 28 nov 2026
 
 ## Tareas programadas
 

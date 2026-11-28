@@ -59,10 +59,10 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Contenido y video | 8 | 17 | 64 | 0 | 0 | 0 |
 | Estudio | 2 | 1 | 1 | 3 | 0 | 0 |
 | Productos | 2 | 1 | 0 | 3 | 0 | 0 |
-| Herramientas | 6 | 10 | 6 | 2 | 0 | 0 |
+| Herramientas | 6 | 11 | 6 | 0 | 0 | 0 |
 | Sitios web | 3 | 3 | 0 | 3 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Emi 590, Claude 446, ChatGPT · Codex 39, GitHub Actions 31.
+Quién trabajó en los últimos 60 días (commits): Emi 590, Claude 447, ChatGPT · Codex 39, GitHub Actions 31.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 dic 2026; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -243,7 +243,7 @@ Piezas que sirven a todos los cerebros: estilo de Emi, selector de modelo, entor
   - Último: 25 nov 2026 · Control automático entre IA (registro y secretos) · claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)
 - **box-simular** (privado) · https://github.com/lianfixx/box-simular · último cambio 11 nov 2026
 - **rea-ingenieria-inversa** (privado) · https://github.com/lianfixx/rea-ingenieria-inversa · último cambio 11 nov 2026
-- **PRIVADO-IMPERIO** (privado) · https://github.com/lianfixx/PRIVADO-IMPERIO · último cambio 26 nov 2026
+- **PRIVADO-IMPERIO** (privado) · https://github.com/lianfixx/PRIVADO-IMPERIO · último cambio 28 nov 2026
 
 ### Tareas programadas
 
