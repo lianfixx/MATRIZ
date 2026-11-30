@@ -4,9 +4,9 @@ cerebro: "Sitios web"
 visibilidad: "público"
 ultimo_cambio: 2026-11-30
 skills: 0
-commits_8_semanas: 32
+commits_8_semanas: 34
 ultimo_agente: "Claude Code (claude-opus-5-5)"
-pendiente: "confirmar con Emi el alcance de «sin contrato»."
+pendiente: "domicilio completo (pregunta 28 del cuestionario) y correo."
 github: "https://github.com/lianfixx/vicente-diablo"
 tags:
   - "repo"
@@ -24,12 +24,12 @@ Sitio público: https://vicente-diablo.emilianomilla.chatgpt.site
 
 ## Últimos registros
 
+- 30 nov 2026 · Responsable del sitio: Vicente García Torres · Agente: Claude Code (claude-opus-5-5)
+- 30 nov 2026 · Publicación automática en Cloudflare Pages · Agente: Claude Code (claude-opus-5-5)
 - 30 nov 2026 · Contrato opcional en las condiciones de contratación · Agente: Claude Code (claude-opus-5-5)
 - 30 nov 2026 · Sitio reconstruido desde cero, textos legales y cuestionario · Agente: Claude Code (claude-opus-5-5)
 - 30 nov 2026 · Retira caché de Python subida por error · Agente: Claude Code (claude-opus-5-5)
-- 30 nov 2026 · Integración de main y actualización de la auditoría · Agente: Claude Code (claude-opus-5-5)
-- 25 nov 2026 · Control automático entre IA (registro y secretos) · Agente: claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)
 
 ## Pendiente más reciente
 
-confirmar con Emi el alcance de «sin contrato».
+domicilio completo (pregunta 28 del cuestionario) y correo.

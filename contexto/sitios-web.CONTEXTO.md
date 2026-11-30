@@ -41,5 +41,5 @@ https://github.com/lianfixx/vicente-diablo · último cambio: 30 nov 2026
 
 Sitio público: https://vicente-diablo.emilianomilla.chatgpt.site
 
-Último registro: 30 nov 2026 · Contrato opcional en las condiciones de contratación · Agente: Claude Code (claude-opus-5-5)
-Pendiente: confirmar con Emi el alcance de «sin contrato».
+Último registro: 30 nov 2026 · Responsable del sitio: Vicente García Torres · Agente: Claude Code (claude-opus-5-5)
+Pendiente: domicilio completo (pregunta 28 del cuestionario) y correo.

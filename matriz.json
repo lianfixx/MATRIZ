@@ -1947,6 +1947,18 @@
           "registro": [
             {
               "fecha": "2026-11-30",
+              "titulo": "Responsable del sitio: Vicente García Torres",
+              "agente": "Claude Code (claude-opus-5-5)",
+              "pendiente": "domicilio completo (pregunta 28 del cuestionario) y correo."
+            },
+            {
+              "fecha": "2026-11-30",
+              "titulo": "Publicación automática en Cloudflare Pages",
+              "agente": "Claude Code (claude-opus-5-5)",
+              "pendiente": "Emi agrega el secreto `CLOUDFLARE_API_TOKEN` en GitHub; luego se lanza el flujo y se verifica https://vicente-diablo.pages.dev."
+            },
+            {
+              "fecha": "2026-11-30",
               "titulo": "Contrato opcional en las condiciones de contratación",
               "agente": "Claude Code (claude-opus-5-5)",
               "pendiente": "confirmar con Emi el alcance de «sin contrato»."
@@ -1980,18 +1992,6 @@
               "titulo": "Auditoría de fondo, copia fiel del sitio publicado y correcciones",
               "agente": "Claude Code",
               "pendiente": "obtener la fuente editable de la plataforma de origen; decidir si la reconstrucción simplificada de la raíz se conserva o se retira; instalar las piezas comunes del protocolo; datos del prestador y de Vicente antes de habilitar solicitudes o cobros. Detalle en `docs/AUDITORIA-2026-11-18.md`."
-            },
-            {
-              "fecha": "2026-11-12",
-              "titulo": "README actualizado",
-              "agente": "ChatGPT (GPT-6)",
-              "pendiente": "validar en navegador y completar recuperación de activos originales."
-            },
-            {
-              "fecha": "2026-11-12",
-              "titulo": "Documentos legales públicos y navegación local",
-              "agente": "ChatGPT (GPT-6)",
-              "pendiente": "confirmar identidad/domicilio/contacto del prestador antes de habilitar solicitudes o cobros; mantener pagos deshabilitados."
             }
           ],
           "actividad": {
@@ -2013,10 +2013,10 @@
               27,
               1,
               1,
-              3
+              5
             ],
             "actores_60d": {
-              "Claude": 5,
+              "Claude": 7,
               "Emi": 27
             }
           }
@@ -2417,9 +2417,9 @@
           65,
           1,
           3,
-          3
+          5
         ],
-        "esta_semana": 3,
+        "esta_semana": 5,
         "semana_pasada": 3,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2446,11 +2446,11 @@
       255,
       91,
       95,
-      8
+      10
     ],
     "actores_60d": {
       "Emi": 590,
-      "Claude": 458,
+      "Claude": 460,
       "ChatGPT · Codex": 39,
       "GitHub Actions": 32
     },
