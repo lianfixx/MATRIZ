@@ -1,7 +1,7 @@
 ---
 tipo: "cerebro"
 repos: 6
-ultimo_cambio: 2026-11-28
+ultimo_cambio: 2026-11-29
 tags:
   - "cerebro"
 generado: "tools/generar.py · no editar a mano: se reescribe cada día"
@@ -16,7 +16,7 @@ Parte de la [[MATRIZ]].
 ## Repositorios
 
 - [[estilo-emi|estilo-emi]] · privado · 12 nov 2026
-- [[selector-modelos|selector-modelos]] · privado · 23 nov 2026
+- [[selector-modelos|selector-modelos]] · privado · 29 nov 2026
 - [[cloudfare|cloudfare]] · público · 25 nov 2026
 - [[box-simular|box-simular]] · privado · 11 nov 2026
 - [[rea-ingenieria-inversa|rea-ingenieria-inversa]] · privado · 11 nov 2026
