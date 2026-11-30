@@ -4,7 +4,7 @@ cerebro: "Castorena"
 visibilidad: "público"
 ultimo_cambio: 2026-11-26
 skills: 1
-commits_8_semanas: 90
+commits_8_semanas: 86
 ultimo_agente: "Claude Code (sesión de la guardia del lector por API, claude-fable-5-2)"
 pendiente: "la skill instalada en la cuenta de Claude de Emi sigue en la 1.2.1 (solo afecta al uso en chat; las tareas programadas leen este repositorio): se le entrega el ZIP de `scripts/empaquetar_skill.sh` para que la guarde."
 github: "https://github.com/lianfixx/dof-juridico-monitor"
