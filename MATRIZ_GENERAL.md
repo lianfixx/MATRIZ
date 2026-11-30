@@ -60,9 +60,9 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Estudio | 2 | 0 | 1 | 5 | 0 | 0 |
 | Productos | 2 | 0 | 1 | 5 | 0 | 0 |
 | Herramientas | 6 | 1 | 12 | 0 | 0 | 0 |
-| Sitios web | 3 | 5 | 3 | 0 | 0 | 0 |
+| Sitios web | 3 | 6 | 3 | 0 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Emi 590, Claude 461, ChatGPT · Codex 39, GitHub Actions 32.
+Quién trabajó en los últimos 60 días (commits): Emi 590, Claude 462, ChatGPT · Codex 39, GitHub Actions 32.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 dic 2026; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -270,8 +270,8 @@ Sitios web de Emi ya publicados que se recuperan y mantienen: su página persona
   - Último: 25 nov 2026 · Control automático entre IA (registro y secretos) · claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)
 - **vicente-diablo** (público) · https://github.com/lianfixx/vicente-diablo · último cambio 30 nov 2026
   - Sitio público: https://vicente-diablo.emilianomilla.chatgpt.site
-  - Último: 30 nov 2026 · Responsable del sitio: Vicente García Torres · Claude Code (claude-opus-5-5)
-  - Pendiente: domicilio completo (pregunta 28 del cuestionario) y correo.
+  - Último: 30 nov 2026 · Sitio publicado en Cloudflare Pages · Claude Code (claude-opus-5-5)
+  - Pendiente: crear a mano la llave «Cloudflare Pages: Edit» y guardarla como secreto `CLOUDFLARE_API_TOKEN` en GitHub para publicar solo; correo del responsable; domicilio completo; enlaces de Stripe; dominio definitivo.
 
 ## Cómo se mantiene sola
 

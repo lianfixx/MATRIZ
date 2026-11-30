@@ -41,5 +41,5 @@ https://github.com/lianfixx/vicente-diablo · último cambio: 30 nov 2026
 
 Sitio público: https://vicente-diablo.emilianomilla.chatgpt.site
 
-Último registro: 30 nov 2026 · Responsable del sitio: Vicente García Torres · Agente: Claude Code (claude-opus-5-5)
-Pendiente: domicilio completo (pregunta 28 del cuestionario) y correo.
+Último registro: 30 nov 2026 · Sitio publicado en Cloudflare Pages · Agente: Claude Code (claude-opus-5-5)
+Pendiente: crear a mano la llave «Cloudflare Pages: Edit» y guardarla como secreto `CLOUDFLARE_API_TOKEN` en GitHub para publicar solo; correo del responsable; domicilio completo; enlaces de Stripe; dominio definitivo.

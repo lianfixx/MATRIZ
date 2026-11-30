@@ -23,14 +23,14 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 | [[Estudio]] | 2 | 0 commits | 5 días | 0 | Maestría en Alta Dirección y pizarras de estudio. |
 | [[Productos]] | 2 | 0 commits | 5 días | 0 | Productos propios de Emi: PANEL FIRMA (gestión jurídica) y Mes (finanzas personales). |
 | [[Herramientas]] | 6 | 1 commits | 0 días | 0 | Piezas que sirven a todos los cerebros: estilo de Emi, selector de modelo, entorno de Cloudflare, computadora virtual (Simular Box), ingeniería inversa y biblioteca de templates web de Imperio (PRIVADO-IMPERIO). |
-| [[Sitios web]] | 3 | 5 commits | 0 días | 0 | Sitios web de Emi ya publicados que se recuperan y mantienen: su página personal (emilianomilla.site), Sistemas Digitales y Vicente Diablo (música en vivo). |
+| [[Sitios web]] | 3 | 6 commits | 0 días | 0 | Sitios web de Emi ya publicados que se recuperan y mantienen: su página personal (emilianomilla.site), Sistemas Digitales y Vicente Diablo (música en vivo). |
 
 ## Lo último que se hizo
 
 - 30 nov 2026 · **Cerebro-Castorena-** · Cierre diario programado: sin cambios · Agente: Claude Code (ejecución programada)
+- 30 nov 2026 · **vicente-diablo** · Sitio publicado en Cloudflare Pages · Agente: Claude Code (claude-opus-5-5)
 - 30 nov 2026 · **vicente-diablo** · Responsable del sitio: Vicente García Torres · Agente: Claude Code (claude-opus-5-5)
 - 30 nov 2026 · **vicente-diablo** · Publicación automática en Cloudflare Pages · Agente: Claude Code (claude-opus-5-5)
-- 30 nov 2026 · **vicente-diablo** · Contrato opcional en las condiciones de contratación · Agente: Claude Code (claude-opus-5-5)
 - 28 nov 2026 · **Cerebro-Castorena-** · Cierre diario programado: sin cambios · Agente: Claude Code (ejecución programada)
 - 27 nov 2026 · **Cerebro-Castorena-** · Cierre diario programado: sin cambios · Agente: Claude Code (ejecución programada)
 - 26 nov 2026 · **dof-juridico-monitor** · Skill 1.6.1 · auditoría de la escala de relevancia · Agente: Claude Code (sesión de la guardia del lector por API, claude-fable-5-2)
