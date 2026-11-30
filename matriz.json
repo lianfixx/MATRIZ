@@ -1617,7 +1617,7 @@
           "url": "https://github.com/lianfixx/cloudfare",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-11-25",
+          "ultimo_cambio": "2026-11-30",
           "resumen": "Entorno para que Claude Code, Codex y Muse trabajen con Cloudflare a través del CLI oficial cf. Solo la conexión, las reglas y el registro; no incluye proyectos.",
           "skills": [],
           "protocolo": "1.1.0",
@@ -1648,10 +1648,10 @@
               20,
               2,
               2,
-              0
+              1
             ],
             "actores_60d": {
-              "Claude": 21,
+              "Claude": 22,
               "Emi": 3
             }
           }
@@ -2398,11 +2398,11 @@
           33,
           6,
           12,
-          0
+          1
         ],
-        "esta_semana": 0,
+        "esta_semana": 1,
         "semana_pasada": 12,
-        "dias_sin_movimiento": 1,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2446,11 +2446,11 @@
       255,
       90,
       95,
-      4
+      5
     ],
     "actores_60d": {
       "Emi": 590,
-      "Claude": 453,
+      "Claude": 454,
       "ChatGPT · Codex": 39,
       "GitHub Actions": 32
     },
