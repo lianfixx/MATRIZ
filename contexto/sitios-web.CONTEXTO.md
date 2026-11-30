@@ -37,8 +37,9 @@ Sitio público: https://emiliano-milla.emilianomilla.chatgpt.site
 
 ### vicente-diablo (público)
 
-https://github.com/lianfixx/vicente-diablo · último cambio: 25 nov 2026
+https://github.com/lianfixx/vicente-diablo · último cambio: 30 nov 2026
 
 Sitio público: https://vicente-diablo.emilianomilla.chatgpt.site
 
-Último registro: 25 nov 2026 · Control automático entre IA (registro y secretos) · Agente: claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)
+Último registro: 30 nov 2026 · Contrato opcional en las condiciones de contratación · Agente: Claude Code (claude-opus-5-5)
+Pendiente: confirmar con Emi el alcance de «sin contrato».

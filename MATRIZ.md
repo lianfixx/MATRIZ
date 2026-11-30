@@ -23,20 +23,20 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 | [[Estudio]] | 2 | 0 commits | 5 días | 0 | Maestría en Alta Dirección y pizarras de estudio. |
 | [[Productos]] | 2 | 0 commits | 5 días | 0 | Productos propios de Emi: PANEL FIRMA (gestión jurídica) y Mes (finanzas personales). |
 | [[Herramientas]] | 6 | 1 commits | 0 días | 0 | Piezas que sirven a todos los cerebros: estilo de Emi, selector de modelo, entorno de Cloudflare, computadora virtual (Simular Box), ingeniería inversa y biblioteca de templates web de Imperio (PRIVADO-IMPERIO). |
-| [[Sitios web]] | 3 | 0 commits | 5 días | 0 | Sitios web de Emi ya publicados que se recuperan y mantienen: su página personal (emilianomilla.site), Sistemas Digitales y Vicente Diablo (música en vivo). |
+| [[Sitios web]] | 3 | 3 commits | 0 días | 0 | Sitios web de Emi ya publicados que se recuperan y mantienen: su página personal (emilianomilla.site), Sistemas Digitales y Vicente Diablo (música en vivo). |
 
 ## Lo último que se hizo
 
 - 30 nov 2026 · **Cerebro-Castorena-** · Cierre diario programado: sin cambios · Agente: Claude Code (ejecución programada)
+- 30 nov 2026 · **vicente-diablo** · Contrato opcional en las condiciones de contratación · Agente: Claude Code (claude-opus-5-5)
+- 30 nov 2026 · **vicente-diablo** · Sitio reconstruido desde cero, textos legales y cuestionario · Agente: Claude Code (claude-opus-5-5)
+- 30 nov 2026 · **vicente-diablo** · Retira caché de Python subida por error · Agente: Claude Code (claude-opus-5-5)
 - 28 nov 2026 · **Cerebro-Castorena-** · Cierre diario programado: sin cambios · Agente: Claude Code (ejecución programada)
 - 27 nov 2026 · **Cerebro-Castorena-** · Cierre diario programado: sin cambios · Agente: Claude Code (ejecución programada)
 - 26 nov 2026 · **dof-juridico-monitor** · Skill 1.6.1 · auditoría de la escala de relevancia · Agente: Claude Code (sesión de la guardia del lector por API, claude-fable-5-2)
 - 26 nov 2026 · **dof-juridico-monitor** · Skill 1.6.0 · escala de relevancia común, con lo político, social y de Presidencia · Agente: Claude Code (sesión de la guardia del lector por API, claude-opus-5-5)
 - 25 nov 2026 · **dof-juridico-monitor** · Seguridad · acciones de GitHub fijadas a su versión exacta · Agente: claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)
 - 25 nov 2026 · **VIDEOS-IA-SKILL-MILLA** · Versión para página web e informe de entrega (Vox Studio 0.15.0, Editor Studio 0.3.0, MILLA Video Studio 1.2.0) · Agente: Claude Code (sesión en la nube; modelo Claude Opus 5.5)
-- 25 nov 2026 · **VIDEOS-IA-SKILL-MILLA** · Decisiones de Emi sobre el lenguaje de cámara y paquetes en la app · Agente: Claude (claude.ai, panel de Claude in Chrome; modelo Claude Opus 5.5)
-- 25 nov 2026 · **VIDEOS-IA-SKILL-MILLA** · Lenguaje de cámara para prompts de imagen y de video generado (Editor Studio 0.2.2, Vox Studio 0.14.1, MILLA Video Studio 1.1.2) · Agente: Claude (claude.ai, panel de Claude in Chrome; modelo Claude Opus 5.5)
-- 25 nov 2026 · **HISTORIAS-** · Control automático entre IA (registro y secretos) · Agente: claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)
 
 ## Repositorios nuevos por clasificar
 
