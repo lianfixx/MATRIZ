@@ -2,9 +2,9 @@
 tipo: "repo"
 cerebro: "Herramientas"
 visibilidad: "público"
-ultimo_cambio: 2026-11-30
+ultimo_cambio: 2026-12-01
 skills: 0
-commits_8_semanas: 25
+commits_8_semanas: 26
 ultimo_agente: "claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)"
 github: "https://github.com/lianfixx/cloudfare"
 tags:
@@ -15,7 +15,7 @@ generado: "tools/generar.py · no editar a mano: se reescribe cada día"
 
 # cloudfare
 
-Cerebro: [[Herramientas]] · público · último cambio: 30 nov 2026
+Cerebro: [[Herramientas]] · público · último cambio: 1 dic 2026
 
 [Abrir en GitHub](https://github.com/lianfixx/cloudfare)
 
