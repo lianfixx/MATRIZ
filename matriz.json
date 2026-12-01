@@ -1,5 +1,5 @@
 {
-  "actualizada": "2026-11-30",
+  "actualizada": "2026-12-01",
   "propietario": "lianfixx",
   "panel": "https://matriz.milla-abogados.workers.dev",
   "cerebros": [
@@ -2288,7 +2288,7 @@
         ],
         "esta_semana": 6,
         "semana_pasada": 60,
-        "dias_sin_movimiento": -1,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 2,
@@ -2307,7 +2307,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 0,
-        "dias_sin_movimiento": 26,
+        "dias_sin_movimiento": 27,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2326,7 +2326,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 0,
-        "dias_sin_movimiento": 26,
+        "dias_sin_movimiento": 27,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2345,7 +2345,7 @@
         ],
         "esta_semana": 1,
         "semana_pasada": 18,
-        "dias_sin_movimiento": -1,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 5,
@@ -2364,7 +2364,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 1,
-        "dias_sin_movimiento": 5,
+        "dias_sin_movimiento": 6,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2383,7 +2383,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 1,
-        "dias_sin_movimiento": 5,
+        "dias_sin_movimiento": 6,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2402,7 +2402,7 @@
         ],
         "esta_semana": 2,
         "semana_pasada": 12,
-        "dias_sin_movimiento": -1,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2421,7 +2421,7 @@
         ],
         "esta_semana": 6,
         "semana_pasada": 3,
-        "dias_sin_movimiento": 0,
+        "dias_sin_movimiento": 1,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 1,
@@ -2459,36 +2459,36 @@
         "nombre": "Renovación de la conexión Claude–box",
         "fecha": "2026-12-07",
         "nota": "Intento automático mensual; si Google pide verificación, Emi la aprueba en el iPhone.",
-        "dias": 7
+        "dias": 6
       },
       {
         "nombre": "Token de GitHub «MATRIZ lectura»",
         "fecha": "2027-02-09",
         "nota": "Regenerarlo y guardarlo en el secreto MATRIZ_TOKEN.",
-        "dias": 71
+        "dias": 70
       },
       {
         "nombre": "Token de GitHub «MATRIZ escritura» (edición desde el panel)",
         "fecha": "2027-11-12",
         "nota": "Solo lianfixx/MATRIZ, Contents lectura y escritura. Regenerarlo y guardarlo en el secreto MATRIZ_ESCRITURA; si vence, el panel se ve pero no edita.",
-        "dias": 347
+        "dias": 346
       },
       {
         "nombre": "Llave de GitHub «Matriz administración (Claude)»",
         "fecha": "2027-11-12",
         "nota": "En la computadora virtual (~/.config/matriz/github-admin). Secretos, variables y workflows de los repositorios de Emi; no lee código. Regenerarla en GitHub con los mismos permisos.",
-        "dias": 347
+        "dias": 346
       },
       {
         "nombre": "Llave de Cloudflare «Matriz administración (Claude)»",
         "fecha": "2027-11-12",
         "nota": "En la computadora virtual (~/.config/matriz/cloudflare-admin). Solo «Tokens de API: Editar». Regenerarla con la plantilla «Crear tokens adicionales».",
-        "dias": 347
+        "dias": 346
       }
     ]
   },
   "guardian": {
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "puntaje": 41,
     "veredicto": "En riesgo",
     "chequeos": {
@@ -2552,7 +2552,7 @@
         "conteo": {
           "critico": 43,
           "alto": 66,
-          "bajo": 29
+          "bajo": 35
         },
         "por_que": "Expedientes, CURP, RFC, teléfonos o nombres de clientes en un repositorio público violan el secreto profesional y la protección de datos personales, aunque sea en un archivo viejo.",
         "como": "Saca el dato del archivo (o vuelve privado el repositorio) y agrega el nombre del cliente al secreto MATRIZ_RESERVADOS. Si estuvo en el historial de un repositorio público, considéralo visto."
@@ -2597,6 +2597,10 @@
       },
       {
         "fecha": "2026-11-30",
+        "puntaje": 41
+      },
+      {
+        "fecha": "2026-12-01",
         "puntaje": 41
       }
     ]
