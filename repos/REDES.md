@@ -2,9 +2,9 @@
 tipo: "repo"
 cerebro: "Contenido y video"
 visibilidad: "público"
-ultimo_cambio: 2026-11-29
+ultimo_cambio: 2026-12-01
 skills: 1
-commits_8_semanas: 82
+commits_8_semanas: 83
 ultimo_agente: "claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)"
 github: "https://github.com/lianfixx/REDES"
 tags:
@@ -15,7 +15,7 @@ generado: "tools/generar.py · no editar a mano: se reescribe cada día"
 
 # REDES
 
-Cerebro: [[Contenido y video]] · público · último cambio: 29 nov 2026
+Cerebro: [[Contenido y video]] · público · último cambio: 1 dic 2026
 
 [Abrir en GitHub](https://github.com/lianfixx/REDES)
 
