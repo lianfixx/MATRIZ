@@ -25,6 +25,12 @@
           "registro": [
             {
               "fecha": "2026-12-02",
+              "titulo": "TFCA: fuentes de la auditoría SISE",
+              "agente": "Claude (Opus 5.5), sesión con Emi.",
+              "pendiente": "DT del [expediente]; liquidación vigente del [expediente]."
+            },
+            {
+              "fecha": "2026-12-02",
               "titulo": "Corrección: fecha de auditoría del 02/12 en ESTADO.json",
               "agente": "Claude (Opus 5.5), sesión con Emi",
               "pendiente": ""
@@ -64,12 +70,6 @@
               "titulo": "Cierre diario programado (18:45): sin cambios de tabla",
               "agente": "Claude Code (ejecución programada)",
               "pendiente": "Emi sube INDEP v25 y Concentrado 19013131d8dd a Drive, Escritorio e iCloud."
-            },
-            {
-              "fecha": "2026-11-30",
-              "titulo": "Cierre diario programado: sin cambios",
-              "agente": "Claude Code (ejecución programada)",
-              "pendiente": "Emi sube INDEP v25 y Concentrado 19013131d8dd a Drive, Escritorio e iCloud."
             }
           ],
           "actividad": {
@@ -91,10 +91,10 @@
               14,
               10,
               14,
-              9
+              10
             ],
             "actores_60d": {
-              "Claude": 55,
+              "Claude": 56,
               "Emi": 6,
               "ChatGPT · Codex": 1
             }
@@ -129,10 +129,10 @@
               12,
               9,
               22,
-              25
+              26
             ],
             "actores_60d": {
-              "Claude": 90,
+              "Claude": 91,
               "Emi": 376,
               "ChatGPT · Codex": 30
             }
@@ -2284,14 +2284,14 @@
           29,
           19,
           60,
-          39
+          41
         ],
-        "esta_semana": 39,
+        "esta_semana": 41,
         "semana_pasada": 60,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
-        "pendientes_de_repos": 0,
+        "pendientes_de_repos": 1,
         "tareas_falladas": 0
       },
       "milla-abogados": {
@@ -2446,11 +2446,11 @@
       255,
       91,
       95,
-      49
+      51
     ],
     "actores_60d": {
       "Emi": 561,
-      "Claude": 497,
+      "Claude": 499,
       "ChatGPT · Codex": 39,
       "GitHub Actions": 34
     },
