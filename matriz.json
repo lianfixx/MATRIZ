@@ -241,6 +241,12 @@
           "registro": [
             {
               "fecha": "2026-12-01",
+              "titulo": "Paquete · la tabla del Word sin cuadrícula, como en el PDF",
+              "agente": "Claude Code (sesión de chat de Emi, claude-opus-5-5)",
+              "pendiente": "ninguno. Reporte y guía del 01/12 reenviados a Emi."
+            },
+            {
+              "fecha": "2026-12-01",
               "titulo": "Paquete · el Word se ve igual que el PDF",
               "agente": "Claude Code (sesión de chat de Emi, claude-opus-5-5)",
               "pendiente": "ninguno. A Emi se le entregaron el reporte y la guía del 01/12 corregidos."
@@ -280,12 +286,6 @@
               "titulo": "causa real del relevo NINGUNO: el acceso viene de los repositorios de cada tarea",
               "agente": "claude.ai (sesión en la nube, claude-fable-5-2)",
               "pendiente": "primera noche con relevo real, miércoles 25/11."
-            },
-            {
-              "fecha": "2026-11-24",
-              "titulo": "la síntesis del lector por API ya no afirma ausencias que solo valen para un grupo",
-              "agente": "Claude Code (ejecución programada)",
-              "pendiente": "el preliminar ya publicado de la entrega 2026-11-24 conserva esas frases; la sesión de cierre no debe apoyarse en ellas. La comprobación real es la síntesis de la próxima corrida del lector."
             }
           ],
           "actividad": {
@@ -307,10 +307,10 @@
               3,
               0,
               24,
-              1
+              2
             ],
             "actores_60d": {
-              "Claude": 37,
+              "Claude": 38,
               "ChatGPT · Codex": 1,
               "Emi": 53
             }
@@ -2284,9 +2284,9 @@
           29,
           19,
           60,
-          12
+          13
         ],
-        "esta_semana": 12,
+        "esta_semana": 13,
         "semana_pasada": 60,
         "dias_sin_movimiento": -1,
         "pendientes_abiertos": 0,
@@ -2446,11 +2446,11 @@
       255,
       91,
       95,
-      21
+      22
     ],
     "actores_60d": {
       "Emi": 561,
-      "Claude": 470,
+      "Claude": 471,
       "ChatGPT · Codex": 39,
       "GitHub Actions": 33
     },
