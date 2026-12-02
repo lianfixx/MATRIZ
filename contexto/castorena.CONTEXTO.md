@@ -21,14 +21,14 @@ Soy Emi (Yohualli Emiliano García Milla). Este es el cerebro «Castorena» de m
 
 ### Cerebro-Castorena- (público)
 
-https://github.com/lianfixx/Cerebro-Castorena- · último cambio: 1 dic 2026
+https://github.com/lianfixx/Cerebro-Castorena- · último cambio: 2 dic 2026
 
 Matriz documental de Emi para Castorena Abogados. Aquí están las cinco tablas de referencia, las versiones recuperadas, las reglas de trabajo y los pendientes.
 
 Skills: `matriz-castorena`
 
-Último registro: 1 dic 2026 · Tabla TFCA: versión de trabajo del 01/12 registrada como pendiente (sin copia en este repositorio) · Agente: Claude (Fable 5.2), sesión de chat con Emi del 01/12/2026
-Pendiente: decisión de Emi (publicar aquí la copia y hacerla vigente, o dejarla solo en privado); Escritorio e iCloud. Corrección del mismo día: el cierre de las 18:45 del 01/12 había quedado rotulado con la fecha del 02/12 (fecha UTC); se renombró a `cierres/2026-12-01_1845.json` y se corrigieron su fecha, `ESTADO.json`, `SINCRONIZACION.json` y el título de su entrada, sin tocar su contenido. Con eso la auditoría de hashes vuelve a pasar y el cierre de mañana no choca de nombre. Falta que la tarea del cierre tome la fecha de Ciudad de México.
+Último registro: 1 dic 2026 · Tabla TFCA 4cbae1e5e265 publicada y vigente, con su documento maestro (instrucción expresa de Emi) · Agente: Claude (Fable 5.2), sesión de chat con Emi del 01/12/2026
+Pendiente: en Drive, Escritorio e iCloud mover la anterior a Anteriores y dejar la nueva con el nombre fijo.
 
 ### INDEP (privado)
 

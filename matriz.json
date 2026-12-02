@@ -13,7 +13,7 @@
           "url": "https://github.com/lianfixx/Cerebro-Castorena-",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-12-01",
+          "ultimo_cambio": "2026-12-02",
           "resumen": "Matriz documental de Emi para Castorena Abogados. Aquí están las cinco tablas de referencia, las versiones recuperadas, las reglas de trabajo y los pendientes.",
           "skills": [
             {
@@ -23,6 +23,12 @@
           ],
           "protocolo": "1.1.0",
           "registro": [
+            {
+              "fecha": "2026-12-01",
+              "titulo": "Tabla TFCA 4cbae1e5e265 publicada y vigente, con su documento maestro (instrucción expresa de Emi)",
+              "agente": "Claude (Fable 5.2), sesión de chat con Emi del 01/12/2026",
+              "pendiente": "en Drive, Escritorio e iCloud mover la anterior a Anteriores y dejar la nueva con el nombre fijo."
+            },
             {
               "fecha": "2026-12-01",
               "titulo": "Tabla TFCA: versión de trabajo del 01/12 registrada como pendiente (sin copia en este repositorio)",
@@ -64,12 +70,6 @@
               "titulo": "Cierre diario programado: sin cambios",
               "agente": "Claude Code (ejecución programada)",
               "pendiente": "Emi sube INDEP v25 y Concentrado 19013131d8dd a Drive, Escritorio e iCloud."
-            },
-            {
-              "fecha": "2026-11-25",
-              "titulo": "Cierre diario programado: maestro INDEP v25 copiado",
-              "agente": "Claude Code (ejecución programada)",
-              "pendiente": "subir INDEP v25 a Drive, Escritorio e iCloud."
             }
           ],
           "actividad": {
@@ -91,10 +91,10 @@
               14,
               10,
               14,
-              5
+              6
             ],
             "actores_60d": {
-              "Claude": 51,
+              "Claude": 52,
               "Emi": 6,
               "ChatGPT · Codex": 1
             }
@@ -2284,9 +2284,9 @@
           29,
           19,
           60,
-          20
+          21
         ],
-        "esta_semana": 20,
+        "esta_semana": 21,
         "semana_pasada": 60,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2446,11 +2446,11 @@
       255,
       91,
       95,
-      30
+      31
     ],
     "actores_60d": {
       "Emi": 561,
-      "Claude": 478,
+      "Claude": 479,
       "ChatGPT · Codex": 39,
       "GitHub Actions": 34
     },

@@ -16,7 +16,7 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 
 | Cerebro | Repos | Esta semana | Sin movimiento | Pendientes | Qué es |
 |---|---|---|---|---|---|
-| [[Castorena]] | 4 | 20 commits | 0 días | 0 | Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP, escritos y monitor del DOF. |
+| [[Castorena]] | 4 | 21 commits | 0 días | 0 | Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP, escritos y monitor del DOF. |
 | [[MILLA ABOGADOS]] | 5 | 0 commits | 28 días | 0 | El despacho de Emi: sitio, asesorías, monitoreo de expedientes, captación e Impulso Libre. |
 | [[Acción Tlalnepantla]] | 1 | 0 commits | 28 días | 0 | Acción Política Juvenil Tlalnepantla (PAN): sitio, formatos, eventos y materiales. |
 | [[Contenido y video]] | 8 | 2 commits | 0 días | 0 | Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio, X, Instagram, TikTok, LinkedIn, la matriz de redes (REDES) e historias de Instagram. |
@@ -27,12 +27,12 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 
 ## Lo último que se hizo
 
+- 1 dic 2026 · **Cerebro-Castorena-** · Tabla TFCA 4cbae1e5e265 publicada y vigente, con su documento maestro (instrucción expresa de Emi) · Agente: Claude (Fable 5.2), sesión de chat con Emi del 01/12/2026
 - 1 dic 2026 · **Cerebro-Castorena-** · Tabla TFCA: versión de trabajo del 01/12 registrada como pendiente (sin copia en este repositorio) · Agente: Claude (Fable 5.2), sesión de chat con Emi del 01/12/2026
 - 1 dic 2026 · **Cerebro-Castorena-** · Cierre diario programado (18:45): maestro INDEP v26 copiado a la matriz · Agente: Claude Code (ejecución programada)
 - 1 dic 2026 · **dof-juridico-monitor** · Registro · precisión sobre el arreglo del Word (auditoría) · Agente: Claude Code (sesión de chat de Emi, claude-fable-5-2)
 - 1 dic 2026 · **dof-juridico-monitor** · Paquete · la tabla del Word sin cuadrícula, como en el PDF · Agente: Claude Code (sesión de chat de Emi, claude-opus-5-5)
 - 1 dic 2026 · **dof-juridico-monitor** · Paquete · el Word se ve igual que el PDF · Agente: Claude Code (sesión de chat de Emi, claude-opus-5-5)
-- 30 nov 2026 · **Cerebro-Castorena-** · Cierre diario programado (18:45): sin cambios de tabla · Agente: Claude Code (ejecución programada)
 - 30 nov 2026 · **vicente-diablo** · Sitio publicado en Cloudflare Pages · Agente: Claude Code (claude-opus-5-5)
 - 30 nov 2026 · **vicente-diablo** · Responsable del sitio: Vicente García Torres · Agente: Claude Code (claude-opus-5-5)
 - 30 nov 2026 · **vicente-diablo** · Publicación automática en Cloudflare Pages · Agente: Claude Code (claude-opus-5-5)
