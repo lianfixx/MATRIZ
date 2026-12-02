@@ -27,8 +27,8 @@ Matriz documental de Emi para Castorena Abogados. Aquí están las cinco tablas 
 
 Skills: `matriz-castorena`
 
-Último registro: 2 dic 2026 · Cierre diario programado (18:45): maestro INDEP v26 copiado a la matriz · Agente: Claude Code (ejecución programada)
-Pendiente: Emi sube INDEP v26 y Concentrado 19013131d8dd a Drive, Escritorio e iCloud.
+Último registro: 1 dic 2026 · Tabla TFCA: versión de trabajo del 01/12 registrada como pendiente (sin copia en este repositorio) · Agente: Claude (Fable 5.2), sesión de chat con Emi del 01/12/2026
+Pendiente: decisión de Emi (publicar aquí la copia y hacerla vigente, o dejarla solo en privado); Escritorio e iCloud. Corrección del mismo día: el cierre de las 18:45 del 01/12 había quedado rotulado con la fecha del 02/12 (fecha UTC); se renombró a `cierres/2026-12-01_1845.json` y se corrigieron su fecha, `ESTADO.json`, `SINCRONIZACION.json` y el título de su entrada, sin tocar su contenido. Con eso la auditoría de hashes vuelve a pasar y el cierre de mañana no choca de nombre. Falta que la tarea del cierre tome la fecha de Ciudad de México.
 
 ### INDEP (privado)
 
