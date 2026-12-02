@@ -52,8 +52,7 @@ Sistema autónomo, auditable y agnóstico de proveedor para revisar el Diario Of
 
 Skills: `dof-castorena`
 
-Último registro: 1 dic 2026 · Paquete · la tabla del Word sin cuadrícula, como en el PDF · Agente: Claude Code (sesión de chat de Emi, claude-opus-5-5)
-Pendiente: ninguno. Reporte y guía del 01/12 reenviados a Emi.
+Último registro: 1 dic 2026 · Registro · precisión sobre el arreglo del Word (auditoría) · Agente: Claude Code (sesión de chat de Emi, claude-fable-5-2)
 
 ## Tareas programadas
 
