@@ -25,6 +25,18 @@
           "registro": [
             {
               "fecha": "2026-12-02",
+              "titulo": "Corrección: fecha de auditoría del 02/12 en ESTADO.json",
+              "agente": "Claude (Opus 5.5), sesión con Emi",
+              "pendiente": ""
+            },
+            {
+              "fecha": "2026-12-02",
+              "titulo": "Tabla TFCA 383013436b7b vigente (SISE) y sentencia del [expediente]",
+              "agente": "Claude (Opus 5.5), sesión con Emi",
+              "pendiente": "Escritorio e iCloud."
+            },
+            {
+              "fecha": "2026-12-02",
               "titulo": "Transcripción del cuaderno de amparo [expediente] ([expediente]) en fuentes/tfca",
               "agente": "Claude (Opus 5.5), sesión con Emi",
               "pendiente": "ninguno nuevo."
@@ -58,18 +70,6 @@
               "titulo": "Cierre diario programado: sin cambios",
               "agente": "Claude Code (ejecución programada)",
               "pendiente": "Emi sube INDEP v25 y Concentrado 19013131d8dd a Drive, Escritorio e iCloud."
-            },
-            {
-              "fecha": "2026-11-28",
-              "titulo": "Cierre diario programado: sin cambios",
-              "agente": "Claude Code (ejecución programada)",
-              "pendiente": "Emi sube INDEP v25 y Concentrado 19013131d8dd a Drive, Escritorio e iCloud."
-            },
-            {
-              "fecha": "2026-11-27",
-              "titulo": "Cierre diario programado: sin cambios",
-              "agente": "Claude Code (ejecución programada)",
-              "pendiente": "Emi sube INDEP v25 y Concentrado 19013131d8dd a Drive, Escritorio e iCloud."
             }
           ],
           "actividad": {
@@ -91,10 +91,10 @@
               14,
               10,
               14,
-              7
+              9
             ],
             "actores_60d": {
-              "Claude": 53,
+              "Claude": 55,
               "Emi": 6,
               "ChatGPT · Codex": 1
             }
@@ -129,10 +129,10 @@
               12,
               9,
               22,
-              24
+              25
             ],
             "actores_60d": {
-              "Claude": 89,
+              "Claude": 90,
               "Emi": 376,
               "ChatGPT · Codex": 30
             }
@@ -2284,14 +2284,14 @@
           29,
           19,
           60,
-          36
+          39
         ],
-        "esta_semana": 36,
+        "esta_semana": 39,
         "semana_pasada": 60,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
-        "pendientes_de_repos": 1,
+        "pendientes_de_repos": 0,
         "tareas_falladas": 0
       },
       "milla-abogados": {
@@ -2446,11 +2446,11 @@
       255,
       91,
       95,
-      46
+      49
     ],
     "actores_60d": {
       "Emi": 561,
-      "Claude": 494,
+      "Claude": 497,
       "ChatGPT · Codex": 39,
       "GitHub Actions": 34
     },

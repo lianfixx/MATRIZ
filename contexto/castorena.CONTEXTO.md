@@ -27,8 +27,7 @@ Matriz documental de Emi para Castorena Abogados. Aquí están las cinco tablas 
 
 Skills: `matriz-castorena`
 
-Último registro: 2 dic 2026 · Transcripción del cuaderno de amparo [expediente] ([expediente]) en fuentes/tfca · Agente: Claude (Opus 5.5), sesión con Emi
-Pendiente: ninguno nuevo.
+Último registro: 2 dic 2026 · Corrección: fecha de auditoría del 02/12 en ESTADO.json · Agente: Claude (Opus 5.5), sesión con Emi
 
 ### INDEP (privado)
 
