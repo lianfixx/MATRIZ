@@ -1,7 +1,7 @@
 ---
 tipo: "cerebro"
 repos: 4
-ultimo_cambio: 2026-12-01
+ultimo_cambio: 2026-12-02
 tags:
   - "cerebro"
 generado: "tools/generar.py · no editar a mano: se reescribe cada día"
@@ -16,7 +16,7 @@ Parte de la [[MATRIZ]].
 ## Repositorios
 
 - [[Cerebro-Castorena|Cerebro-Castorena-]] · público · 1 dic 2026 · 1 skill(s)
-- [[INDEP|INDEP]] · privado · 1 dic 2026
+- [[INDEP|INDEP]] · privado · 2 dic 2026
 - [[Escritos-juridicos-CASTORENA|Escritos-juridicos-CASTORENA]] · público · 4 nov 2026 · 1 skill(s)
 - [[dof-juridico-monitor|dof-juridico-monitor]] · público · 1 dic 2026 · 1 skill(s)
 

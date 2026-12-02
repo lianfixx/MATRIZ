@@ -53,7 +53,7 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 
 | Cerebro | Repos | Commits esta semana | Semana pasada | Días sin movimiento | Pendientes | Vencidos |
 |---|---|---|---|---|---|---|
-| Castorena | 4 | 19 | 60 | 1 | 0 | 0 |
+| Castorena | 4 | 20 | 60 | 0 | 0 | 0 |
 | MILLA ABOGADOS | 5 | 0 | 0 | 28 | 0 | 0 |
 | Acción Tlalnepantla | 1 | 0 | 0 | 28 | 0 | 0 |
 | Contenido y video | 8 | 2 | 18 | 0 | 0 | 0 |
@@ -62,7 +62,7 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Herramientas | 6 | 2 | 12 | 1 | 0 | 0 |
 | Sitios web | 3 | 6 | 3 | 2 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Emi 561, Claude 477, ChatGPT · Codex 39, GitHub Actions 34.
+Quién trabajó en los últimos 60 días (commits): Emi 561, Claude 478, ChatGPT · Codex 39, GitHub Actions 34.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 dic 2026; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -91,7 +91,7 @@ Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP,
   - Matriz documental de Emi para Castorena Abogados. Aquí están las cinco tablas de referencia, las versiones recuperadas, las reglas de trabajo y los pendientes.
   - Último: 1 dic 2026 · Tabla TFCA: versión de trabajo del 01/12 registrada como pendiente (sin copia en este repositorio) · Claude (Fable 5.2), sesión de chat con Emi del 01/12/2026
   - Pendiente: decisión de Emi (publicar aquí la copia y hacerla vigente, o dejarla solo en privado); Escritorio e iCloud. Corrección del mismo día: el cierre de las 18:45 del 01/12 había quedado rotulado con la fecha del 02/12 (fecha UTC); se renombró a `cierres/2026-12-01_1845.json` y se corrigieron su fecha, `ESTADO.json`, `SINCRONIZACION.json` y el título de su entrada, sin tocar su contenido. Con eso la auditoría de hashes vuelve a pasar y el cierre de mañana no choca de nombre. Falta que la tarea del cierre tome la fecha de Ciudad de México.
-- **INDEP** (privado) · https://github.com/lianfixx/INDEP · último cambio 1 dic 2026
+- **INDEP** (privado) · https://github.com/lianfixx/INDEP · último cambio 2 dic 2026
 - **Escritos-juridicos-CASTORENA** (público) · https://github.com/lianfixx/Escritos-juridicos-CASTORENA · último cambio 4 nov 2026 · skills: escritos-juridicos-castorena
   - Último: 4 nov 2026 · corrección: puentes de skill con YAML válido · Claude Code (sesión en la nube)
 - **dof-juridico-monitor** (público) · https://github.com/lianfixx/dof-juridico-monitor · último cambio 1 dic 2026 · skills: dof-castorena
