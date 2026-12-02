@@ -2,9 +2,9 @@
 tipo: "repo"
 cerebro: "Castorena"
 visibilidad: "público"
-ultimo_cambio: 2026-12-02
+ultimo_cambio: 2026-12-01
 skills: 1
-commits_8_semanas: 56
+commits_8_semanas: 57
 ultimo_agente: "Claude Code (ejecución programada)"
 pendiente: "Emi sube INDEP v26 y Concentrado 19013131d8dd a Drive, Escritorio e iCloud."
 github: "https://github.com/lianfixx/Cerebro-Castorena-"
@@ -16,7 +16,7 @@ generado: "tools/generar.py · no editar a mano: se reescribe cada día"
 
 # Cerebro-Castorena-
 
-Cerebro: [[Castorena]] · público · último cambio: 2 dic 2026
+Cerebro: [[Castorena]] · público · último cambio: 1 dic 2026
 
 [Abrir en GitHub](https://github.com/lianfixx/Cerebro-Castorena-)
 
@@ -29,10 +29,10 @@ Matriz documental de Emi para Castorena Abogados. Aquí están las cinco tablas 
 ## Últimos registros
 
 - 2 dic 2026 · Cierre diario programado (18:45): maestro INDEP v26 copiado a la matriz · Agente: Claude Code (ejecución programada)
+- 1 dic 2026 · Tabla TFCA: versión de trabajo del 01/12 registrada como pendiente (sin copia en este repositorio) · Agente: Claude (Fable 5.2), sesión de chat con Emi del 01/12/2026
 - 30 nov 2026 · Cierre diario programado (18:45): sin cambios de tabla · Agente: Claude Code (ejecución programada)
 - 30 nov 2026 · Cierre diario programado: sin cambios · Agente: Claude Code (ejecución programada)
 - 28 nov 2026 · Cierre diario programado: sin cambios · Agente: Claude Code (ejecución programada)
-- 27 nov 2026 · Cierre diario programado: sin cambios · Agente: Claude Code (ejecución programada)
 
 ## Pendiente más reciente
 
