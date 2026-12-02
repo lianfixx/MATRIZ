@@ -25,6 +25,12 @@
           "registro": [
             {
               "fecha": "2026-12-02",
+              "titulo": "TFCA: tabla bf90cf2ccc6d vigente y documento maestro v3",
+              "agente": "Claude (Opus 5.5), sesión con Emi.",
+              "pendiente": "bitácora de la visita de hoy a Salas; Escritorio e iCloud."
+            },
+            {
+              "fecha": "2026-12-02",
               "titulo": "TFCA: fuentes de la auditoría SISE",
               "agente": "Claude (Opus 5.5), sesión con Emi.",
               "pendiente": "DT del [expediente]; liquidación vigente del [expediente]."
@@ -64,12 +70,6 @@
               "titulo": "Cierre diario programado (18:45): maestro INDEP v26 copiado a la matriz",
               "agente": "Claude Code (ejecución programada)",
               "pendiente": "Emi sube INDEP v26 y Concentrado 19013131d8dd a Drive, Escritorio e iCloud."
-            },
-            {
-              "fecha": "2026-11-30",
-              "titulo": "Cierre diario programado (18:45): sin cambios de tabla",
-              "agente": "Claude Code (ejecución programada)",
-              "pendiente": "Emi sube INDEP v25 y Concentrado 19013131d8dd a Drive, Escritorio e iCloud."
             }
           ],
           "actividad": {
@@ -91,10 +91,10 @@
               14,
               10,
               14,
-              10
+              11
             ],
             "actores_60d": {
-              "Claude": 56,
+              "Claude": 57,
               "Emi": 6,
               "ChatGPT · Codex": 1
             }
@@ -2284,9 +2284,9 @@
           29,
           19,
           60,
-          44
+          45
         ],
-        "esta_semana": 44,
+        "esta_semana": 45,
         "semana_pasada": 60,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2446,11 +2446,11 @@
       255,
       91,
       95,
-      54
+      55
     ],
     "actores_60d": {
       "Emi": 560,
-      "Claude": 502,
+      "Claude": 503,
       "ChatGPT · Codex": 39,
       "GitHub Actions": 34
     },

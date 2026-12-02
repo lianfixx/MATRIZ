@@ -27,8 +27,8 @@ Matriz documental de Emi para Castorena Abogados. Aquí están las cinco tablas 
 
 Skills: `matriz-castorena`
 
-Último registro: 2 dic 2026 · TFCA: fuentes de la auditoría SISE · Agente: Claude (Opus 5.5), sesión con Emi.
-Pendiente: DT del [expediente]; liquidación vigente del [expediente].
+Último registro: 2 dic 2026 · TFCA: tabla bf90cf2ccc6d vigente y documento maestro v3 · Agente: Claude (Opus 5.5), sesión con Emi.
+Pendiente: bitácora de la visita de hoy a Salas; Escritorio e iCloud.
 
 ### INDEP (privado)
 
