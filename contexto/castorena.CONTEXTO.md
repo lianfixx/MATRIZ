@@ -46,13 +46,13 @@ Skills: `escritos-juridicos-castorena`
 
 ### dof-juridico-monitor (público)
 
-https://github.com/lianfixx/dof-juridico-monitor · último cambio: 1 dic 2026
+https://github.com/lianfixx/dof-juridico-monitor · último cambio: 2 dic 2026
 
 Sistema autónomo, auditable y agnóstico de proveedor para revisar el Diario Oficial de la Federación (DOF), verificar cobertura, detectar novedades jurídicas relevantes y producir entregables ejecutivos y de estudio.
 
 Skills: `dof-castorena`
 
-Último registro: 1 dic 2026 · Registro · precisión sobre el arreglo del Word (auditoría) · Agente: Claude Code (sesión de chat de Emi, claude-fable-5-2)
+Último registro: 2 dic 2026 · Skill 1.6.2 · título de SKILL.md al día · Agente: Claude Code (sesión de chat de Emi, claude-fable-5-2)
 
 ## Tareas programadas
 

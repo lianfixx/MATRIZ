@@ -2,9 +2,9 @@
 tipo: "repo"
 cerebro: "Castorena"
 visibilidad: "público"
-ultimo_cambio: 2026-12-01
+ultimo_cambio: 2026-12-02
 skills: 1
-commits_8_semanas: 89
+commits_8_semanas: 91
 ultimo_agente: "Claude Code (sesión de chat de Emi, claude-fable-5-2)"
 github: "https://github.com/lianfixx/dof-juridico-monitor"
 tags:
@@ -15,7 +15,7 @@ generado: "tools/generar.py · no editar a mano: se reescribe cada día"
 
 # dof-juridico-monitor
 
-Cerebro: [[Castorena]] · público · último cambio: 1 dic 2026
+Cerebro: [[Castorena]] · público · último cambio: 2 dic 2026
 
 [Abrir en GitHub](https://github.com/lianfixx/dof-juridico-monitor)
 
@@ -27,8 +27,8 @@ Sistema autónomo, auditable y agnóstico de proveedor para revisar el Diario Of
 
 ## Últimos registros
 
+- 2 dic 2026 · Skill 1.6.2 · título de SKILL.md al día · Agente: Claude Code (sesión de chat de Emi, claude-fable-5-2)
+- 1 dic 2026 · Skill 1.6.2 · el cierre hace el relevo si la noche no corrió · Agente: Claude Code (sesión de chat de Emi, claude-fable-5-2)
 - 1 dic 2026 · Registro · precisión sobre el arreglo del Word (auditoría) · Agente: Claude Code (sesión de chat de Emi, claude-fable-5-2)
 - 1 dic 2026 · Paquete · la tabla del Word sin cuadrícula, como en el PDF · Agente: Claude Code (sesión de chat de Emi, claude-opus-5-5)
 - 1 dic 2026 · Paquete · el Word se ve igual que el PDF · Agente: Claude Code (sesión de chat de Emi, claude-opus-5-5)
-- 26 nov 2026 · Skill 1.6.1 · auditoría de la escala de relevancia · Agente: Claude Code (sesión de la guardia del lector por API, claude-fable-5-2)
-- 26 nov 2026 · Skill 1.6.0 · escala de relevancia común, con lo político, social y de Presidencia · Agente: Claude Code (sesión de la guardia del lector por API, claude-opus-5-5)
