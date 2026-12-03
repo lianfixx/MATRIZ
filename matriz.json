@@ -229,7 +229,7 @@
           "url": "https://github.com/lianfixx/dof-juridico-monitor",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-12-02",
+          "ultimo_cambio": "2026-12-03",
           "resumen": "Sistema autónomo, auditable y agnóstico de proveedor para revisar el Diario Oficial de la Federación (DOF), verificar cobertura, detectar novedades jurídicas relevantes y producir entregables ejecutivos y de estudio.",
           "skills": [
             {
@@ -239,6 +239,12 @@
           ],
           "protocolo": "1.1.0",
           "registro": [
+            {
+              "fecha": "2026-12-03",
+              "titulo": "Paquete · número de página en el Word aunque la librería parta el campo",
+              "agente": "Claude Code (Opus 5.5), revisión programada de la sesión de chat de Emi",
+              "pendiente": ""
+            },
             {
               "fecha": "2026-12-02",
               "titulo": "Skill 1.6.2 · título de SKILL.md al día",
@@ -280,12 +286,6 @@
               "titulo": "Skill 1.6.0 · escala de relevancia común, con lo político, social y de Presidencia",
               "agente": "Claude Code (sesión de la guardia del lector por API, claude-opus-5-5)",
               "pendiente": "primera entrega con la escala, cierre del martes 1/12/2026 (lector por API y nocturno del lunes 30/11)."
-            },
-            {
-              "fecha": "2026-11-25",
-              "titulo": "Seguridad · acciones de GitHub fijadas a su versión exacta",
-              "agente": "claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)",
-              "pendiente": ""
             }
           ],
           "actividad": {
@@ -307,10 +307,10 @@
               3,
               0,
               24,
-              5
+              6
             ],
             "actores_60d": {
-              "Claude": 41,
+              "Claude": 42,
               "ChatGPT · Codex": 1,
               "Emi": 53
             }
@@ -2283,9 +2283,9 @@
           29,
           19,
           60,
-          50
+          51
         ],
-        "esta_semana": 50,
+        "esta_semana": 51,
         "semana_pasada": 60,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2445,11 +2445,11 @@
       255,
       91,
       95,
-      63
+      64
     ],
     "actores_60d": {
       "Emi": 559,
-      "Claude": 511,
+      "Claude": 512,
       "ChatGPT · Codex": 39,
       "GitHub Actions": 34
     },

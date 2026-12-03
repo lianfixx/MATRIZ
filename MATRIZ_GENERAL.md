@@ -53,7 +53,7 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 
 | Cerebro | Repos | Commits esta semana | Semana pasada | Días sin movimiento | Pendientes | Vencidos |
 |---|---|---|---|---|---|---|
-| Castorena | 4 | 50 | 60 | 0 | 0 | 0 |
+| Castorena | 4 | 51 | 60 | 0 | 0 | 0 |
 | MILLA ABOGADOS | 5 | 0 | 0 | 29 | 0 | 0 |
 | Acción Tlalnepantla | 1 | 0 | 0 | 29 | 0 | 0 |
 | Contenido y video | 8 | 2 | 18 | 1 | 0 | 0 |
@@ -62,7 +62,7 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Herramientas | 6 | 2 | 12 | 2 | 0 | 0 |
 | Sitios web | 3 | 6 | 3 | 3 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Emi 559, Claude 511, ChatGPT · Codex 39, GitHub Actions 34.
+Quién trabajó en los últimos 60 días (commits): Emi 559, Claude 512, ChatGPT · Codex 39, GitHub Actions 34.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 dic 2026; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -94,9 +94,9 @@ Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP,
 - **INDEP** (privado) · https://github.com/lianfixx/INDEP · último cambio 3 dic 2026
 - **Escritos-juridicos-CASTORENA** (público) · https://github.com/lianfixx/Escritos-juridicos-CASTORENA · último cambio 4 nov 2026 · skills: escritos-juridicos-castorena
   - Último: 4 nov 2026 · corrección: puentes de skill con YAML válido · Claude Code (sesión en la nube)
-- **dof-juridico-monitor** (público) · https://github.com/lianfixx/dof-juridico-monitor · último cambio 2 dic 2026 · skills: dof-castorena
+- **dof-juridico-monitor** (público) · https://github.com/lianfixx/dof-juridico-monitor · último cambio 3 dic 2026 · skills: dof-castorena
   - Sistema autónomo, auditable y agnóstico de proveedor para revisar el Diario Oficial de la Federación (DOF), verificar cobertura, detectar novedades jurídicas relevantes y producir entregables ejecutivos y de estudio.
-  - Último: 2 dic 2026 · Skill 1.6.2 · título de SKILL.md al día · Claude Code (sesión de chat de Emi, claude-fable-5-2)
+  - Último: 3 dic 2026 · Paquete · número de página en el Word aunque la librería parta el campo · Claude Code (Opus 5.5), revisión programada de la sesión de chat de Emi
 
 ### Tareas programadas
 
