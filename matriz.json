@@ -129,10 +129,10 @@
               12,
               9,
               22,
-              37
+              38
             ],
             "actores_60d": {
-              "Claude": 102,
+              "Claude": 103,
               "Emi": 376,
               "ChatGPT · Codex": 30
             }
@@ -463,7 +463,7 @@
             ],
             "actores_60d": {
               "Claude": 7,
-              "Emi": 10
+              "Emi": 8
             }
           }
         },
@@ -2283,9 +2283,9 @@
           29,
           19,
           60,
-          55
+          56
         ],
-        "esta_semana": 55,
+        "esta_semana": 56,
         "semana_pasada": 60,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2445,11 +2445,11 @@
       255,
       91,
       95,
-      69
+      70
     ],
     "actores_60d": {
-      "Emi": 558,
-      "Claude": 516,
+      "Emi": 556,
+      "Claude": 517,
       "ChatGPT · Codex": 39,
       "GitHub Actions": 35
     },
