@@ -62,7 +62,7 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Herramientas | 6 | 2 | 12 | 2 | 0 | 0 |
 | Sitios web | 3 | 6 | 3 | 3 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Emi 550, Claude 517, ChatGPT · Codex 39, GitHub Actions 35.
+Quién trabajó en los últimos 60 días (commits): Emi 549, Claude 517, ChatGPT · Codex 39, GitHub Actions 35.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 dic 2026; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
