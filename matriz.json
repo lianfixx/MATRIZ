@@ -1,5 +1,5 @@
 {
-  "actualizada": "2026-12-04",
+  "actualizada": "2026-12-05",
   "propietario": "lianfixx",
   "panel": "https://matriz.milla-abogados.workers.dev",
   "cerebros": [
@@ -2287,7 +2287,7 @@
         ],
         "esta_semana": 63,
         "semana_pasada": 60,
-        "dias_sin_movimiento": -1,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 1,
@@ -2306,7 +2306,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 0,
-        "dias_sin_movimiento": 30,
+        "dias_sin_movimiento": 31,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2325,7 +2325,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 0,
-        "dias_sin_movimiento": 30,
+        "dias_sin_movimiento": 31,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2344,7 +2344,7 @@
         ],
         "esta_semana": 4,
         "semana_pasada": 18,
-        "dias_sin_movimiento": 0,
+        "dias_sin_movimiento": 1,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 5,
@@ -2363,7 +2363,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 1,
-        "dias_sin_movimiento": 9,
+        "dias_sin_movimiento": 10,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2382,7 +2382,7 @@
         ],
         "esta_semana": 3,
         "semana_pasada": 1,
-        "dias_sin_movimiento": 2,
+        "dias_sin_movimiento": 3,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2401,7 +2401,7 @@
         ],
         "esta_semana": 2,
         "semana_pasada": 12,
-        "dias_sin_movimiento": 3,
+        "dias_sin_movimiento": 4,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2420,7 +2420,7 @@
         ],
         "esta_semana": 6,
         "semana_pasada": 3,
-        "dias_sin_movimiento": 4,
+        "dias_sin_movimiento": 5,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 1,
@@ -2458,36 +2458,36 @@
         "nombre": "Renovación de la conexión Claude–box",
         "fecha": "2026-12-07",
         "nota": "Intento automático mensual; si Google pide verificación, Emi la aprueba en el iPhone.",
-        "dias": 3
+        "dias": 2
       },
       {
         "nombre": "Token de GitHub «MATRIZ lectura»",
         "fecha": "2027-02-09",
         "nota": "Regenerarlo y guardarlo en el secreto MATRIZ_TOKEN.",
-        "dias": 67
+        "dias": 66
       },
       {
         "nombre": "Token de GitHub «MATRIZ escritura» (edición desde el panel)",
         "fecha": "2027-11-12",
         "nota": "Solo lianfixx/MATRIZ, Contents lectura y escritura. Regenerarlo y guardarlo en el secreto MATRIZ_ESCRITURA; si vence, el panel se ve pero no edita.",
-        "dias": 343
+        "dias": 342
       },
       {
         "nombre": "Llave de GitHub «Matriz administración (Claude)»",
         "fecha": "2027-11-12",
         "nota": "En la computadora virtual (~/.config/matriz/github-admin). Secretos, variables y workflows de los repositorios de Emi; no lee código. Regenerarla en GitHub con los mismos permisos.",
-        "dias": 343
+        "dias": 342
       },
       {
         "nombre": "Llave de Cloudflare «Matriz administración (Claude)»",
         "fecha": "2027-11-12",
         "nota": "En la computadora virtual (~/.config/matriz/cloudflare-admin). Solo «Tokens de API: Editar». Regenerarla con la plantilla «Crear tokens adicionales».",
-        "dias": 343
+        "dias": 342
       }
     ]
   },
   "guardian": {
-    "fecha": "2026-12-04",
+    "fecha": "2026-12-05",
     "puntaje": 41,
     "veredicto": "En riesgo",
     "chequeos": {
@@ -2612,6 +2612,10 @@
       },
       {
         "fecha": "2026-12-04",
+        "puntaje": 41
+      },
+      {
+        "fecha": "2026-12-05",
         "puntaje": 41
       }
     ]
