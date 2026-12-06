@@ -56,13 +56,13 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Castorena | 4 | 64 | 60 | 1 | 0 | 0 |
 | MILLA ABOGADOS | 5 | 0 | 0 | 32 | 0 | 0 |
 | Acción Tlalnepantla | 1 | 0 | 0 | 32 | 0 | 0 |
-| Contenido y video | 8 | 6 | 18 | 0 | 0 | 0 |
+| Contenido y video | 8 | 7 | 18 | 0 | 0 | 0 |
 | Estudio | 2 | 0 | 1 | 11 | 0 | 0 |
 | Productos | 2 | 3 | 1 | 4 | 0 | 0 |
 | Herramientas | 6 | 2 | 12 | 5 | 0 | 0 |
 | Sitios web | 3 | 6 | 3 | 6 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Emi 547, Claude 525, ChatGPT · Codex 39, GitHub Actions 38.
+Quién trabajó en los últimos 60 días (commits): Emi 547, Claude 525, ChatGPT · Codex 39, GitHub Actions 39.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 dic 2026; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -173,10 +173,9 @@ Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio,
   - Skill para planear, redactar, revisar, entregar para publicar y medir los Reels, publicaciones del feed y carruseles de la cuenta personal de Emi en Instagram. Pilares: IA + Derecho en México, estilo de vida y gym y opinión política. Sirve en cualquier IA.
   - Último: 13 nov 2026 · instagram-studio 1.0.1: correcciones de la auditoría independiente · Claude Code (sesión en la nube)
   - Pendiente: - Avisar a Emi y a Matriz de Redes que el Reel de Vox necesita la voz de Emi o la etiqueta.
-- **TikTok** (público) · https://github.com/lianfixx/TikTok · último cambio 24 nov 2026 · skills: tiktok-studio
+- **TikTok** (público) · https://github.com/lianfixx/TikTok · último cambio 6 dic 2026 · skills: tiktok-studio
   - Skill de la cuenta personal de Emi en TikTok: decide qué video hacer, para quién y cómo engancha en los primeros segundos; prepara la descripción, los hashtags, la portada y el calendario; entrega el paquete aprobado para que Emi lo publique, y mide.
-  - Último: 24 nov 2026 · Video de X y LinkedIn armado como meme fijo · Claude Code (sesión en la nube)
-  - Pendiente: la aprobación de Emi.
+  - Último: 6 dic 2026 · Fuentes de TikTok verificadas · GitHub Actions (workflow fuentes.yml)
 - **LinkedIn** (público) · https://github.com/lianfixx/LinkedIn · último cambio 20 nov 2026 · skills: linkedin-pro
   - Skill para planear, redactar, revisar, entregar para publicar y medir lo que Emi publica en su perfil personal de LinkedIn (linkedin.com/in/emiliano-milla). Sirve en cualquier IA.
   - Último: 19 nov 2026 · Posts del mapa y de The Economist salieron; métricas del video · Claude Code (sesión en la nube)

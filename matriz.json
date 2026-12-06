@@ -1090,7 +1090,7 @@
           "url": "https://github.com/lianfixx/TikTok",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-11-24",
+          "ultimo_cambio": "2026-12-06",
           "resumen": "Skill de la cuenta personal de Emi en TikTok: decide qué video hacer, para quién y cómo engancha en los primeros segundos; prepara la descripción, los hashtags, la portada y el calendario; entrega el paquete aprobado para que Emi lo publique, y mide.",
           "skills": [
             {
@@ -1100,6 +1100,12 @@
           ],
           "protocolo": "1.1.0",
           "registro": [
+            {
+              "fecha": "2026-12-06",
+              "titulo": "Fuentes de TikTok verificadas",
+              "agente": "GitHub Actions (workflow fuentes.yml)",
+              "pendiente": ""
+            },
             {
               "fecha": "2026-11-24",
               "titulo": "Video de X y LinkedIn armado como meme fijo",
@@ -1141,12 +1147,6 @@
               "titulo": "Perfil de TikTok al día",
               "agente": "Claude Code (sesión en la nube)",
               "pendiente": "que Emi mande el enlace del video publicado para anotarlo con `tts publicado` y medirlo a los 7 días."
-            },
-            {
-              "fecha": "2026-11-18",
-              "titulo": "DOF 2: decisiones de Emi",
-              "agente": "Claude Code (sesión en la nube)",
-              "pendiente": "que Emi apruebe la pieza en el panel y la publique o la programe."
             }
           ],
           "actividad": {
@@ -1168,9 +1168,10 @@
               1,
               17,
               4,
-              0
+              1
             ],
             "actores_60d": {
+              "GitHub Actions": 1,
               "Claude": 21,
               "Emi": 1
             }
@@ -2340,14 +2341,14 @@
           128,
           64,
           18,
-          6
+          7
         ],
-        "esta_semana": 6,
+        "esta_semana": 7,
         "semana_pasada": 18,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
-        "pendientes_de_repos": 5,
+        "pendientes_de_repos": 4,
         "tareas_falladas": 0
       },
       "estudio": {
@@ -2445,13 +2446,13 @@
       255,
       91,
       95,
-      81
+      82
     ],
     "actores_60d": {
       "Emi": 547,
       "Claude": 525,
       "ChatGPT · Codex": 39,
-      "GitHub Actions": 38
+      "GitHub Actions": 39
     },
     "vencimientos": [
       {

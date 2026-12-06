@@ -74,14 +74,13 @@ Pendiente: - Avisar a Emi y a Matriz de Redes que el Reel de Vox necesita la voz
 
 ### TikTok (público)
 
-https://github.com/lianfixx/TikTok · último cambio: 24 nov 2026
+https://github.com/lianfixx/TikTok · último cambio: 6 dic 2026
 
 Skill de la cuenta personal de Emi en TikTok: decide qué video hacer, para quién y cómo engancha en los primeros segundos; prepara la descripción, los hashtags, la portada y el calendario; entrega el paquete aprobado para que Emi lo publique, y mide.
 
 Skills: `tiktok-studio`
 
-Último registro: 24 nov 2026 · Video de X y LinkedIn armado como meme fijo · Agente: Claude Code (sesión en la nube)
-Pendiente: la aprobación de Emi.
+Último registro: 6 dic 2026 · Fuentes de TikTok verificadas · Agente: GitHub Actions (workflow fuentes.yml)
 
 ### LinkedIn (público)
 
