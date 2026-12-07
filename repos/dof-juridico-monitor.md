@@ -4,7 +4,7 @@ cerebro: "Castorena"
 visibilidad: "público"
 ultimo_cambio: 2026-12-03
 skills: 1
-commits_8_semanas: 92
+commits_8_semanas: 90
 ultimo_agente: "Claude Code (Opus 5.5), revisión programada de la sesión de chat de Emi"
 github: "https://github.com/lianfixx/dof-juridico-monitor"
 tags:

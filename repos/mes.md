@@ -4,7 +4,7 @@ cerebro: "Productos"
 visibilidad: "público"
 ultimo_cambio: 2026-11-25
 skills: 0
-commits_8_semanas: 11
+commits_8_semanas: 9
 ultimo_agente: "claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)"
 github: "https://github.com/lianfixx/mes."
 tags:
