@@ -1,5 +1,5 @@
 {
-  "actualizada": "2026-12-07",
+  "actualizada": "2026-12-08",
   "propietario": "lianfixx",
   "panel": "https://matriz.milla-abogados.workers.dev",
   "cerebros": [
@@ -2288,7 +2288,7 @@
         ],
         "esta_semana": 8,
         "semana_pasada": 64,
-        "dias_sin_movimiento": -1,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 1,
@@ -2307,7 +2307,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 0,
-        "dias_sin_movimiento": 33,
+        "dias_sin_movimiento": 34,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2326,7 +2326,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 0,
-        "dias_sin_movimiento": 33,
+        "dias_sin_movimiento": 34,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2345,7 +2345,7 @@
         ],
         "esta_semana": 1,
         "semana_pasada": 7,
-        "dias_sin_movimiento": -1,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 4,
@@ -2364,7 +2364,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 0,
-        "dias_sin_movimiento": 12,
+        "dias_sin_movimiento": 13,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2383,7 +2383,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 3,
-        "dias_sin_movimiento": 5,
+        "dias_sin_movimiento": 6,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2402,7 +2402,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 2,
-        "dias_sin_movimiento": 6,
+        "dias_sin_movimiento": 7,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2421,7 +2421,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 6,
-        "dias_sin_movimiento": 7,
+        "dias_sin_movimiento": 8,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 1,
@@ -2459,37 +2459,37 @@
         "nombre": "Renovación de la conexión Claude–box",
         "fecha": "2026-12-07",
         "nota": "Intento automático mensual; si Google pide verificación, Emi la aprueba en el iPhone.",
-        "dias": 0
+        "dias": -1
       },
       {
         "nombre": "Token de GitHub «MATRIZ lectura»",
         "fecha": "2027-02-09",
         "nota": "Regenerarlo y guardarlo en el secreto MATRIZ_TOKEN.",
-        "dias": 64
+        "dias": 63
       },
       {
         "nombre": "Token de GitHub «MATRIZ escritura» (edición desde el panel)",
         "fecha": "2027-11-12",
         "nota": "Solo lianfixx/MATRIZ, Contents lectura y escritura. Regenerarlo y guardarlo en el secreto MATRIZ_ESCRITURA; si vence, el panel se ve pero no edita.",
-        "dias": 340
+        "dias": 339
       },
       {
         "nombre": "Llave de GitHub «Matriz administración (Claude)»",
         "fecha": "2027-11-12",
         "nota": "En la computadora virtual (~/.config/matriz/github-admin). Secretos, variables y workflows de los repositorios de Emi; no lee código. Regenerarla en GitHub con los mismos permisos.",
-        "dias": 340
+        "dias": 339
       },
       {
         "nombre": "Llave de Cloudflare «Matriz administración (Claude)»",
         "fecha": "2027-11-12",
         "nota": "En la computadora virtual (~/.config/matriz/cloudflare-admin). Solo «Tokens de API: Editar». Regenerarla con la plantilla «Crear tokens adicionales».",
-        "dias": 340
+        "dias": 339
       }
     ]
   },
   "guardian": {
-    "fecha": "2026-12-07",
-    "puntaje": 41,
+    "fecha": "2026-12-08",
+    "puntaje": 34,
     "veredicto": "En riesgo",
     "chequeos": {
       "llaves": {
@@ -2516,9 +2516,9 @@
       "credenciales": {
         "icono": "🪪",
         "nombre": "Credenciales expuestas y vencimientos",
-        "estado": "Revisar",
+        "estado": "Atender",
         "conteo": {
-          "medio": 1,
+          "alto": 1,
           "bajo": 4
         },
         "por_que": "Archivos como .env, .pem o credentials.json guardan accesos completos; si se suben, se filtran todos juntos. Y una llave que vence sin aviso detiene tus automatizaciones.",
@@ -2551,7 +2551,7 @@
         "estado": "En riesgo",
         "conteo": {
           "critico": 65,
-          "alto": 123,
+          "alto": 124,
           "bajo": 35
         },
         "por_que": "Expedientes, CURP, RFC, teléfonos o nombres de clientes en un repositorio público violan el secreto profesional y la protección de datos personales, aunque sea en un archivo viejo.",
@@ -2626,6 +2626,10 @@
       {
         "fecha": "2026-12-07",
         "puntaje": 41
+      },
+      {
+        "fecha": "2026-12-08",
+        "puntaje": 34
       }
     ]
   }

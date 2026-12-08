@@ -1,8 +1,8 @@
 {
  "_doc": "Lo escribe tools/guardian.py. Público: solo puntaje, veredicto y conteos; nunca repositorios, rutas ni textos. El detalle es privado (ver docs/GUARDIAN.md).",
  "version": "1.0.0",
- "fecha": "2026-12-07",
- "puntaje": 41,
+ "fecha": "2026-12-08",
+ "puntaje": 34,
  "veredicto": "En riesgo",
  "cobertura": {
   "repos": 35,
@@ -38,10 +38,10 @@
   "credenciales": {
    "icono": "🪪",
    "nombre": "Credenciales expuestas y vencimientos",
-   "estado": "Revisar",
-   "resta": 8,
+   "estado": "Atender",
+   "resta": 15,
    "conteo": {
-    "medio": 1,
+    "alto": 1,
     "bajo": 4
    },
    "por_que": "Archivos como .env, .pem o credentials.json guardan accesos completos; si se suben, se filtran todos juntos. Y una llave que vence sin aviso detiene tus automatizaciones.",
@@ -77,7 +77,7 @@
    "resta": 40,
    "conteo": {
     "critico": 65,
-    "alto": 123,
+    "alto": 124,
     "bajo": 35
    },
    "por_que": "Expedientes, CURP, RFC, teléfonos o nombres de clientes en un repositorio público violan el secreto profesional y la protección de datos personales, aunque sea en un archivo viejo.",
