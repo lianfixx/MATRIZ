@@ -4,7 +4,7 @@ cerebro: "Contenido y video"
 visibilidad: "público"
 ultimo_cambio: 2026-12-08
 skills: 1
-commits_8_semanas: 89
+commits_8_semanas: 90
 ultimo_agente: "claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)"
 github: "https://github.com/lianfixx/REDES"
 tags:
