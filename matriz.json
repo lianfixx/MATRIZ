@@ -25,6 +25,12 @@
           "registro": [
             {
               "fecha": "2026-12-08",
+              "titulo": "TFCA v5 vigente (revisión a fondo) e INDEP v30 indexado",
+              "agente": "Claude (Fable 5.2, subagente de la sesión con Emi)",
+              "pendiente": "subir la TFCA v5 a Drive con el nombre fijo y pasar la v4 a Anteriores (agente principal); releer la INDEP v30 en Drive; Escritorio e iCloud siguen sin enlazar; dudas en el cierre (fecha del adhesivo del [expediente] y copias certificadas de [expediente] y [expediente])."
+            },
+            {
+              "fecha": "2026-12-08",
               "titulo": "Regla: las siete tablas siempre vigentes en Drive",
               "agente": "Claude (Opus 5.5, sesión con Emi)",
               "pendiente": "Emi regresa el conector Google Drive a su cuenta personal; Escritorio e iCloud siguen sin enlazar."
@@ -64,12 +70,6 @@
               "titulo": "TFCA: fuentes de la auditoría SISE",
               "agente": "Claude (Opus 5.5), sesión con Emi.",
               "pendiente": "DT del [expediente]; liquidación vigente del [expediente]."
-            },
-            {
-              "fecha": "2026-12-02",
-              "titulo": "Corrección: fecha de auditoría del 02/12 en ESTADO.json",
-              "agente": "Claude (Opus 5.5), sesión con Emi",
-              "pendiente": ""
             }
           ],
           "actividad": {
@@ -91,10 +91,10 @@
               10,
               14,
               13,
-              3
+              4
             ],
             "actores_60d": {
-              "Claude": 62,
+              "Claude": 63,
               "Emi": 6,
               "ChatGPT · Codex": 1
             }
@@ -2284,9 +2284,9 @@
           19,
           60,
           64,
-          28
+          29
         ],
-        "esta_semana": 28,
+        "esta_semana": 29,
         "semana_pasada": 64,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2446,10 +2446,10 @@
       91,
       95,
       82,
-      29
+      30
     ],
     "actores_60d": {
-      "Claude": 553,
+      "Claude": 554,
       "Emi": 524,
       "GitHub Actions": 40,
       "ChatGPT · Codex": 39

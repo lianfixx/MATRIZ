@@ -27,8 +27,8 @@ Matriz documental de Emi para Castorena Abogados. Aquí están las cinco tablas 
 
 Skills: `matriz-castorena`
 
-Último registro: 8 dic 2026 · Regla: las siete tablas siempre vigentes en Drive · Agente: Claude (Opus 5.5, sesión con Emi)
-Pendiente: Emi regresa el conector Google Drive a su cuenta personal; Escritorio e iCloud siguen sin enlazar.
+Último registro: 8 dic 2026 · TFCA v5 vigente (revisión a fondo) e INDEP v30 indexado · Agente: Claude (Fable 5.2, subagente de la sesión con Emi)
+Pendiente: subir la TFCA v5 a Drive con el nombre fijo y pasar la v4 a Anteriores (agente principal); releer la INDEP v30 en Drive; Escritorio e iCloud siguen sin enlazar; dudas en el cierre (fecha del adhesivo del [expediente] y copias certificadas de [expediente] y [expediente]).
 
 ### INDEP (privado)
 
