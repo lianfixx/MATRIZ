@@ -4,9 +4,9 @@ cerebro: "Castorena"
 visibilidad: "público"
 ultimo_cambio: 2026-12-08
 skills: 1
-commits_8_semanas: 71
-ultimo_agente: "Claude (Fable 5.2, sesión con Emi)"
-pendiente: "Escritorio e iCloud, cuando Emi enlace la Mac."
+commits_8_semanas: 72
+ultimo_agente: "Claude (Opus 5.5, subagente de la sesión con Emi)"
+pendiente: "Escritorio e iCloud (Mac no enlazada)."
 github: "https://github.com/lianfixx/Cerebro-Castorena-"
 tags:
   - "repo"
@@ -28,12 +28,12 @@ Matriz documental de Emi para Castorena Abogados. Aquí están las cinco tablas 
 
 ## Últimos registros
 
+- 8 dic 2026 · TFCA v6 e INDEP v31 vigentes, en GitHub y en Drive · Agente: Claude (Opus 5.5, subagente de la sesión con Emi)
 - 8 dic 2026 · Drive al día: INDEP v30 y TFCA v5 con nombre fijo y comprobadas · Agente: Claude (Fable 5.2, sesión con Emi)
 - 8 dic 2026 · TFCA v5 vigente (revisión a fondo) e INDEP v30 indexado · Agente: Claude (Fable 5.2, subagente de la sesión con Emi)
 - 8 dic 2026 · Regla: las siete tablas siempre vigentes en Drive · Agente: Claude (Opus 5.5, sesión con Emi)
 - 8 dic 2026 · Drive sincronizado y carpeta maestra de expedientes · Agente: Claude (Opus 5.5, sesión con Emi)
-- 8 dic 2026 · Cierre diario programado (18:45): sin cambios · Agente: Claude Code (ejecución programada)
 
 ## Pendiente más reciente
 
-Escritorio e iCloud, cuando Emi enlace la Mac.
+Escritorio e iCloud (Mac no enlazada).

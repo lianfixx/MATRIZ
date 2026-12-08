@@ -25,6 +25,12 @@
           "registro": [
             {
               "fecha": "2026-12-08",
+              "titulo": "TFCA v6 e INDEP v31 vigentes, en GitHub y en Drive",
+              "agente": "Claude (Opus 5.5, subagente de la sesión con Emi)",
+              "pendiente": "Escritorio e iCloud (Mac no enlazada)."
+            },
+            {
+              "fecha": "2026-12-08",
               "titulo": "Drive al día: INDEP v30 y TFCA v5 con nombre fijo y comprobadas",
               "agente": "Claude (Fable 5.2, sesión con Emi)",
               "pendiente": "Escritorio e iCloud, cuando Emi enlace la Mac."
@@ -64,12 +70,6 @@
               "titulo": "Cierre diario programado (18:45): maestro INDEP v27 copiado a la matriz",
               "agente": "Claude Code (ejecución programada)",
               "pendiente": "Emi sube INDEP v27 y Concentrado 19013131d8dd a Drive, Escritorio e iCloud."
-            },
-            {
-              "fecha": "2026-12-02",
-              "titulo": "TFCA: tabla bf90cf2ccc6d vigente y documento maestro v3",
-              "agente": "Claude (Opus 5.5), sesión con Emi.",
-              "pendiente": "bitácora de la visita de hoy a Salas; Escritorio e iCloud."
             }
           ],
           "actividad": {
@@ -91,10 +91,10 @@
               10,
               14,
               13,
-              5
+              6
             ],
             "actores_60d": {
-              "Claude": 64,
+              "Claude": 65,
               "Emi": 6,
               "ChatGPT · Codex": 1
             }
@@ -2284,9 +2284,9 @@
           19,
           60,
           64,
-          37
+          38
         ],
-        "esta_semana": 37,
+        "esta_semana": 38,
         "semana_pasada": 64,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2446,10 +2446,10 @@
       91,
       95,
       82,
-      38
+      39
     ],
     "actores_60d": {
-      "Claude": 562,
+      "Claude": 563,
       "Emi": 524,
       "GitHub Actions": 40,
       "ChatGPT · Codex": 39
