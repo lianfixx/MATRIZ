@@ -16,7 +16,7 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 
 | Cerebro | Repos | Esta semana | Sin movimiento | Pendientes | Qué es |
 |---|---|---|---|---|---|
-| [[Castorena]] | 4 | 15 commits | 0 días | 0 | Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP, escritos y monitor del DOF. |
+| [[Castorena]] | 4 | 16 commits | 0 días | 0 | Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP, escritos y monitor del DOF. |
 | [[MILLA ABOGADOS]] | 5 | 0 commits | 34 días | 0 | El despacho de Emi: sitio, asesorías, monitoreo de expedientes, captación e Impulso Libre. |
 | [[Acción Tlalnepantla]] | 1 | 0 commits | 34 días | 0 | Acción Política Juvenil Tlalnepantla (PAN): sitio, formatos, eventos y materiales. |
 | [[Contenido y video]] | 8 | 1 commits | 0 días | 0 | Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio, X, Instagram, TikTok, LinkedIn, la matriz de redes (REDES) e historias de Instagram. |
@@ -27,10 +27,10 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 
 ## Lo último que se hizo
 
+- 8 dic 2026 · **Cerebro-Castorena-** · Regla: las siete tablas siempre vigentes en Drive · Agente: Claude (Opus 5.5, sesión con Emi)
 - 8 dic 2026 · **Cerebro-Castorena-** · Drive sincronizado y carpeta maestra de expedientes · Agente: Claude (Opus 5.5, sesión con Emi)
 - 8 dic 2026 · **Cerebro-Castorena-** · Cierre diario programado (18:45): sin cambios · Agente: Claude Code (ejecución programada)
 - 6 dic 2026 · **TikTok** · Fuentes de TikTok verificadas · Agente: GitHub Actions (workflow fuentes.yml)
-- 3 dic 2026 · **Cerebro-Castorena-** · Cierre diario programado (18:44): maestro INDEP v29 copiado a la matriz · Agente: Claude Code (ejecución programada)
 - 3 dic 2026 · **dof-juridico-monitor** · Paquete · número de página en el Word aunque la librería parta el campo · Agente: Claude Code (Opus 5.5), revisión programada de la sesión de chat de Emi
 - 2 dic 2026 · **dof-juridico-monitor** · Skill 1.6.2 · título de SKILL.md al día · Agente: Claude Code (sesión de chat de Emi, claude-fable-5-2)
 - 1 dic 2026 · **dof-juridico-monitor** · Skill 1.6.2 · el cierre hace el relevo si la noche no corrió · Agente: Claude Code (sesión de chat de Emi, claude-fable-5-2)

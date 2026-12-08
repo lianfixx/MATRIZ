@@ -27,8 +27,8 @@ Matriz documental de Emi para Castorena Abogados. Aquí están las cinco tablas 
 
 Skills: `matriz-castorena`
 
-Último registro: 8 dic 2026 · Drive sincronizado y carpeta maestra de expedientes · Agente: Claude (Opus 5.5, sesión con Emi)
-Pendiente: Escritorio e iCloud siguen sin enlazar (Concentrado 19013131d8dd, INDEP v29 y TFCA v4).
+Último registro: 8 dic 2026 · Regla: las siete tablas siempre vigentes en Drive · Agente: Claude (Opus 5.5, sesión con Emi)
+Pendiente: Emi regresa el conector Google Drive a su cuenta personal; Escritorio e iCloud siguen sin enlazar.
 
 ### INDEP (privado)
 

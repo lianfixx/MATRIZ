@@ -25,6 +25,12 @@
           "registro": [
             {
               "fecha": "2026-12-08",
+              "titulo": "Regla: las siete tablas siempre vigentes en Drive",
+              "agente": "Claude (Opus 5.5, sesión con Emi)",
+              "pendiente": "Emi regresa el conector Google Drive a su cuenta personal; Escritorio e iCloud siguen sin enlazar."
+            },
+            {
+              "fecha": "2026-12-08",
               "titulo": "Drive sincronizado y carpeta maestra de expedientes",
               "agente": "Claude (Opus 5.5, sesión con Emi)",
               "pendiente": "Escritorio e iCloud siguen sin enlazar (Concentrado 19013131d8dd, INDEP v29 y TFCA v4)."
@@ -64,12 +70,6 @@
               "titulo": "Corrección: fecha de auditoría del 02/12 en ESTADO.json",
               "agente": "Claude (Opus 5.5), sesión con Emi",
               "pendiente": ""
-            },
-            {
-              "fecha": "2026-12-02",
-              "titulo": "Tabla TFCA 383013436b7b vigente (SISE) y sentencia del [expediente]",
-              "agente": "Claude (Opus 5.5), sesión con Emi",
-              "pendiente": "Escritorio e iCloud."
             }
           ],
           "actividad": {
@@ -91,10 +91,10 @@
               10,
               14,
               13,
-              2
+              3
             ],
             "actores_60d": {
-              "Claude": 61,
+              "Claude": 62,
               "Emi": 6,
               "ChatGPT · Codex": 1
             }
@@ -2284,9 +2284,9 @@
           19,
           60,
           64,
-          15
+          16
         ],
-        "esta_semana": 15,
+        "esta_semana": 16,
         "semana_pasada": 64,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2446,10 +2446,10 @@
       91,
       95,
       82,
-      16
+      17
     ],
     "actores_60d": {
-      "Claude": 540,
+      "Claude": 541,
       "Emi": 528,
       "GitHub Actions": 40,
       "ChatGPT · Codex": 39
