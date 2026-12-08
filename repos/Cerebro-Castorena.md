@@ -4,9 +4,9 @@ cerebro: "Castorena"
 visibilidad: "público"
 ultimo_cambio: 2026-12-08
 skills: 1
-commits_8_semanas: 67
-ultimo_agente: "Claude Code (ejecución programada)"
-pendiente: "Emi sube INDEP v29 y Concentrado 19013131d8dd a Drive, Escritorio e iCloud."
+commits_8_semanas: 68
+ultimo_agente: "Claude (Opus 5.5, sesión con Emi)"
+pendiente: "Escritorio e iCloud siguen sin enlazar (Concentrado 19013131d8dd, INDEP v29 y TFCA v4)."
 github: "https://github.com/lianfixx/Cerebro-Castorena-"
 tags:
   - "repo"
@@ -28,12 +28,12 @@ Matriz documental de Emi para Castorena Abogados. Aquí están las cinco tablas 
 
 ## Últimos registros
 
+- 8 dic 2026 · Drive sincronizado y carpeta maestra de expedientes · Agente: Claude (Opus 5.5, sesión con Emi)
 - 8 dic 2026 · Cierre diario programado (18:45): sin cambios · Agente: Claude Code (ejecución programada)
 - 3 dic 2026 · Cierre diario programado (18:44): maestro INDEP v29 copiado a la matriz · Agente: Claude Code (ejecución programada)
 - 2 dic 2026 · Cierre diario programado (18:45): maestro INDEP v27 copiado a la matriz · Agente: Claude Code (ejecución programada)
 - 2 dic 2026 · TFCA: tabla bf90cf2ccc6d vigente y documento maestro v3 · Agente: Claude (Opus 5.5), sesión con Emi.
-- 2 dic 2026 · TFCA: fuentes de la auditoría SISE · Agente: Claude (Opus 5.5), sesión con Emi.
 
 ## Pendiente más reciente
 
-Emi sube INDEP v29 y Concentrado 19013131d8dd a Drive, Escritorio e iCloud.
+Escritorio e iCloud siguen sin enlazar (Concentrado 19013131d8dd, INDEP v29 y TFCA v4).

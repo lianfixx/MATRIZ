@@ -25,6 +25,12 @@
           "registro": [
             {
               "fecha": "2026-12-08",
+              "titulo": "Drive sincronizado y carpeta maestra de expedientes",
+              "agente": "Claude (Opus 5.5, sesión con Emi)",
+              "pendiente": "Escritorio e iCloud siguen sin enlazar (Concentrado 19013131d8dd, INDEP v29 y TFCA v4)."
+            },
+            {
+              "fecha": "2026-12-08",
               "titulo": "Cierre diario programado (18:45): sin cambios",
               "agente": "Claude Code (ejecución programada)",
               "pendiente": "Emi sube INDEP v29 y Concentrado 19013131d8dd a Drive, Escritorio e iCloud."
@@ -64,12 +70,6 @@
               "titulo": "Tabla TFCA 383013436b7b vigente (SISE) y sentencia del [expediente]",
               "agente": "Claude (Opus 5.5), sesión con Emi",
               "pendiente": "Escritorio e iCloud."
-            },
-            {
-              "fecha": "2026-12-02",
-              "titulo": "Transcripción del cuaderno de amparo [expediente] ([expediente]) en fuentes/tfca",
-              "agente": "Claude (Opus 5.5), sesión con Emi",
-              "pendiente": "ninguno nuevo."
             }
           ],
           "actividad": {
@@ -91,10 +91,10 @@
               10,
               14,
               13,
-              1
+              2
             ],
             "actores_60d": {
-              "Claude": 60,
+              "Claude": 61,
               "Emi": 6,
               "ChatGPT · Codex": 1
             }
@@ -2284,9 +2284,9 @@
           19,
           60,
           64,
-          12
+          13
         ],
-        "esta_semana": 12,
+        "esta_semana": 13,
         "semana_pasada": 64,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2446,10 +2446,10 @@
       91,
       95,
       82,
-      13
+      14
     ],
     "actores_60d": {
-      "Claude": 537,
+      "Claude": 538,
       "Emi": 528,
       "GitHub Actions": 40,
       "ChatGPT · Codex": 39
