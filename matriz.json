@@ -25,6 +25,12 @@
           "registro": [
             {
               "fecha": "2026-12-10",
+              "titulo": "Libro único 1c44364af3ca: ADR [expediente] desechado (ID 3)",
+              "agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
+              "pendiente": "originales en la SCJN; regenerar reporte y Panel; Escritorio e iCloud."
+            },
+            {
+              "fecha": "2026-12-10",
               "titulo": "Libro único e71e121e2cfb: Alamillo (D.A. [expediente]) y Farmacias Moga",
               "agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
               "pendiente": "quejoso y acto reclamado del D.A. [expediente]; fecha de entrega del memorándum; regenerar reporte y Panel; Escritorio e iCloud."
@@ -64,12 +70,6 @@
               "titulo": "Cierre diario sin cambios",
               "agente": "Claude Code (ejecución programada)",
               "pendiente": "Escritorio e iCloud, al final."
-            },
-            {
-              "fecha": "2026-12-08",
-              "titulo": "INDEP v37 vigente, en GitHub y en Drive",
-              "agente": "Claude (Opus 5.5, subagente de la sesión con Emi)",
-              "pendiente": "Escritorio e iCloud, al final."
             }
           ],
           "actividad": {
@@ -91,10 +91,10 @@
               10,
               14,
               13,
-              19
+              20
             ],
             "actores_60d": {
-              "Claude": 78,
+              "Claude": 79,
               "Emi": 6,
               "ChatGPT · Codex": 1
             }
@@ -2284,9 +2284,9 @@
           19,
           60,
           64,
-          102
+          103
         ],
-        "esta_semana": 102,
+        "esta_semana": 103,
         "semana_pasada": 64,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2446,10 +2446,10 @@
       91,
       95,
       84,
-      107
+      108
     ],
     "actores_60d": {
-      "Claude": 631,
+      "Claude": 632,
       "Emi": 512,
       "GitHub Actions": 42,
       "ChatGPT · Codex": 39
