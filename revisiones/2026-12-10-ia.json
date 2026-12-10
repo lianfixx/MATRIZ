@@ -1,0 +1,43 @@
+{
+ "formato": "matriz-revision-ia-v1",
+ "fecha": "2026-12-10",
+ "estado": "ok",
+ "usos": [
+  {
+   "tarea": "retroalimentacion",
+   "modelo": "claude-sonnet-5-5",
+   "entrada": 3914,
+   "salida": 2396,
+   "costo_usd": 0.031788
+  }
+ ],
+ "costo_usd": 0.031788,
+ "descartados_por_verificacion": 10,
+ "sha256_entrada": "dc6c8a256442623767a6b15108310f08dcf7935975b8047bd04e6e479b5f333f",
+ "sha256_salida": "067c2b670f16b71009ad00eb6f4d9a9685cab2378b08519fcbe84f8252b85043",
+ "run_id": "48633828632",
+ "commit_base": "18378a5c8795adb2e7c51a3d71db1a78825dfe53",
+ "pulso": [
+  "Cerebro-Castorena concentró casi toda la actividad: 108 commits contra 64 de la semana pasada.",
+  "El 8 y 9 de diciembre se publicaron muchas versiones de las tablas TFCA e INDEP, en GitHub y en Drive.",
+  "El Libro único del despacho se actualizó el 9 y el 10 de diciembre, con seis entregas el día 10.",
+  "contenido-y-video (3 contra 7) y productos (2 contra 5) bajaron; herramientas y sitios-web no tuvieron commits esta semana.",
+  "milla-abogados y accion-tlalnepantla llevan 36 días sin movimiento y estudio 15."
+ ],
+ "repetido": [],
+ "fallos": [
+  {
+   "texto": "El lector por API del DOF dejaba la entrega en PARCIAL cuando la última página venía en blanco; se corrigió el 10 de diciembre.",
+   "repos": [
+    "dof-juridico-monitor"
+   ],
+   "dias": [
+    "2026-12-10"
+   ]
+  }
+ ],
+ "hecho_a_mano": [],
+ "propuestas": [],
+ "clasificacion": [],
+ "preguntar_a_emi": []
+}
