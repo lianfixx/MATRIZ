@@ -1,7 +1,7 @@
 ---
 tipo: "cerebro"
 repos: 2
-ultimo_cambio: 2026-12-02
+ultimo_cambio: 2026-12-09
 tags:
   - "cerebro"
 generado: "tools/generar.py · no editar a mano: se reescribe cada día"
@@ -15,7 +15,7 @@ Parte de la [[MATRIZ]].
 
 ## Repositorios
 
-- [[PANEL-FIRMA|PANEL-FIRMA-]] · privado · 2 dic 2026
+- [[PANEL-FIRMA|PANEL-FIRMA-]] · privado · 9 dic 2026
 - [[mes|mes.]] · público · 25 nov 2026
 
 ## Skills instaladas en Claude
