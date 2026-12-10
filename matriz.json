@@ -25,6 +25,12 @@
           "registro": [
             {
               "fecha": "2026-12-10",
+              "titulo": "Libro único 3126408f617d: amparo [expediente] (ID 9) y novedades en el reporte",
+              "agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
+              "pendiente": "juzgado auxiliar, sentido de la queja y número de la revisión; Panel; Escritorio e iCloud."
+            },
+            {
+              "fecha": "2026-12-10",
               "titulo": "Libro único 76d494c81404: acuse de firmeza de Visión Comercial (ID 6)",
               "agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
               "pendiente": "promoción al Sexto Colegiado; regenerar el resto del reporte y el Panel; Escritorio e iCloud."
@@ -64,12 +70,6 @@
               "titulo": "Cierre diario sin cambios",
               "agente": "Claude Code (ejecución programada)",
               "pendiente": "Escritorio e iCloud, al final."
-            },
-            {
-              "fecha": "2026-12-09",
-              "titulo": "TFCA v12 e INDEP v39 vigentes, en GitHub y en Drive",
-              "agente": "Claude (Opus 5.5, subagente de la sesión con Emi)",
-              "pendiente": "confirmar con Emi el «[expediente]»; Escritorio e iCloud, al final."
             }
           ],
           "actividad": {
@@ -91,10 +91,10 @@
               10,
               14,
               13,
-              21
+              22
             ],
             "actores_60d": {
-              "Claude": 80,
+              "Claude": 81,
               "Emi": 6,
               "ChatGPT · Codex": 1
             }
@@ -2284,9 +2284,9 @@
           19,
           60,
           64,
-          105
+          106
         ],
-        "esta_semana": 105,
+        "esta_semana": 106,
         "semana_pasada": 64,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2446,10 +2446,10 @@
       91,
       95,
       84,
-      110
+      111
     ],
     "actores_60d": {
-      "Claude": 634,
+      "Claude": 635,
       "Emi": 512,
       "GitHub Actions": 42,
       "ChatGPT · Codex": 39

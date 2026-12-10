@@ -4,9 +4,9 @@ cerebro: "Castorena"
 visibilidad: "público"
 ultimo_cambio: 2026-12-10
 skills: 1
-commits_8_semanas: 87
+commits_8_semanas: 88
 ultimo_agente: "Claude Code (sesión con Emi; claude-opus-5-5)"
-pendiente: "promoción al Sexto Colegiado; regenerar el resto del reporte y el Panel; Escritorio e iCloud."
+pendiente: "juzgado auxiliar, sentido de la queja y número de la revisión; Panel; Escritorio e iCloud."
 github: "https://github.com/lianfixx/Cerebro-Castorena-"
 tags:
   - "repo"
@@ -28,12 +28,12 @@ Matriz documental de Emi para Castorena Abogados. Aquí están las cinco tablas 
 
 ## Últimos registros
 
+- 10 dic 2026 · Libro único 3126408f617d: amparo [expediente] (ID 9) y novedades en el reporte · Agente: Claude Code (sesión con Emi; claude-opus-5-5)
 - 10 dic 2026 · Libro único 76d494c81404: acuse de firmeza de Visión Comercial (ID 6) · Agente: Claude Code (sesión con Emi; claude-opus-5-5)
 - 10 dic 2026 · Libro único 1c44364af3ca: ADR [expediente] desechado (ID 3) · Agente: Claude Code (sesión con Emi; claude-opus-5-5)
 - 10 dic 2026 · Libro único e71e121e2cfb: Alamillo (D.A. [expediente]) y Farmacias Moga · Agente: Claude Code (sesión con Emi; claude-opus-5-5)
 - 9 dic 2026 · Libro único del despacho, segunda versión (correcciones de la auditoría) · Agente: Claude (subagente de la sesión con Emi; claude-fable-5-2)
-- 9 dic 2026 · Libro único de las tablas del despacho sin INDEP, con reporte y datos del Panel · Agente: Claude (subagente de la sesión con Emi; claude-opus-5-5)
 
 ## Pendiente más reciente
 
-promoción al Sexto Colegiado; regenerar el resto del reporte y el Panel; Escritorio e iCloud.
+juzgado auxiliar, sentido de la queja y número de la revisión; Panel; Escritorio e iCloud.
