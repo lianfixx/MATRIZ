@@ -27,8 +27,8 @@ Matriz documental de Emi para Castorena Abogados. Aquí están las cinco tablas 
 
 Skills: `matriz-castorena`
 
-Último registro: 9 dic 2026 · TFCA v13 e INDEP v40 vigentes, en GitHub y en Drive · Agente: Claude (Opus 5.5, subagente de la sesión con Emi)
-Pendiente: que Emi confirme el [expediente]; Escritorio e iCloud, al final.
+Último registro: 9 dic 2026 · Libro único de las tablas del despacho sin INDEP, con reporte y datos del Panel · Agente: Claude (subagente de la sesión con Emi; claude-opus-5-5)
+Pendiente: decisiones de Emi (altas, ID 5 y 6, vigencia de No laborales, ID 24 a 34); Escritorio e iCloud; no se localizó un «Prompt Maestro» como documento.
 
 ### INDEP (privado)
 

@@ -25,6 +25,12 @@
           "registro": [
             {
               "fecha": "2026-12-09",
+              "titulo": "Libro único de las tablas del despacho sin INDEP, con reporte y datos del Panel",
+              "agente": "Claude (subagente de la sesión con Emi; claude-opus-5-5)",
+              "pendiente": "decisiones de Emi (altas, ID 5 y 6, vigencia de No laborales, ID 24 a 34); Escritorio e iCloud; no se localizó un «Prompt Maestro» como documento."
+            },
+            {
+              "fecha": "2026-12-09",
               "titulo": "TFCA v13 e INDEP v40 vigentes, en GitHub y en Drive",
               "agente": "Claude (Opus 5.5, subagente de la sesión con Emi)",
               "pendiente": "que Emi confirme el [expediente]; Escritorio e iCloud, al final."
@@ -64,12 +70,6 @@
               "titulo": "TFCA v10 e INDEP v35 vigentes, en GitHub y en Drive",
               "agente": "Claude (Opus 5.5, subagente de la sesión con Emi)",
               "pendiente": "[expediente] (si el apersonamiento en el Colegiado fue electrónico o hay poder por recoger; acuerdo de la Tercera Sala); Escritorio e iCloud, al final."
-            },
-            {
-              "fecha": "2026-12-08",
-              "titulo": "TFCA v9 e INDEP v34 vigentes, en GitHub y en Drive",
-              "agente": "Claude (Opus 5.5, subagente de la sesión con Emi)",
-              "pendiente": "si la copia que Emi recogió en la Quinta Sala era del [expediente]; Escritorio e iCloud, al final."
             }
           ],
           "actividad": {
@@ -91,10 +91,10 @@
               10,
               14,
               13,
-              16
+              17
             ],
             "actores_60d": {
-              "Claude": 75,
+              "Claude": 76,
               "Emi": 6,
               "ChatGPT · Codex": 1
             }
@@ -2284,9 +2284,9 @@
           19,
           60,
           64,
-          85
+          86
         ],
-        "esta_semana": 85,
+        "esta_semana": 86,
         "semana_pasada": 64,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2446,10 +2446,10 @@
       91,
       95,
       82,
-      87
+      88
     ],
     "actores_60d": {
-      "Claude": 610,
+      "Claude": 611,
       "Emi": 512,
       "GitHub Actions": 41,
       "ChatGPT · Codex": 39
