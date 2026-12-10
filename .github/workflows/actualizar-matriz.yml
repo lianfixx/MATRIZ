@@ -6,6 +6,8 @@ name: Actualizar la Matriz
 # cada edición desde el panel. De paso lanza las tareas por API que toquen (tools/lanzador.py). El reloj de GitHub es el último respaldo: medido el 23/11/2026, de sus
 # 96 turnos diarios dispara 3 o 4.
 # Solo guarda (y el panel solo se publica) si algo cambió. No escribe en ningún otro repositorio.
+# En cada vuelta corre también el Vigilante (tools/vigilante.py, docs/VIGILANTE.md): revisa que todo haya
+# corrido y esté al día, relanza lo simple y abre un único aviso (Issue) si algo necesita a Emi.
 # MATRIZ_RESERVADOS (opcional): nombres de clientes que nunca se publican, separados por coma.
 # Para leer los privados necesita el secreto MATRIZ_TOKEN: un token de GitHub de grano fino,
 # de solo lectura («Contents: Read-only») sobre los repositorios de lianfixx. Sin él, la Matriz
@@ -23,6 +25,14 @@ on:
         description: "Prueba del lanzador: AAAA-MM-DDTHH:MM (hora de México) como si fuera esa hora; lanza de verdad"
         type: string
         default: ""
+      vigilante_simulacro:
+        description: "Prueba del vigilante: AAAA-MM-DDTHH:MM (hora de México); no guarda, relanza una tarea y abre y cierra un aviso de prueba"
+        type: string
+        default: ""
+      rutinas:
+        description: "Latido de las rutinas de Claude (JSON que manda «Vigilante · relevo»: solo nombres, horarios, fechas y resultados)"
+        type: string
+        default: ""
   push:
     branches: [main]
     paths: ["matriz.config.json", "inventario.json", "EMI.md", "tools/**", "tablero/**", "proyectos/**"]
@@ -38,8 +48,8 @@ on:
 
 permissions:
   contents: write
-  issues: write # solo para los avisos de la segunda red de privacidad y del Guardián (solo conteos)
-  actions: write # solo para que el lanzador dispare «Inteligencia semanal (API)» en este mismo repositorio
+  issues: write # solo para los avisos de la segunda red de privacidad, del Guardián y del Vigilante (solo nombres, estados y conteos)
+  actions: write # solo para que el lanzador dispare «Inteligencia semanal (API)» y el Vigilante vuelva a publicar el panel, en este mismo repositorio
 
 concurrency:
   group: actualizar-matriz
@@ -148,6 +158,22 @@ jobs:
           REDES_CLAUDE_LLAVE: ${{ secrets.REDES_CLAUDE_LLAVE }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python3 tools/redes_api.py
+      # Vigilante (pedido de Emi, 10/12/2026): sin IA y sin costo. Lee estados, fechas y conteos; relanza una vez
+      # lo que no corrió en su ventana; avisa con un único Issue. Nunca tumba la vuelta (continue-on-error).
+      - name: Vigilante (revisa, repara lo simple y avisa)
+        continue-on-error: true
+        timeout-minutes: 4
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LANZADOR_TOKEN: ${{ secrets.LANZADOR_TOKEN }}
+          MATRIZ_TOKEN: ${{ secrets.MATRIZ_TOKEN }}
+          MATRIZ_RESERVADOS: ${{ secrets.MATRIZ_RESERVADOS }}
+          VIGILANTE_PANELES: ${{ vars.VIGILANTE_PANELES }}
+          RUTINAS: ${{ inputs.rutinas || '' }}
+          SIMULACRO: ${{ inputs.vigilante_simulacro || '' }}
+        run: |
+          if [ -n "$SIMULACRO" ]; then python3 tools/vigilante.py --simulacro --ahora "$SIMULACRO" | tee -a "$GITHUB_STEP_SUMMARY"
+          else python3 tools/vigilante.py | tee -a "$GITHUB_STEP_SUMMARY"; fi
       - name: Generar
         env:
           MATRIZ_TOKEN: ${{ secrets.MATRIZ_TOKEN }}

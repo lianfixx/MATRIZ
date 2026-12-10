@@ -1,5 +1,15 @@
 # Cambios
 
+## 2026-12-10 · Vigilante de las automatizaciones
+
+- Agente: Claude Code (sesión con Emi en Claude Duet)
+- Solicitud: Emi, 10/12/2026: pidió una sesión vigilante de que todo vaya perfecto, esté actualizado y corra bien, y que si algo falla lo arregle y lo supla.
+- Diagnóstico: nadie vigilaba a los vigilantes. Del 4 al 7/12/2026 las rutinas de la suscripción no corrieron y nada avisó (faltaron los cierres del Cerebro del 29/11 y del 4, 5 y 6/12). Los workflows por API terminan en verde aunque el programa no haya podido trabajar (el seguimiento INDEP estuvo del 26/11 al 2/12 en «no_configurado» y el boletín TFCA del 30/11 al 9/12 en «seco»). El Guardián revisa seguridad, no que las cosas corran.
+- Cambios: `tools/vigilante.py` (nuevo) corre en cada vuelta de «Actualizar la Matriz», sin IA y sin costo. Revisa el bucle, el panel, las tareas del lanzador, la lectura de boletines, las tablas, el correo y el reporte de INDEP, el cierre del Cerebro, el Guardián, Redes, las integraciones, los paneles en línea, los vencimientos y el latido de las rutinas de Claude. Relanza una vez la tarea por API que no corrió en su ventana y la publicación del panel que falló. Avisa con un único Issue («Vigilante: algo necesita atención») que se abre, se actualiza y se cierra solo. Deja el estado en `automatizaciones/vigilante.json` y `automatizaciones/VIGILANTE.md`. De los repositorios privados solo publica estados de una lista cerrada, fechas y conteos. El workflow gana el paso «Vigilante» y dos entradas: `vigilante_simulacro` (prueba de punta a punta) y `rutinas` (latido que manda la rutina de relevo). No se tocó `tools/lanzador.py`: el vigilante solo lee su tabla.
+- Archivos: `tools/vigilante.py`, `tools/test_vigilante.py`, `docs/VIGILANTE.md`, `.github/workflows/actualizar-matriz.yml` y este registro.
+- Verificación: `python3 -m unittest discover -s tools -p 'test_*.py'` (132 pruebas, 46 nuevas, sin red); corrida en seco contra los datos reales del 10/12/2026: 19 piezas en orden y ninguna falla; las salidas pasan sin cambios por el filtro de privacidad de la Matriz (`generar.reservar`).
+- Pendiente: crear en Claude la rutina «Vigilante · relevo» (latido diario de las rutinas y reparaciones que piden criterio); la variable `VIGILANTE_PANELES` para vigilar los paneles que no son públicos; mostrar el vigilante en el panel de la Matriz.
+
 ## 2026-12-10 · Revisión semanal de la IA (API)
 
 - Agente: GitHub Actions · API de Claude (claude-sonnet-5-5)
