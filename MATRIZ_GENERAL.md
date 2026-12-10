@@ -70,14 +70,14 @@ Avisos: repositorio nuevo sin cerebro: 3 repositorios privados (nombre reservado
 
 ## Guardián (seguridad y privacidad)
 
-**34/100 · En riesgo** · revisión del 9 dic 2026. Audita todos los repositorios: llaves, historial de Git, credenciales, accesos, qué sale, datos de clientes, memoria para IA y origen de las skills. Aquí solo hay conteos; el detalle es privado (ver `docs/GUARDIAN.md`).
+**46/100 · En riesgo** · revisión del 9 dic 2026. Audita todos los repositorios: llaves, historial de Git, credenciales, accesos, qué sale, datos de clientes, memoria para IA y origen de las skills. Aquí solo hay conteos; el detalle es privado (ver `docs/GUARDIAN.md`).
 
 - 🔑 Llaves a la vista: Bien (3 bajo, 2 aviso)
 - 🕵️ Secretos en el historial de Git: Bien (2 aviso)
-- 🪪 Credenciales expuestas y vencimientos: Atender (1 alto, 4 bajo)
+- 🪪 Credenciales expuestas y vencimientos: Bien (4 bajo)
 - 👥 Quién tiene acceso a qué: Revisar (1 medio, 5 bajo)
 - 📡 Qué sale de tu cuenta: Bien (2 aviso)
-- 🧾 Datos de clientes y personales expuestos: En riesgo (80 crítico, 152 alto, 36 bajo)
+- 🧾 Datos de clientes y personales expuestos: En riesgo (85 crítico, 157 alto, 36 bajo)
 - 🧠 Memoria para tus IA: Bien (sin hallazgos)
 - 📦 Origen de tus skills: Bien (sin hallazgos)
 

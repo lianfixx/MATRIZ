@@ -2489,7 +2489,7 @@
   },
   "guardian": {
     "fecha": "2026-12-09",
-    "puntaje": 34,
+    "puntaje": 46,
     "veredicto": "En riesgo",
     "chequeos": {
       "llaves": {
@@ -2516,9 +2516,8 @@
       "credenciales": {
         "icono": "🪪",
         "nombre": "Credenciales expuestas y vencimientos",
-        "estado": "Atender",
+        "estado": "Bien",
         "conteo": {
-          "alto": 1,
           "bajo": 4
         },
         "por_que": "Archivos como .env, .pem o credentials.json guardan accesos completos; si se suben, se filtran todos juntos. Y una llave que vence sin aviso detiene tus automatizaciones.",
@@ -2550,8 +2549,8 @@
         "nombre": "Datos de clientes y personales expuestos",
         "estado": "En riesgo",
         "conteo": {
-          "critico": 80,
-          "alto": 152,
+          "critico": 85,
+          "alto": 157,
           "bajo": 36
         },
         "por_que": "Expedientes, CURP, RFC, teléfonos o nombres de clientes en un repositorio público violan el secreto profesional y la protección de datos personales, aunque sea en un archivo viejo.",
@@ -2633,7 +2632,7 @@
       },
       {
         "fecha": "2026-12-09",
-        "puntaje": 34
+        "puntaje": 46
       }
     ]
   }
