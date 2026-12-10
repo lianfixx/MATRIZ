@@ -27,8 +27,8 @@ Matriz documental de Emi para Castorena Abogados. Aquí están las cinco tablas 
 
 Skills: `matriz-castorena`
 
-Último registro: 9 dic 2026 · Libro único de las tablas del despacho sin INDEP, con reporte y datos del Panel · Agente: Claude (subagente de la sesión con Emi; claude-opus-5-5)
-Pendiente: decisiones de Emi (altas, ID 5 y 6, vigencia de No laborales, ID 24 a 34); Escritorio e iCloud; no se localizó un «Prompt Maestro» como documento.
+Último registro: 9 dic 2026 · Libro único del despacho, segunda versión (correcciones de la auditoría) · Agente: Claude (subagente de la sesión con Emi; claude-fable-5-2)
+Pendiente: decisiones de Emi; leer la sentencia del [expediente] y los PDF del [expediente]; Escritorio e iCloud.
 
 ### INDEP (privado)
 
