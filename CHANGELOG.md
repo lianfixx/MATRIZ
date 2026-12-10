@@ -1,5 +1,14 @@
 # Cambios
 
+## 2026-12-10 · Vigilante: el latido de las rutinas fuera de la bitácora (registro del commit f765615)
+
+- Agente: Claude Code (sesión con Emi en Claude Duet)
+- Solicitud: Emi, 10/12/2026: el vigilante de las automatizaciones.
+- Cambios (hechos en el commit `f765615`): el latido que manda la rutina de relevo se lee del evento del workflow y ya no de una variable de entorno, para que no se imprima en la bitácora pública antes del filtro de privacidad; la guía aclara de qué depende el correo del aviso.
+- Corrección del registro: el commit `f765615` se publicó sin su línea «Agente:». La verificación previa había fallado y la publicación iba encadenada en el mismo comando, así que salió de todos modos; el control «Registro y reglas entre IA» lo marcó. Esta entrada lo registra. No se reescribió la historia.
+- Archivos: `tools/vigilante.py`, `tools/test_vigilante.py`, `docs/VIGILANTE.md`, `.github/workflows/actualizar-matriz.yml` y este registro.
+- Verificación: `python3 -m unittest discover -s tools -p 'test_*.py'` (134 pruebas, 48 del vigilante).
+
 ## 2026-12-10 · Vigilante: simulacro aprobado y Panel de la firma en la lista
 
 - Agente: Claude Code (sesión con Emi en Claude Duet)
