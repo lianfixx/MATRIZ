@@ -168,7 +168,7 @@ jobs:
           LANZADOR_TOKEN: ${{ secrets.LANZADOR_TOKEN }}
           MATRIZ_TOKEN: ${{ secrets.MATRIZ_TOKEN }}
           MATRIZ_RESERVADOS: ${{ secrets.MATRIZ_RESERVADOS }}
-          VIGILANTE_PANELES: ${{ vars.VIGILANTE_PANELES }}
+          VIGILANTE_PANELES: ${{ secrets.VIGILANTE_PANELES }}
           RUTINAS: ${{ inputs.rutinas || '' }}
           SIMULACRO: ${{ inputs.vigilante_simulacro || '' }}
         run: |

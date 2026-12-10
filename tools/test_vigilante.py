@@ -194,6 +194,13 @@ class EstadosIndep(unittest.TestCase):
 
 
 class OtrasPiezas(unittest.TestCase):
+    def test_panel_de_la_firma(self):
+        ahora = mx("2026-12-14T10:00")  # lunes
+        self.assertEqual(v.ch_panel_firma(None, ahora)["estado"], v.PEND)  # aún no publica su estado
+        self.assertEqual(v.ch_panel_firma({"fecha": "2026-12-11", "estado": "ok"}, ahora)["estado"], v.OK)  # viernes
+        self.assertEqual(v.ch_panel_firma({"fecha": "2026-12-09", "estado": "ok"}, ahora)["estado"], v.FALLA)
+        self.assertEqual(v.ch_panel_firma({"fecha": "2026-12-14", "estado": "fallo"}, ahora)["estado"], v.FALLA)
+
     def test_cierre_del_cerebro(self):
         hoy = mx("2026-12-14T18:50").astimezone(timezone.utc)
         self.assertEqual(v.ch_cierre(hoy, mx("2026-12-14T20:00"))["estado"], v.OK)

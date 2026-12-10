@@ -27,6 +27,7 @@ El resultado al día está en [`automatizaciones/VIGILANTE.md`](../automatizacio
 | Cerebro | Cierre diario, auditoría de hashes, integración | Último cambio en `cerebro/cierres` y corridas |
 | Redes | Inspiración por API | `automatizaciones/redes-api.json` |
 | Paneles | Que respondan en línea | Una petición a cada panel |
+| Paneles | Panel de la firma: que sus datos se carguen | `ESTADO_PANEL.json` de su repositorio (en espera hasta que exista) |
 | Vencimientos | Llaves, tokens y conexiones por vencer (10 días antes) | `inventario.json` y la fecha que GitHub declara para cada token |
 | Claude | Que las rutinas de la suscripción corran | Latido diario en `automatizaciones/rutinas.json` |
 
@@ -73,5 +74,6 @@ Simulacro de punta a punta: «Actualizar la Matriz» → Run workflow → `vigil
 
 - Una tarea por API nueva en `tools/lanzador.py` queda vigilada sola.
 - Otro workflow: un renglón en `FLUJOS`.
-- Un panel que no es público: la variable del repositorio `VIGILANTE_PANELES` («Nombre=https://…», separados por coma).
+- Un panel sin candado que no conviene nombrar aquí: el secreto `VIGILANTE_PANELES` («Nombre=https://…», separados por coma). Es secreto y no variable porque las variables se imprimen en la bitácora pública.
+- Un panel con candado de acceso, o cualquier pieza de un repositorio privado: que deje un archivo de estado con `fecha` (AAAA-MM-DD) y `estado` (`ok`, `fallo`…) y se suma un chequeo que lo lee. El Panel de la firma se vigila así: `ESTADO_PANEL.json` en la raíz de su repositorio, que debe escribir su carga de datos. Mientras no exista, el renglón queda «En espera».
 - Un vencimiento: `inventario.json`, en `vencimientos`.

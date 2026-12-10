@@ -50,6 +50,7 @@ MATRIZ = "lianfixx/MATRIZ"
 INDEP = "lianfixx/INDEP"
 CEREBRO = "lianfixx/Cerebro-Castorena-"
 DOF = "lianfixx/dof-trabajo"
+PANEL = "lianfixx/PANEL-FIRMA-"
 
 OK, PEND, ATEN, FALLA = "ok", "pendiente", "atencion", "falla"
 ROTULO = {OK: "En orden", PEND: "En espera", ATEN: "Atención", FALLA: "Falla"}
@@ -78,8 +79,10 @@ FLUJOS = [
      "repo": CEREBRO, "workflow": "auditoria-hashes.yml"},
 ]
 
-# Paneles públicos (ya nombrados en este repositorio). Los demás llegan por la variable VIGILANTE_PANELES
-# («Nombre=https://...», separados por coma), para no escribir aquí direcciones que no son públicas.
+# Paneles públicos (ya nombrados en este repositorio). Los demás llegan por el secreto VIGILANTE_PANELES
+# («Nombre=https://...», separados por coma): un secreto no se imprime en la bitácora pública; una variable sí.
+# Un panel con candado de acceso no se vigila por su dirección (siempre responde la pantalla de entrada):
+# se vigila por el archivo de estado que deja en su repositorio, como el Panel de la firma.
 PANELES = [("panel-matriz", "Panel de la Matriz", "https://matriz.milla-abogados.workers.dev"),
            ("panel-redes", "Panel de Redes", "https://redes.milla-abogados.workers.dev")]
 
@@ -475,6 +478,21 @@ def ch_cierre(ultimo: datetime | None, ahora: datetime) -> dict:
     return res(*base, FALLA, f"Falta el cierre {de_cuando(esperado, local.date())}; el último es {de_cuando(f, local.date())}.", "relevo", 600)
 
 
+def ch_panel_firma(estado: dict | None, ahora: datetime) -> dict:
+    """Panel de la firma: su carga de datos deja `ESTADO_PANEL.json` en su repositorio ({"fecha", "estado"})."""
+    base = ("panel-firma", "Paneles", "Panel de la firma (carga de datos)")
+    hoy = ahora.astimezone(CDMX).date()
+    if estado is None:
+        return res(*base, PEND, "Todavía no publica el estado de su carga de datos; mientras tanto no se vigila.")
+    f = _dia(estado.get("fecha"))
+    valor = estado_limpio(estado.get("estado"))
+    if valor in ESTADOS_MALOS:
+        return res(*base, FALLA, f"Su última carga quedó en «{valor}».", "relevo", 360)
+    if f is None or (hoy - f).days > 3:
+        return res(*base, FALLA, f"Sus datos no se cargan desde {cuando(f, hoy) if f else 'hace tiempo'}.", "relevo", 600)
+    return res(*base, OK, f"Datos cargados {cuando(f, hoy)}.")
+
+
 def ch_guardian(estado: dict | None, ahora: datetime) -> dict:
     base = ("guardian", "Matriz", "Guardián (revisión diaria de seguridad)")
     local = ahora.astimezone(CDMX)
@@ -814,6 +832,8 @@ def revisar(gh, ahora: datetime, raiz: Path, previo: dict | None, env: dict) -> 
             paneles.append((f"panel-extra-{i}", _texto(nombre, 60) or "Panel", url.strip()))
     for id_, nombre, url in paneles:
         intento(id_, "Paneles", nombre, lambda id_=id_, nombre=nombre, url=url: ch_panel(id_, nombre, gh.responde(url), antes.get(id_)))
+
+    intento("panel-firma", "Paneles", "Panel de la firma (carga de datos)", lambda: ch_panel_firma(gh.json(PANEL, "ESTADO_PANEL.json"), ahora))
 
     intento("vencimientos", "Vencimientos", "Llaves y conexiones",
             lambda: ch_vencimientos(leer_local(raiz, "inventario.json"), ahora, tokens=getattr(gh, "vence", None)))
