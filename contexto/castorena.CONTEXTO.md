@@ -32,7 +32,7 @@ Pendiente: decisiones de Emi; leer la sentencia del [expediente] y los PDF del [
 
 ### INDEP (privado)
 
-https://github.com/lianfixx/INDEP · último cambio: 9 dic 2026
+https://github.com/lianfixx/INDEP · último cambio: 10 dic 2026
 
 Privado: pide acceso a Emi o usa un conector de GitHub con su sesión.
 
