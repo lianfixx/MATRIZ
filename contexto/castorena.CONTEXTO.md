@@ -27,8 +27,8 @@ Matriz documental de Emi para Castorena Abogados. Aquí están las cinco tablas 
 
 Skills: `matriz-castorena`
 
-Último registro: 10 dic 2026 · Libro único 1c44364af3ca: ADR [expediente] desechado (ID 3) · Agente: Claude Code (sesión con Emi; claude-opus-5-5)
-Pendiente: originales en la SCJN; regenerar reporte y Panel; Escritorio e iCloud.
+Último registro: 10 dic 2026 · Libro único 76d494c81404: acuse de firmeza de Visión Comercial (ID 6) · Agente: Claude Code (sesión con Emi; claude-opus-5-5)
+Pendiente: promoción al Sexto Colegiado; regenerar el resto del reporte y el Panel; Escritorio e iCloud.
 
 ### INDEP (privado)
 

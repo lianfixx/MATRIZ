@@ -25,6 +25,12 @@
           "registro": [
             {
               "fecha": "2026-12-10",
+              "titulo": "Libro único 76d494c81404: acuse de firmeza de Visión Comercial (ID 6)",
+              "agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
+              "pendiente": "promoción al Sexto Colegiado; regenerar el resto del reporte y el Panel; Escritorio e iCloud."
+            },
+            {
+              "fecha": "2026-12-10",
               "titulo": "Libro único 1c44364af3ca: ADR [expediente] desechado (ID 3)",
               "agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
               "pendiente": "originales en la SCJN; regenerar reporte y Panel; Escritorio e iCloud."
@@ -64,12 +70,6 @@
               "titulo": "TFCA v12 e INDEP v39 vigentes, en GitHub y en Drive",
               "agente": "Claude (Opus 5.5, subagente de la sesión con Emi)",
               "pendiente": "confirmar con Emi el «[expediente]»; Escritorio e iCloud, al final."
-            },
-            {
-              "fecha": "2026-12-08",
-              "titulo": "Cierre diario sin cambios",
-              "agente": "Claude Code (ejecución programada)",
-              "pendiente": "Escritorio e iCloud, al final."
             }
           ],
           "actividad": {
@@ -91,10 +91,10 @@
               10,
               14,
               13,
-              20
+              21
             ],
             "actores_60d": {
-              "Claude": 79,
+              "Claude": 80,
               "Emi": 6,
               "ChatGPT · Codex": 1
             }
@@ -2284,9 +2284,9 @@
           19,
           60,
           64,
-          103
+          104
         ],
-        "esta_semana": 103,
+        "esta_semana": 104,
         "semana_pasada": 64,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2446,10 +2446,10 @@
       91,
       95,
       84,
-      108
+      109
     ],
     "actores_60d": {
-      "Claude": 632,
+      "Claude": 633,
       "Emi": 512,
       "GitHub Actions": 42,
       "ChatGPT · Codex": 39
