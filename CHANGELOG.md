@@ -1,5 +1,15 @@
 # Cambios
 
+## 2026-12-09 · La revisión semanal ya no depende de herramientas que no existen en una tarea programada
+
+- Agente: Claude Code (relevo del Guardián)
+- Solicitud: Emi, 09/12/2026, en la sesión del relevo del Guardián: «Revisa y arregla eso de porque no guarda».
+- Diagnóstico: desde el 11/11/2026 la revisión semanal no dejó ningún commit, informe (`revisiones/`), rama `claude/…` ni corrida de «Integrar tareas programadas»; `inventario.json → revisado` seguía en 2026-11-11. Sus corridas duraban cerca de un minuto. Causa: el procedimiento y la tarea empezaban por `add_repo` y `list_repos`, que no existen en una tarea programada (comprobado hoy), y la tarea se creó sin conectores (sin `list_triggers` ni Google Drive). Al no poder «adjuntar» el repositorio, terminaba sin hacer nada. Las tareas creadas después del 23/11/2026, con conectores y sin depender de `add_repo`, sí guardan.
+- Cambios: `docs/REVISION_SEMANAL.md`, pasos 1 y 2: el repositorio se toma del clon de la sesión o con `git clone`, los repositorios de `lianfixx` se listan con `gh api search/repositories` y la lista de `MATRIZ.md`, y un repositorio nuevo se lee con `gh api repos/…/contents`. La tarea programada se rehízo con las conexiones que le faltaban; la anterior queda pausada, no borrada.
+- Archivos: `docs/REVISION_SEMANAL.md` y este registro.
+- Verificación: en esta sesión programada, `add_repo` y `list_repos` no aparecen con ToolSearch; `gh api search/repositories` devuelve 34 repositorios y `gh api repos/lianfixx/redes/contents/README.md` lee el archivo.
+- Pendiente: confirmar con la primera corrida de la tarea nueva que deja su commit e informe.
+
 ## 2026-12-09 · Guardián: el triaje ya no esconde lo nuevo y el box deja de marcarse vencido
 
 - Agente: Claude Code (relevo del Guardián)
