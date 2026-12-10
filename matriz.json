@@ -24,6 +24,12 @@
           "protocolo": "1.1.0",
           "registro": [
             {
+              "fecha": "2026-12-09",
+              "titulo": "TFCA v12 e INDEP v39 vigentes, en GitHub y en Drive",
+              "agente": "Claude (Opus 5.5, subagente de la sesión con Emi)",
+              "pendiente": "confirmar con Emi el «[expediente]»; Escritorio e iCloud, al final."
+            },
+            {
               "fecha": "2026-12-08",
               "titulo": "Cierre diario sin cambios",
               "agente": "Claude Code (ejecución programada)",
@@ -64,12 +70,6 @@
               "titulo": "TFCA v7 e INDEP v32 vigentes, en GitHub y en Drive",
               "agente": "Claude (Opus 5.5, subagente de la sesión con Emi)",
               "pendiente": "Escritorio e iCloud, al final por indicación de Emi («al final va lo de iCloud»)."
-            },
-            {
-              "fecha": "2026-12-08",
-              "titulo": "TFCA v6 e INDEP v31 vigentes, en GitHub y en Drive",
-              "agente": "Claude (Opus 5.5, subagente de la sesión con Emi)",
-              "pendiente": "Escritorio e iCloud (Mac no enlazada)."
             }
           ],
           "actividad": {
@@ -91,10 +91,10 @@
               10,
               14,
               13,
-              13
+              14
             ],
             "actores_60d": {
-              "Claude": 72,
+              "Claude": 73,
               "Emi": 6,
               "ChatGPT · Codex": 1
             }
@@ -2284,9 +2284,9 @@
           19,
           60,
           64,
-          80
+          81
         ],
-        "esta_semana": 80,
+        "esta_semana": 81,
         "semana_pasada": 64,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2446,10 +2446,10 @@
       91,
       95,
       82,
-      82
+      83
     ],
     "actores_60d": {
-      "Claude": 605,
+      "Claude": 606,
       "Emi": 512,
       "GitHub Actions": 41,
       "ChatGPT · Codex": 39
