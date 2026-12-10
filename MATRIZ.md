@@ -16,7 +16,7 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 
 | Cerebro | Repos | Esta semana | Sin movimiento | Pendientes | Qué es |
 |---|---|---|---|---|---|
-| [[Castorena]] | 4 | 109 commits | 0 días | 0 | Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP, escritos y monitor del DOF. |
+| [[Castorena]] | 4 | 110 commits | 0 días | 0 | Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP, escritos y monitor del DOF. |
 | [[MILLA ABOGADOS]] | 5 | 0 commits | 36 días | 0 | El despacho de Emi: sitio, asesorías, monitoreo de expedientes, captación e Impulso Libre. |
 | [[Acción Tlalnepantla]] | 1 | 0 commits | 36 días | 0 | Acción Política Juvenil Tlalnepantla (PAN): sitio, formatos, eventos y materiales. |
 | [[Contenido y video]] | 8 | 3 commits | 0 días | 0 | Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio, X, Instagram, TikTok, LinkedIn, la matriz de redes (REDES) e historias de Instagram. |
@@ -27,9 +27,9 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 
 ## Lo último que se hizo
 
+- 10 dic 2026 · **Cerebro-Castorena-** · Libro único af6e5197813c: D.A. [expediente] de Preferencia en Deportes (ID 16) · Agente: Claude Code (sesión con Emi; claude-opus-5-5)
 - 10 dic 2026 · **Cerebro-Castorena-** · Libro único efd2172b6b20: Preferencia en Deportes (ID 16) y búsqueda del ID 15 · Agente: Claude Code (sesión con Emi; claude-opus-5-5)
 - 10 dic 2026 · **Cerebro-Castorena-** · Libro único 864873bee124: amparo [expediente] en cumplimiento (ID 14) · Agente: Claude Code (sesión con Emi; claude-opus-5-5)
-- 10 dic 2026 · **Cerebro-Castorena-** · Libro único f2fe0fe73f05: Grupo Editorial FA-C (ID 13) · Agente: Claude Code (sesión con Emi; claude-opus-5-5)
 - 10 dic 2026 · **dof-juridico-monitor** · Lector por API · la última página en blanco ya no deja la entrega en PARCIAL · Agente: Claude Code (ejecución programada)
 - 6 dic 2026 · **TikTok** · Fuentes de TikTok verificadas · Agente: GitHub Actions (workflow fuentes.yml)
 - 3 dic 2026 · **dof-juridico-monitor** · Paquete · número de página en el Word aunque la librería parta el campo · Agente: Claude Code (Opus 5.5), revisión programada de la sesión de chat de Emi
