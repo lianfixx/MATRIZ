@@ -21,14 +21,14 @@ Soy Emi (Yohualli Emiliano García Milla). Este es el cerebro «Castorena» de m
 
 ### Cerebro-Castorena- (público)
 
-https://github.com/lianfixx/Cerebro-Castorena- · último cambio: 10 dic 2026
+https://github.com/lianfixx/Cerebro-Castorena- · último cambio: 9 dic 2026
 
 Matriz documental de Emi para Castorena Abogados. Aquí están las cinco tablas de referencia, las versiones recuperadas, las reglas de trabajo y los pendientes.
 
 Skills: `matriz-castorena`
 
-Último registro: 9 dic 2026 · Cierre diario sin cambios · Agente: Claude Code (ejecución programada)
-Pendiente: Escritorio e iCloud, al final.
+Último registro: 9 dic 2026 · TFCA v13 e INDEP v40 vigentes, en GitHub y en Drive · Agente: Claude (Opus 5.5, subagente de la sesión con Emi)
+Pendiente: que Emi confirme el [expediente]; Escritorio e iCloud, al final.
 
 ### INDEP (privado)
 
