@@ -1,5 +1,14 @@
 # Cambios
 
+## 2026-12-09 · Guardián: el triaje ya no esconde lo nuevo y el box deja de marcarse vencido
+
+- Agente: Claude Code (relevo del Guardián)
+- Solicitud: Emi, 09/12/2026, en la sesión del relevo del Guardián: «Audita y corrige».
+- Cambios: (1) `tools/guardian_triaje.py` comparaba lo de hoy contra `ULTIMO.json`. Al repetir la revisión el mismo día (entrada «Repetir hoy la revisión del Guardián», la que usa el relevo para comprobar que la API ya funciona), ese archivo ya era el detalle de hoy: los hallazgos nuevos se comparaban consigo mismos, salían «sin_novedades» y el triaje del día se sobrescribía sin revisarlos. Además, tras un día con `fallo` (el 07/12/2026, crédito de la API agotado), lo aparecido ese día no pasaba nunca por la API. Ahora `elegir_previo` toma como base el detalle del último día anterior cuyo triaje sí se revisó (`ok`, `sin_novedades` o `relevo_suscripcion`); el triaje guarda la fecha de su base en `previo` y la consola la imprime (solo la fecha). (2) `inventario.json`: la «Renovación de la conexión Claude–box» seguía con fecha 07/12/2026 aunque la conexión funciona (comprobado hoy con `box_status`); el Guardián la marcaba «vencido» (alto) desde el 08/12/2026 y eso bajó el puntaje de 41 a 34. Pasa al 07/01/2027. (3) `docs/REVISION_SEMANAL.md`, paso 8: la revisión semanal mueve esa fecha cada mes si el box responde. (4) `docs/GUARDIAN.md` describe la nueva base.
+- Archivos: `tools/guardian_triaje.py`, `tools/test_guardian_triaje.py`, `inventario.json`, `docs/GUARDIAN.md`, `docs/REVISION_SEMANAL.md` y este registro.
+- Verificación: `python3 -m unittest discover -s tools -p 'test_*.py'` (72 pruebas, 7 nuevas que reproducen la repetición del mismo día, el día con `fallo`, el relevo y archivos ilegibles); `python3 ia/test_guard.py`; prueba en seco con el detalle real: la repetición de hoy compara contra el 08/12 y no contra sí misma, y el 08/12 contra el 06/12.
+- Pendiente: ninguno en el código. El comentario del workflow («frente al último detalle») queda desactualizado; no se toca `.github/` en este cambio.
+
 ## 2026-11-26 · PRIVADO-IMPERIO en el cerebro Herramientas
 
 - Agente: claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)

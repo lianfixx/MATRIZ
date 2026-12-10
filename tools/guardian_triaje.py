@@ -3,8 +3,8 @@
 
 Emi, 25/11/2026: «si algo puedes moverlo tú solo… que funcione a la API y con una segunda verificación para
 que entre mi suscripción… todo de forma automática». Este script es la primera mitad: toma el detalle PRIVADO
-del Guardián (tools/guardian.py), se queda con los hallazgos NUEVOS respecto del día anterior y escribe un
-triaje con dos opiniones por hallazgo:
+del Guardián (tools/guardian.py), se queda con los hallazgos NUEVOS respecto de la última revisión buena de un
+día anterior (ver elegir_previo) y escribe un triaje con dos opiniones por hallazgo:
 
   regla   el arreglo que corresponde por su tipo (fija, sin IA): arreglo automático seguro, revisión o aviso a Emi.
   api     Haiku 5.5 dice si parece real, falsa alarma o dudoso, solo por su ubicación y tipo.
@@ -16,10 +16,13 @@ script falla o no hay llave, la tarea hace todo sola. Ver docs/GUARDIAN.md, «Re
 Qué se envía a la API (docs/INTELIGENCIA.md, regla 1): chequeo, gravedad, tipo y repositorio; la ruta solo de
 repositorios públicos (de los privados, solo la extensión del archivo, porque una ruta puede nombrar a un
 cliente). Nunca el contenido de un archivo, la huella ni el valor de una llave o un dato.
-En consola solo se imprimen conteos y costo.
+En consola solo se imprimen conteos, costo y la fecha de la base: nunca rutas ni nombres de repositorios.
 
 Uso:
-  python3 tools/guardian_triaje.py --detalle HOY.json --previo PREVIO.json --salida TRIAJE.json [--seco]
+  python3 tools/guardian_triaje.py --detalle HOY.json --previo DETALLE/ULTIMO.json --salida TRIAJE.json [--seco]
+
+--previo señala la carpeta de los detalles guardados (AAAA-MM-DD.json y AAAA-MM-DD.triaje.json). El archivo en sí
+solo se usa como base cuando la carpeta no tiene detalles de días anteriores y él no es del mismo día que el detalle.
 """
 from __future__ import annotations
 
@@ -27,6 +30,7 @@ import argparse
 import datetime as dt
 import json
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -37,6 +41,10 @@ MAX_HALLAZGOS = 60
 # Decisión de Emi (25/11/2026): Cerebro-Castorena- se queda público tal como está. Sus datos se cuentan, pero no
 # se arreglan ni se avisan cada día.
 ACEPTADOS = [{"repo": "Cerebro-Castorena-", "chequeo": "datos", "motivo": "decisión de Emi del 25/11/2026"}]
+# Estados de un triaje guardado que cuentan como «ese día sí se revisó lo nuevo» (por la API o por la suscripción).
+# «fallo», «seco» y «pendiente» no cuentan: lo que apareció ese día sigue sin revisar.
+ESTADOS_REVISADOS = {"ok", "sin_novedades", "relevo_suscripcion"}
+NOMBRE_DIA = re.compile(r"(\d{4}-\d{2}-\d{2})\.json")
 
 # Arreglo por tipo de hallazgo. Lo aplica la tarea de suscripción, que antes lo verifica en el archivo real.
 #   auto_*      seguro y reversible: se hace sin preguntar (autorización de Emi del 25/11/2026)
@@ -152,6 +160,51 @@ def triaje(detalle: dict, previo: dict, publicos: set[str], seco: bool) -> dict:
     return salida
 
 
+def _leer(p: Path) -> dict | None:
+    try:
+        d = json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    return d if isinstance(d, dict) else None
+
+
+def elegir_previo(previo: Path | None, fecha: str) -> tuple[dict, str]:
+    """Elige contra qué detalle se compara el de «fecha». Devuelve (detalle previo, su fecha) o ({}, "").
+
+    «previo» es el ULTIMO.json de la carpeta de detalles. No sirve tal cual por dos razones:
+      - si el Guardián se repite el mismo día, ULTIMO.json ya es el detalle de hoy: lo nuevo de hoy se compararía
+        consigo mismo y quedaría «sin_novedades» sin haberse revisado;
+      - si la API falló ayer, lo que apareció ayer ya está en ULTIMO.json y nunca pasaría por la API.
+    Por eso la base es el detalle con fecha más reciente, anterior a «fecha», cuyo triaje sí se revisó
+    (ESTADOS_REVISADOS). Si ninguno se revisó, el más reciente anterior. Si la carpeta no tiene detalles anteriores
+    con fecha, el propio «previo», pero solo si es de un día anterior; si no, nada (todo cuenta como nuevo y
+    MAX_HALLAZGOS pone el límite). Los archivos ilegibles se saltan.
+    """
+    if previo is None:
+        return {}, ""
+    try:
+        nombres = [f.name for f in previo.parent.iterdir()]
+    except OSError:
+        nombres = []
+    dias = sorted((m.group(1) for m in map(NOMBRE_DIA.fullmatch, nombres) if m and m.group(1) < fecha), reverse=True)
+    for dia in dias:
+        t = _leer(previo.parent / f"{dia}.triaje.json") or {}
+        api = t.get("api") if isinstance(t.get("api"), dict) else {}
+        if api.get("estado") in ESTADOS_REVISADOS:
+            d = _leer(previo.parent / f"{dia}.json")
+            if d is not None:
+                return d, dia
+    for dia in dias:
+        d = _leer(previo.parent / f"{dia}.json")
+        if d is not None:
+            return d, dia
+    d = _leer(previo)
+    f = str(d.get("fecha") or "") if d else ""
+    if d is None or (f and f >= fecha):
+        return {}, ""
+    return d, f
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--detalle", type=Path, required=True)
@@ -163,10 +216,7 @@ def main() -> int:
         print("El triaje es privado: escríbelo fuera de este repositorio público.", file=sys.stderr)
         return 2
     detalle = json.loads(a.detalle.read_text(encoding="utf-8"))
-    try:
-        previo = json.loads(a.previo.read_text(encoding="utf-8")) if a.previo else {}
-    except (FileNotFoundError, ValueError):
-        previo = {}
+    previo, fecha_previo = elegir_previo(a.previo, str(detalle.get("fecha") or dt.date.today().isoformat()))
     try:
         m = json.loads((ia.RAIZ / "matriz.json").read_text(encoding="utf-8"))
         publicos = {r["nombre"] for c in m.get("cerebros", []) for r in c.get("repos", []) if r.get("visibilidad") == "público"}
@@ -174,10 +224,14 @@ def main() -> int:
         publicos = set()
     publicos.add("MATRIZ")
     t = triaje(detalle, previo, publicos, a.seco)
+    t["previo"] = fecha_previo  # la fecha de la base, nunca su ruta
     a.salida.write_text(json.dumps(t, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     api = t["api"]
+    # El registro de Actions es público: de la base solo se imprime la fecha.
+    base = fecha_previo or ("sin fecha" if previo else "ninguna")
     print(f"Triaje: {t['nuevos']} nuevos, {t['aceptados_omitidos']} aceptados por decisión de Emi, API {api['estado']}"
-          + (f", costo USD {api.get('costo_usd', 0):.4f}" if api["estado"] == "ok" else ""))
+          + (f", costo USD {api.get('costo_usd', 0):.4f}" if api["estado"] == "ok" else "")
+          + f", base {base}")
     return 0
 
 
