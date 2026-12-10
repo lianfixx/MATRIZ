@@ -3,7 +3,7 @@ name: Actualizar la Matriz
 # Regenera el índice (MATRIZ_GENERAL.md, MATRIZ.md, matriz.json, cerebros/, repos/, contexto/,
 # bitacora/) leyendo cada repositorio. Corre en cuanto un repositorio de Emi cambia (aviso de GitHub),
 # cada 10 minutos con el reloj de Cloudflare del panel por si un aviso se pierde, a mano y después de
-# cada edición desde el panel. El reloj de GitHub es el último respaldo: medido el 23/11/2026, de sus
+# cada edición desde el panel. De paso lanza las tareas por API que toquen (tools/lanzador.py). El reloj de GitHub es el último respaldo: medido el 23/11/2026, de sus
 # 96 turnos diarios dispara 3 o 4.
 # Solo guarda (y el panel solo se publica) si algo cambió. No escribe en ningún otro repositorio.
 # MATRIZ_RESERVADOS (opcional): nombres de clientes que nunca se publican, separados por coma.
@@ -19,6 +19,10 @@ on:
         description: "Repetir hoy la revisión del Guardián aunque ya se haya hecho"
         type: boolean
         default: false
+      simular_hora:
+        description: "Prueba del lanzador: AAAA-MM-DDTHH:MM (hora de México) como si fuera esa hora; lanza de verdad"
+        type: string
+        default: ""
   push:
     branches: [main]
     paths: ["matriz.config.json", "inventario.json", "EMI.md", "tools/**", "tablero/**", "proyectos/**"]
@@ -35,6 +39,7 @@ on:
 permissions:
   contents: write
   issues: write # solo para los avisos de la segunda red de privacidad y del Guardián (solo conteos)
+  actions: write # solo para que el lanzador dispare «Inteligencia semanal (API)» en este mismo repositorio
 
 concurrency:
   group: actualizar-matriz
@@ -54,6 +59,22 @@ jobs:
           python-version: "3.12"
       - name: Pruebas del generador
         run: python3 -m unittest discover -s tools -p 'test_*.py'
+      # Lanzador de las tareas por API (tools/lanzador.py, pedido de Emi del 10/12/2026). Esta actualización corre cada
+      # 10 minutos con el reloj de Cloudflare, sin la suscripción de Claude; si toca y todavía no corrió, lanza el
+      # lector del DOF, el seguimiento INDEP, el boletín TFCA y la inteligencia semanal. Solo lanza: no lee
+      # contenido ni llama a la API de Claude. Las tareas de la suscripción quedan de relevo. Si falla, la Matriz
+      # se actualiza igual. LANZADOR_TOKEN: token de grano fino con «Actions: Read and write» solo en
+      # dof-trabajo e INDEP; sin él, esas tareas se saltan.
+      - name: Lanzador de tareas por API
+        continue-on-error: true
+        timeout-minutes: 2
+        env:
+          LANZADOR_TOKEN: ${{ secrets.LANZADOR_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          SIMULAR: ${{ inputs.simular_hora || '' }}
+        run: |
+          if [ -n "$SIMULAR" ]; then python3 tools/lanzador.py --ahora "$SIMULAR" | tee -a "$GITHUB_STEP_SUMMARY"
+          else python3 tools/lanzador.py | tee -a "$GITHUB_STEP_SUMMARY"; fi
       # Guardián (docs/GUARDIAN.md): una vez al día, antes de «Generar», para que su puntaje salga en matriz.json,
       # la Matriz General, el panel y el conector. Solo lee: clona cada repositorio (sin archivos de más de 2 MB)
       # y no cambia ninguno. Aquí solo se guardan conteos. El detalle va al repositorio privado

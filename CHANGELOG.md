@@ -1,5 +1,15 @@
 # Cambios
 
+## 2026-12-10 · Las tareas por API se lanzan sin depender de la suscripción
+
+- Agente: Claude Code (sesión con Emi en Claude Duet)
+- Solicitud: Emi, 10/12/2026: «Pero todo estaba por API, arréglame todas las tareas que están por API y deben funcionar bien».
+- Diagnóstico: los workflows por API funcionan, pero los lanzaban tareas programadas de la suscripción porque el reloj de GitHub no es confiable (el 10/12/2026 la corrida del lector del DOF de las 01:17 UTC llegó a las 15:24). El 09/12/2026 la suscripción llegó a su límite: el relanzamiento de las 20:17 y el «lector nocturno» fallaron y el DOF del martes no se leyó por la API esa noche. Además, «Inteligencia semanal (API)» no escribe desde el 23/11/2026: solo la lanzaba la revisión semanal (que no guardaba) y su reloj de GitHub llega en lunes, cuando ya no le toca.
+- Cambios: `tools/lanzador.py` (nuevo) corre dentro de «Actualizar la Matriz», que el reloj de Cloudflare dispara cada 10 minutos sin usar la suscripción, y lanza en su ventana el lector del DOF (lunes y miércoles 19:15 a 21:20), el seguimiento INDEP (de 08:40 a 16:59, antes de cada hora de la responsable), el boletín TFCA (12:10 y 18:10) y la inteligencia semanal (domingo 19:00 a 21:50). No repite una corrida en curso o exitosa, reintenta una sola vez tras una falla y luego deja el relevo de la suscripción. Solo lanza: no lee contenido ni llama a la API de Claude. El workflow gana el permiso `actions: write` (solo para lanzar la inteligencia semanal aquí mismo) y la entrada `simular_hora` para probar el lanzador.
+- Archivos: `tools/lanzador.py`, `tools/test_lanzador.py`, `.github/workflows/actualizar-matriz.yml` y este registro.
+- Verificación: `python3 -m unittest discover -s tools -p 'test_*.py'` (86 pruebas, 14 nuevas); `python3 tools/lanzador.py --seco --ahora 2026-12-14T19:40`.
+- Pendiente: el secreto `LANZADOR_TOKEN` en MATRIZ (token de grano fino de Emi con «Actions: Read and write» solo en `dof-trabajo` e `INDEP`); sin él, el lanzador solo cubre la inteligencia semanal y las demás tareas siguen dependiendo de la suscripción.
+
 ## 2026-12-09 · La revisión semanal ya no depende de herramientas que no existen en una tarea programada
 
 - Agente: Claude Code (relevo del Guardián)
