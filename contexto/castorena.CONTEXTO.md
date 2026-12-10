@@ -27,8 +27,8 @@ Matriz documental de Emi para Castorena Abogados. Aquí están las cinco tablas 
 
 Skills: `matriz-castorena`
 
-Último registro: 10 dic 2026 · Libro único af6e5197813c: D.A. [expediente] de Preferencia en Deportes (ID 16) · Agente: Claude Code (sesión con Emi; claude-opus-5-5)
-Pendiente: síntesis 8 a 11; Panel; Escritorio e iCloud.
+Último registro: 10 dic 2026 · Libro único d1c5cb8e9e73: D.A. [expediente] turnado para sentencia (ID 16) · Agente: Claude Code (sesión con Emi; claude-opus-5-5)
+Pendiente: expediente electrónico; promoción; Panel; Escritorio e iCloud.
 
 ### INDEP (privado)
 

@@ -25,6 +25,12 @@
           "registro": [
             {
               "fecha": "2026-12-10",
+              "titulo": "Libro único d1c5cb8e9e73: D.A. [expediente] turnado para sentencia (ID 16)",
+              "agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
+              "pendiente": "expediente electrónico; promoción; Panel; Escritorio e iCloud."
+            },
+            {
+              "fecha": "2026-12-10",
               "titulo": "Libro único af6e5197813c: D.A. [expediente] de Preferencia en Deportes (ID 16)",
               "agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
               "pendiente": "síntesis 8 a 11; Panel; Escritorio e iCloud."
@@ -64,12 +70,6 @@
               "titulo": "Libro único 1c44364af3ca: ADR [expediente] desechado (ID 3)",
               "agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
               "pendiente": "originales en la SCJN; regenerar reporte y Panel; Escritorio e iCloud."
-            },
-            {
-              "fecha": "2026-12-10",
-              "titulo": "Libro único e71e121e2cfb: Alamillo (D.A. [expediente]) y Farmacias Moga",
-              "agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
-              "pendiente": "quejoso y acto reclamado del D.A. [expediente]; fecha de entrega del memorándum; regenerar reporte y Panel; Escritorio e iCloud."
             }
           ],
           "actividad": {
@@ -91,10 +91,10 @@
               10,
               14,
               13,
-              26
+              27
             ],
             "actores_60d": {
-              "Claude": 85,
+              "Claude": 86,
               "Emi": 6,
               "ChatGPT · Codex": 1
             }
@@ -2284,9 +2284,9 @@
           19,
           60,
           64,
-          110
+          111
         ],
-        "esta_semana": 110,
+        "esta_semana": 111,
         "semana_pasada": 64,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2446,10 +2446,10 @@
       91,
       95,
       84,
-      115
+      116
     ],
     "actores_60d": {
-      "Claude": 639,
+      "Claude": 640,
       "Emi": 512,
       "GitHub Actions": 42,
       "ChatGPT · Codex": 39
