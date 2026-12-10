@@ -1,0 +1,74 @@
+{
+  "_doc": "Ficha de cierre del espacio politico Accion Tlalnepantla, hecha hacia atras el 10 dic 2026 como ejemplo. Emi no ha dejado este espacio. Nada se ha borrado ni cambiado.",
+  "version": "1.0.0",
+  "trabajo": "accion-tlalnepantla",
+  "estado": "abierto",
+  "revisado": "2026-12-10",
+  "fuentes": "Skill accion-tlalnepantla leida completa, Matriz General y lista de rutinas del 10 dic 2026. No se entro al sitio ni a su base de datos.",
+  "elementos": [
+    {
+      "grupo": "repositorios",
+      "nombre": "ACCION-TLALNEPANTLA-",
+      "donde": "GitHub, público",
+      "accion": "entregar o archivar",
+      "quien_puede": "IA con tu si",
+      "nota": "Sitio y código. Si la organización sigue, se le entrega."
+    },
+    {
+      "grupo": "otros",
+      "nombre": "Sitio público y su dominio",
+      "donde": "Cloudflare (Sites)",
+      "accion": "entregar",
+      "quien_puede": "solo tu",
+      "nota": "Dominio, acceso y publicación son decisiones tuyas y de la organización."
+    },
+    {
+      "grupo": "otros",
+      "nombre": "Datos de registro, solicitudes y documentos de las personas inscritas",
+      "donde": "Base de datos y almacenamiento del sitio",
+      "accion": "entregar",
+      "quien_puede": "solo tu",
+      "nota": "Son datos personales de terceros. Se entregan a la organización o se suprimen según su aviso de privacidad. Nunca se copian a GitHub ni a una conversación."
+    },
+    {
+      "grupo": "otros",
+      "nombre": "Materiales (formatos, flyers, presentaciones, podcast)",
+      "donde": "Repositorio y tus carpetas",
+      "accion": "entregar o archivar",
+      "quien_puede": "IA con tu si",
+      "nota": "La identidad es de la organización; el método es tuyo."
+    },
+    {
+      "grupo": "skills",
+      "nombre": "accion-tlalnepantla",
+      "donde": "Skills instaladas en Claude",
+      "accion": "borrar",
+      "quien_puede": "solo tu",
+      "nota": "El método (evidencia primero, escalera de estados, ficha maestra) se conserva en el núcleo."
+    },
+    {
+      "grupo": "otros",
+      "nombre": "Proyecto del espacio en ChatGPT",
+      "donde": "ChatGPT",
+      "accion": "pendiente de clasificar",
+      "quien_puede": "solo tu",
+      "nota": "Lo menciona la skill; no comprobado."
+    },
+    {
+      "grupo": "rutinas",
+      "nombre": "Ninguna propia",
+      "donde": "Rutinas de Claude Code",
+      "accion": "nada",
+      "quien_puede": "nadie",
+      "nota": "Las de redes y video incluyen este espacio; al cerrar solo se les quita."
+    },
+    {
+      "grupo": "otros",
+      "nombre": "Cerebro «accion-tlalnepantla»",
+      "donde": "matriz.config.json de la Matriz",
+      "accion": "archivar",
+      "quien_puede": "IA con tu si",
+      "nota": "Requiere tu confirmación."
+    }
+  ]
+}

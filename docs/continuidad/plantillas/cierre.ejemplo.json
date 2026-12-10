@@ -1,0 +1,17 @@
+{
+  "_doc": "Ficha de cierre de un trabajo. Se crea vacia el primer dia y se le agrega cada cosa que nazca para ese trabajo. Solo nombres y lugares: nunca clientes, expedientes, llaves ni el texto de una rutina. Acciones: borrar, archivar, conservar, entregar.",
+  "version": "1.0.0",
+  "trabajo": "id-del-trabajo",
+  "estado": "abierto",
+  "revisado": "AAAA-MM-DD",
+  "elementos": [
+    {
+      "grupo": "rutinas | repositorios | flujos | llaves | drive | correo | notion | computadora-virtual | monitores | equipo | skills | voz | memoria | otros",
+      "nombre": "",
+      "donde": "",
+      "accion": "borrar | archivar | conservar | entregar",
+      "quien_puede": "IA con tu si | solo tu | el despacho",
+      "nota": ""
+    }
+  ]
+}

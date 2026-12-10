@@ -1,0 +1,322 @@
+{
+  "_doc": "Ficha de cierre del trabajo en Castorena Abogados, hecha hacia atras el 10 dic 2026. Emi NO ha dejado este trabajo: esta ficha solo deja listo el cierre. Nada se ha borrado ni cambiado. Solo nombres y lugares; sin clientes, expedientes, llaves ni texto de rutinas.",
+  "version": "1.0.0",
+  "trabajo": "castorena",
+  "estado": "abierto",
+  "revisado": "2026-12-10",
+  "fuentes": "Lista de rutinas, lista de repositorios, etiquetas de Gmail, busqueda en Notion y raiz de Drive leidas el 10 dic 2026. Lo marcado «segun la skill» sale del texto de la skill.",
+  "elementos": [
+    {
+      "grupo": "rutinas",
+      "nombre": "INDEP seguimiento diario (Claude)",
+      "donde": "Rutinas de Claude Code",
+      "accion": "borrar",
+      "quien_puede": "IA en Claude Code con tu si",
+      "nota": "Lunes a viernes, cada hora de 09:04 a 17:04. Estado al 10 dic 2026: activa. Primero pausar; borrar al comprobar que nada hizo falta."
+    },
+    {
+      "grupo": "rutinas",
+      "nombre": "Aviso boletines JFCA",
+      "donde": "Rutinas de Claude Code",
+      "accion": "borrar",
+      "quien_puede": "IA en Claude Code con tu si",
+      "nota": "Lunes a viernes 10:41. Estado al 10 dic 2026: activa. Primero pausar; borrar al comprobar que nada hizo falta."
+    },
+    {
+      "grupo": "rutinas",
+      "nombre": "Boletín TFCA · reporte diario (INDEP Castorena)",
+      "donde": "Rutinas de Claude Code",
+      "accion": "borrar",
+      "quien_puede": "IA en Claude Code con tu si",
+      "nota": "Lunes a viernes 12:47 y 18:47. Estado al 10 dic 2026: activa. Primero pausar; borrar al comprobar que nada hizo falta."
+    },
+    {
+      "grupo": "rutinas",
+      "nombre": "Cierre diario matriz Castorena (Claude)",
+      "donde": "Rutinas de Claude Code",
+      "accion": "borrar",
+      "quien_puede": "IA en Claude Code con tu si",
+      "nota": "Diario 18:43. Estado al 10 dic 2026: activa. Primero pausar; borrar al comprobar que nada hizo falta."
+    },
+    {
+      "grupo": "rutinas",
+      "nombre": "DOF · lanzar el lector por API",
+      "donde": "Rutinas de Claude Code",
+      "accion": "borrar",
+      "quien_puede": "IA en Claude Code con tu si",
+      "nota": "Lunes y miércoles 19:17 y 20:17. Estado al 10 dic 2026: activa. Primero pausar; borrar al comprobar que nada hizo falta."
+    },
+    {
+      "grupo": "rutinas",
+      "nombre": "DOF Castorena · lector nocturno (con relevo)",
+      "donde": "Rutinas de Claude Code",
+      "accion": "borrar",
+      "quien_puede": "IA en Claude Code con tu si",
+      "nota": "Lunes y miércoles 21:41. Estado al 10 dic 2026: activa. Primero pausar; borrar al comprobar que nada hizo falta."
+    },
+    {
+      "grupo": "rutinas",
+      "nombre": "DOF Castorena · cierre martes (con relevo)",
+      "donde": "Rutinas de Claude Code",
+      "accion": "borrar",
+      "quien_puede": "IA en Claude Code con tu si",
+      "nota": "Martes 05:50. Estado al 10 dic 2026: activa. Primero pausar; borrar al comprobar que nada hizo falta."
+    },
+    {
+      "grupo": "rutinas",
+      "nombre": "DOF Castorena · cierre jueves (con relevo)",
+      "donde": "Rutinas de Claude Code",
+      "accion": "borrar",
+      "quien_puede": "IA en Claude Code con tu si",
+      "nota": "Jueves 06:05. Estado al 10 dic 2026: activa. Primero pausar; borrar al comprobar que nada hizo falta."
+    },
+    {
+      "grupo": "rutinas",
+      "nombre": "DOF · guardia del lector por API",
+      "donde": "Rutinas de Claude Code",
+      "accion": "borrar",
+      "quien_puede": "IA en Claude Code con tu si",
+      "nota": "Martes y jueves 11:23. Estado al 10 dic 2026: activa. Primero pausar; borrar al comprobar que nada hizo falta."
+    },
+    {
+      "grupo": "rutinas",
+      "nombre": "DOF Castorena · SJF viernes",
+      "donde": "Rutinas de Claude Code",
+      "accion": "borrar",
+      "quien_puede": "IA en Claude Code con tu si",
+      "nota": "Viernes 15:37. Estado al 10 dic 2026: activa. Primero pausar; borrar al comprobar que nada hizo falta."
+    },
+    {
+      "grupo": "rutinas",
+      "nombre": "DOF Castorena · lector nocturno",
+      "donde": "Rutinas de Claude Code",
+      "accion": "borrar",
+      "quien_puede": "IA en Claude Code con tu si",
+      "nota": "Lunes y miércoles 21:41. Estado al 10 dic 2026: pausada desde el 24 nov 2026. Primero pausar; borrar al comprobar que nada hizo falta."
+    },
+    {
+      "grupo": "rutinas",
+      "nombre": "DOF Castorena · cierre martes",
+      "donde": "Rutinas de Claude Code",
+      "accion": "borrar",
+      "quien_puede": "IA en Claude Code con tu si",
+      "nota": "Martes 05:50. Estado al 10 dic 2026: pausada desde el 24 nov 2026. Primero pausar; borrar al comprobar que nada hizo falta."
+    },
+    {
+      "grupo": "rutinas",
+      "nombre": "DOF Castorena · cierre jueves",
+      "donde": "Rutinas de Claude Code",
+      "accion": "borrar",
+      "quien_puede": "IA en Claude Code con tu si",
+      "nota": "Jueves 06:05. Estado al 10 dic 2026: pausada desde el 24 nov 2026. Primero pausar; borrar al comprobar que nada hizo falta."
+    },
+    {
+      "grupo": "rutinas",
+      "nombre": "Cinco avisos de una sola vez (diciembre de 2026 y enero de 2027) sin trabajo asignado",
+      "donde": "Rutinas de Claude Code",
+      "accion": "pendiente de clasificar",
+      "quien_puede": "solo tu",
+      "nota": "No consta a qué trabajo pertenecen. Emi decide."
+    },
+    {
+      "grupo": "rutinas",
+      "nombre": "Redes: analizar inspiración del panel · Matriz de Redes · Revisión del nicho de historias · Radar de tendencias de video",
+      "donde": "Rutinas de Claude Code",
+      "accion": "conservar",
+      "quien_puede": "IA con tu si",
+      "nota": "Sirven a varios espacios. Al cerrar solo se les quita el espacio del despacho."
+    },
+    {
+      "grupo": "repositorios",
+      "nombre": "Cerebro-Castorena-",
+      "donde": "GitHub, público",
+      "accion": "entregar y archivar",
+      "quien_puede": "IA con tu si",
+      "nota": "Primer paso del cierre: revisar si debe pasar a privado."
+    },
+    {
+      "grupo": "repositorios",
+      "nombre": "INDEP",
+      "donde": "GitHub, privado",
+      "accion": "entregar y archivar",
+      "quien_puede": "IA con tu si",
+      "nota": "El control es información del despacho. El protocolo de verificación ya está descrito en el mapa y se conserva."
+    },
+    {
+      "grupo": "repositorios",
+      "nombre": "Escritos-juridicos-CASTORENA",
+      "donde": "GitHub, público",
+      "accion": "archivar",
+      "quien_puede": "IA con tu si",
+      "nota": "Antes, pasar el método al núcleo jurídico sin el estilo de la firma."
+    },
+    {
+      "grupo": "repositorios",
+      "nombre": "dof-juridico-monitor",
+      "donde": "GitHub, público",
+      "accion": "conservar",
+      "quien_puede": "IA con tu si",
+      "nota": "El núcleo del monitor es tuyo y es neutral. Se le quita la ficha del despacho: destinatario, prioridades, horarios y correo."
+    },
+    {
+      "grupo": "repositorios",
+      "nombre": "dof-trabajo",
+      "donde": "GitHub, privado",
+      "accion": "archivar",
+      "quien_puede": "IA con tu si",
+      "nota": "Entregas y estado de la operación."
+    },
+    {
+      "grupo": "flujos",
+      "nombre": "Flujos por API del lector del DOF, INDEP y boletín TFCA",
+      "donde": "GitHub Actions en los repositorios del trabajo",
+      "accion": "borrar",
+      "quien_puede": "IA con tu si",
+      "nota": "Según el hilo de «tareas por API» del 10 dic 2026; no comprobado aquí. Otro encargo los está modificando hoy."
+    },
+    {
+      "grupo": "flujos",
+      "nombre": "Lanzador de la Matriz",
+      "donde": "lianfixx/MATRIZ y Cloudflare",
+      "accion": "conservar",
+      "quien_puede": "IA con tu si",
+      "nota": "Sirve a todos los cerebros. Solo se le quitan las tareas del despacho."
+    },
+    {
+      "grupo": "llaves",
+      "nombre": "Espacio de API del monitor del DOF con su tope de gasto",
+      "donde": "Consola de la API de Claude",
+      "accion": "borrar",
+      "quien_puede": "solo tu",
+      "nota": "Cerrarlo y revocar su llave. La IA deja el encargo listo."
+    },
+    {
+      "grupo": "llaves",
+      "nombre": "Secretos de API guardados en los repositorios del trabajo",
+      "donde": "GitHub, secretos de cada repositorio",
+      "accion": "borrar",
+      "quien_puede": "IA con tu si",
+      "nota": "Solo los del trabajo. Las llaves de la Matriz se conservan."
+    },
+    {
+      "grupo": "computadora-virtual",
+      "nombre": "Carpeta del monitor del DOF (fuentes, entregas, pendientes)",
+      "donde": "Computadora virtual «main»",
+      "accion": "archivar entregas y borrar lo demás",
+      "quien_puede": "IA con tu si",
+      "nota": "Según la skill; no comprobado hoy."
+    },
+    {
+      "grupo": "monitores",
+      "nombre": "«DOF Castorena · vigía»",
+      "donde": "TinyFish",
+      "accion": "borrar",
+      "quien_puede": "IA con tu si",
+      "nota": "Según la skill; no comprobado hoy."
+    },
+    {
+      "grupo": "drive",
+      "nombre": "Carpeta del control INDEP",
+      "donde": "Google Drive personal",
+      "accion": "entregar",
+      "quien_puede": "solo tu",
+      "nota": "Es información del despacho."
+    },
+    {
+      "grupo": "drive",
+      "nombre": "Carpeta de la matriz documental del despacho",
+      "donde": "Google Drive personal",
+      "accion": "entregar",
+      "quien_puede": "solo tu",
+      "nota": "Es información del despacho."
+    },
+    {
+      "grupo": "drive",
+      "nombre": "Carpetas de trabajo del despacho en tu Drive personal",
+      "donde": "Google Drive personal",
+      "accion": "entregar",
+      "quien_puede": "solo tu",
+      "nota": "Vistas el 10 dic 2026; no se listan aquí por contener nombres. Se borran de lo personal solo después de entregar y con tu sí."
+    },
+    {
+      "grupo": "drive",
+      "nombre": "Carpeta «Matriz General»",
+      "donde": "Google Drive personal",
+      "accion": "conservar",
+      "quien_puede": "nadie",
+      "nota": "Es tuya y sirve a todo."
+    },
+    {
+      "grupo": "correo",
+      "nombre": "Cuenta de correo del despacho y su conector",
+      "donde": "Correo del despacho; conector en tu IA",
+      "accion": "entregar",
+      "quien_puede": "solo tu",
+      "nota": "La cuenta es del despacho. Tú desconectas el conector."
+    },
+    {
+      "grupo": "correo",
+      "nombre": "Correos de «Actualización DOF» enviados y sus borradores",
+      "donde": "Gmail personal",
+      "accion": "archivar",
+      "quien_puede": "IA con tu si",
+      "nota": "Sin etiqueta propia hoy. Conviene crearle una para cerrar de un paso."
+    },
+    {
+      "grupo": "notion",
+      "nombre": "Sin páginas del despacho",
+      "donde": "Notion",
+      "accion": "nada",
+      "quien_puede": "nadie",
+      "nota": "Búsqueda del 10 dic 2026 sin resultados."
+    },
+    {
+      "grupo": "equipo",
+      "nombre": "Carpeta de descargas del monitor del DOF, Escritorio e iCloud",
+      "donde": "Tu Mac e iCloud",
+      "accion": "entregar o borrar",
+      "quien_puede": "solo tu",
+      "nota": "Ninguna IA en la nube llega ahí. La Matriz ya lo tiene como pendiente."
+    },
+    {
+      "grupo": "skills",
+      "nombre": "matriz-castorena, indep, escritos-juridicos-castorena, dof-castorena, correo-castorena",
+      "donde": "Skills instaladas en Claude",
+      "accion": "borrar",
+      "quien_puede": "solo tu",
+      "nota": "Desinstalar en los ajustes. El método ya queda en el núcleo."
+    },
+    {
+      "grupo": "voz",
+      "nombre": "Reglas para tus jefes del despacho y sección del correo profesional",
+      "donde": "estilo-emi (privado)",
+      "accion": "archivar",
+      "quien_puede": "solo tu",
+      "nota": "Solo tú apruebas cambios en esa skill."
+    },
+    {
+      "grupo": "memoria",
+      "nombre": "Notas y objetivos del despacho",
+      "donde": "Memoria de tus IA",
+      "accion": "borrar",
+      "quien_puede": "IA con tu si",
+      "nota": "Incluye la memoria de este canal y la que compartes entre tus apps de Claude."
+    },
+    {
+      "grupo": "otros",
+      "nombre": "Cerebro «castorena» y sus tareas",
+      "donde": "matriz.config.json e inventario.json de la Matriz",
+      "accion": "archivar",
+      "quien_puede": "IA con tu si",
+      "nota": "El cerebro pasa a «cerrado». Requiere tu confirmación."
+    },
+    {
+      "grupo": "otros",
+      "nombre": "Proyectos del despacho en otras IA",
+      "donde": "ChatGPT, Gemini u otras",
+      "accion": "pendiente de clasificar",
+      "quien_puede": "solo tu",
+      "nota": "No comprobado. Ninguna herramienta de aquí los ve."
+    }
+  ]
+}

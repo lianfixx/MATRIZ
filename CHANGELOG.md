@@ -1,5 +1,14 @@
 # Cambios
 
+## 2026-12-10 · Continuidad: mapa de skills jurídicas, abrir y cerrar un trabajo, cambiar de IA
+
+- Agente: Claude (app de Emi, tarea «Dejar tus skills jurídicas listas para cualquier trabajo o IA»)
+- Solicitud: Emi, 10/12/2026: leer y razonar todas sus skills jurídicas, dejarlas listas para un trabajo nuevo, proyectos propios, la política o un cambio de IA, y que dejar un trabajo se resuelva con una sola instrucción, todo documentado en GitHub. Al preguntarle dónde guardarlo contestó «en MATRIZ».
+- Cambios: documentación nueva en `docs/continuidad/` y un renglón en `AGENTS.md` que apunta a ella. No se cambió ninguna skill, rutina, flujo, regla ni cuenta, y no se borró nada. Como este repositorio es público, las fichas llevan solo nombres y lugares: se omiten el tema de cinco avisos de una sola vez, los nombres de carpetas de Drive y el del espacio de API.
+- Archivos: `docs/continuidad/README.md`, `MAPA_DE_SKILLS.md`, `ABRIR_UN_TRABAJO.md`, `CERRAR_UN_TRABAJO.md`, `CAMBIAR_DE_IA.md`, `plantillas/ficha-trabajo.ejemplo.json`, `plantillas/cierre.ejemplo.json`, `cierres/castorena.cierre.json`, `cierres/accion-tlalnepantla.cierre.json` (nuevos); `AGENTS.md` y este registro.
+- Verificación: `python3 ia/test_guard.py` → aprobado (33 pruebas); `python3 -m unittest discover -s tools -p 'test_*.py'` → aprobado (133 pruebas); los cuatro JSON cargan sin error. Rutinas, repositorios, etiquetas de Gmail, Notion y Drive leídos el 10/12/2026, solo lectura. No comprobado: el código completo de cada repositorio, la computadora virtual, la Mac de Emi, el correo del despacho y otras IA.
+- Pendiente: Emi decide a qué trabajo pertenecen cinco avisos de una sola vez y qué pide el despacho al salir; construir el núcleo jurídico; que la revisión semanal compare las fichas de cierre con la realidad; botón de cierre en el panel.
+
 ## 2026-12-10 · Vigilante: el latido de las rutinas fuera de la bitácora (registro del commit f765615)
 
 - Agente: Claude Code (sesión con Emi en Claude Duet)
