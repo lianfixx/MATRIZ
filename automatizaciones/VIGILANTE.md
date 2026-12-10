@@ -1,0 +1,34 @@
+# Vigilante de las automatizaciones
+
+Última novedad registrada el 10/12/2026 a las 17:34 (hora de México). 22 en orden, 2 en espera, 0 con atención y 0 con falla.
+
+Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cómo funciona: `docs/VIGILANTE.md`.
+
+## Todo lo que se vigila
+
+| Área | Qué | Estado | Detalle |
+| --- | --- | --- | --- |
+| Cerebro | Auditoría de hashes del Cerebro | En orden | Su última corrida terminó bien. |
+| Cerebro | Cierre diario del Cerebro | En orden | Último cierre hoy. |
+| Cerebro | Integración de tareas programadas (Cerebro) | En orden | Su última corrida terminó bien. |
+| Claude | Rutinas de Claude (suscripción) | En espera | Aún no hay latido: falta crear la rutina «Vigilante · relevo». Mientras, la suscripción se vigila por el correo de INDEP y el cierre del Cerebro. |
+| DOF | Lector del DOF por API | En orden | Su turno de ayer corrió bien. |
+| INDEP | Boletín TFCA por API | En orden | Su turno de hoy corrió bien. |
+| INDEP | Boletín de la Junta al corriente | En orden | Cotejado hasta la edición 216. |
+| INDEP | Correo diario de INDEP | En orden | El correo de la entrega de hoy consta como enviado y verificado. |
+| INDEP | Integración de tareas programadas (INDEP) | En orden | Su última corrida terminó bien. |
+| INDEP | Lectura del boletín de la Junta (INDEP) | En orden | Leyó hoy («sin_novedades»). |
+| INDEP | Lectura del boletín del TFCA | En orden | Leyó hoy («ok»). |
+| INDEP | Pre-cotejo de boletines | En orden | Su última corrida terminó bien. |
+| INDEP | Reporte de expedientes INDEP | En orden | Regenerado hoy. |
+| INDEP | Seguimiento INDEP por API | En orden | Su turno de hoy corrió bien. |
+| INDEP | Tablas de INDEP | En orden | Entrega 80 completa y sincronizada. |
+| Matriz | Bucle de la Matriz (cada 10 minutos) | En orden | Corre sin huecos. |
+| Matriz | Guardián (revisión diaria de seguridad) | En orden | Revisó hoy. |
+| Matriz | Integración de tareas programadas (Matriz) | En espera | Sin corridas todavía. |
+| Matriz | Inteligencia semanal (API) | En orden | Su turno del domingo 06/12 corrió bien. |
+| Matriz | Publicación del panel de la Matriz | En orden | Su última corrida terminó bien. |
+| Paneles | Panel de Redes | En orden | Responde. |
+| Paneles | Panel de la Matriz | En orden | Responde. |
+| Redes | Redes · inspiración por API | En orden | Al día («sin_novedades»). |
+| Vencimientos | Llaves y conexiones | En orden | Nada vence en los próximos 10 días. |
