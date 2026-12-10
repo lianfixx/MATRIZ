@@ -25,6 +25,12 @@
           "registro": [
             {
               "fecha": "2026-12-10",
+              "titulo": "Libro único 864873bee124: amparo [expediente] en cumplimiento (ID 14)",
+              "agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
+              "pendiente": "respuesta de la autoridad; acuerdo 58; Panel; Escritorio e iCloud."
+            },
+            {
+              "fecha": "2026-12-10",
               "titulo": "Libro único f2fe0fe73f05: Grupo Editorial FA-C (ID 13)",
               "agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
               "pendiente": "efectos y cumplimiento de la sentencia; Panel; Escritorio e iCloud."
@@ -64,12 +70,6 @@
               "titulo": "Libro único de las tablas del despacho sin INDEP, con reporte y datos del Panel",
               "agente": "Claude (subagente de la sesión con Emi; claude-opus-5-5)",
               "pendiente": "decisiones de Emi (altas, ID 5 y 6, vigencia de No laborales, ID 24 a 34); Escritorio e iCloud; no se localizó un «Prompt Maestro» como documento."
-            },
-            {
-              "fecha": "2026-12-09",
-              "titulo": "TFCA v13 e INDEP v40 vigentes, en GitHub y en Drive",
-              "agente": "Claude (Opus 5.5, subagente de la sesión con Emi)",
-              "pendiente": "que Emi confirme el [expediente]; Escritorio e iCloud, al final."
             }
           ],
           "actividad": {
@@ -91,10 +91,10 @@
               10,
               14,
               13,
-              23
+              24
             ],
             "actores_60d": {
-              "Claude": 82,
+              "Claude": 83,
               "Emi": 6,
               "ChatGPT · Codex": 1
             }
@@ -2284,9 +2284,9 @@
           19,
           60,
           64,
-          107
+          108
         ],
-        "esta_semana": 107,
+        "esta_semana": 108,
         "semana_pasada": 64,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2446,10 +2446,10 @@
       91,
       95,
       84,
-      112
+      113
     ],
     "actores_60d": {
-      "Claude": 636,
+      "Claude": 637,
       "Emi": 512,
       "GitHub Actions": 42,
       "ChatGPT · Codex": 39

@@ -27,8 +27,8 @@ Matriz documental de Emi para Castorena Abogados. Aquí están las cinco tablas 
 
 Skills: `matriz-castorena`
 
-Último registro: 10 dic 2026 · Libro único f2fe0fe73f05: Grupo Editorial FA-C (ID 13) · Agente: Claude Code (sesión con Emi; claude-opus-5-5)
-Pendiente: efectos y cumplimiento de la sentencia; Panel; Escritorio e iCloud.
+Último registro: 10 dic 2026 · Libro único 864873bee124: amparo [expediente] en cumplimiento (ID 14) · Agente: Claude Code (sesión con Emi; claude-opus-5-5)
+Pendiente: respuesta de la autoridad; acuerdo 58; Panel; Escritorio e iCloud.
 
 ### INDEP (privado)
 
