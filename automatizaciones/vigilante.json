@@ -1,9 +1,9 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-10T17:34:53-0600",
+ "revisado": "2026-12-10T17:44:40-0600",
  "resumen": {
   "ok": 22,
-  "pendiente": 2,
+  "pendiente": 3,
   "atencion": 0,
   "falla": 0
  },
@@ -205,6 +205,15 @@
    "detalle": "Responde.",
    "quien": "",
    "desde": "2026-12-10T17:34"
+  },
+  {
+   "id": "panel-firma",
+   "area": "Paneles",
+   "nombre": "Panel de la firma (carga de datos)",
+   "estado": "pendiente",
+   "detalle": "Todavía no publica el estado de su carga de datos; mientras tanto no se vigila.",
+   "quien": "",
+   "desde": "2026-12-10T17:44"
   },
   {
    "id": "vencimientos",

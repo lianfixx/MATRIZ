@@ -1,6 +1,6 @@
 # Vigilante de las automatizaciones
 
-Última novedad registrada el 10/12/2026 a las 17:34 (hora de México). 22 en orden, 2 en espera, 0 con atención y 0 con falla.
+Última novedad registrada el 10/12/2026 a las 17:44 (hora de México). 22 en orden, 3 en espera, 0 con atención y 0 con falla.
 
 Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cómo funciona: `docs/VIGILANTE.md`.
 
@@ -30,5 +30,6 @@ Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cóm
 | Matriz | Publicación del panel de la Matriz | En orden | Su última corrida terminó bien. |
 | Paneles | Panel de Redes | En orden | Responde. |
 | Paneles | Panel de la Matriz | En orden | Responde. |
+| Paneles | Panel de la firma (carga de datos) | En espera | Todavía no publica el estado de su carga de datos; mientras tanto no se vigila. |
 | Redes | Redes · inspiración por API | En orden | Al día («sin_novedades»). |
 | Vencimientos | Llaves y conexiones | En orden | Nada vence en los próximos 10 días. |
