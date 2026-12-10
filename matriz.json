@@ -25,6 +25,12 @@
           "registro": [
             {
               "fecha": "2026-12-10",
+              "titulo": "Libro único f2fe0fe73f05: Grupo Editorial FA-C (ID 13)",
+              "agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
+              "pendiente": "efectos y cumplimiento de la sentencia; Panel; Escritorio e iCloud."
+            },
+            {
+              "fecha": "2026-12-10",
               "titulo": "Libro único 3126408f617d: amparo [expediente] (ID 9) y novedades en el reporte",
               "agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
               "pendiente": "juzgado auxiliar, sentido de la queja y número de la revisión; Panel; Escritorio e iCloud."
@@ -64,12 +70,6 @@
               "titulo": "TFCA v13 e INDEP v40 vigentes, en GitHub y en Drive",
               "agente": "Claude (Opus 5.5, subagente de la sesión con Emi)",
               "pendiente": "que Emi confirme el [expediente]; Escritorio e iCloud, al final."
-            },
-            {
-              "fecha": "2026-12-09",
-              "titulo": "Cierre diario sin cambios",
-              "agente": "Claude Code (ejecución programada)",
-              "pendiente": "Escritorio e iCloud, al final."
             }
           ],
           "actividad": {
@@ -91,10 +91,10 @@
               10,
               14,
               13,
-              22
+              23
             ],
             "actores_60d": {
-              "Claude": 81,
+              "Claude": 82,
               "Emi": 6,
               "ChatGPT · Codex": 1
             }
@@ -2284,9 +2284,9 @@
           19,
           60,
           64,
-          106
+          107
         ],
-        "esta_semana": 106,
+        "esta_semana": 107,
         "semana_pasada": 64,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2446,10 +2446,10 @@
       91,
       95,
       84,
-      111
+      112
     ],
     "actores_60d": {
-      "Claude": 635,
+      "Claude": 636,
       "Emi": 512,
       "GitHub Actions": 42,
       "ChatGPT · Codex": 39
