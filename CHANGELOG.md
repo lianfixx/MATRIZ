@@ -4,9 +4,10 @@
 
 - Agente: Claude Code (sesión con Emi en Claude Duet)
 - Solicitud: Emi, 10/12/2026: el vigilante de las automatizaciones; esta entrada cierra su prueba.
-- Cambios: chequeo nuevo «Panel de la firma (carga de datos)», que lee `ESTADO_PANEL.json` del repositorio del Panel y queda «En espera» mientras el Panel no lo escriba. `VIGILANTE_PANELES` pasa de variable a secreto, porque una variable se imprime en la bitácora pública del workflow (no existía todavía; no se creó ninguno).
+- Cambios: chequeo nuevo «Panel de la firma (carga de datos)», que lee `ESTADO_PANEL.json` del repositorio del Panel y queda «En espera» mientras el Panel no lo escriba. `VIGILANTE_PANELES` pasa de variable a secreto, porque una variable se imprime en la bitácora pública del workflow (no existía todavía; no se creó ninguno). El latido de las rutinas se lee del evento del workflow y ya no de una variable de entorno, para que lo que manda la rutina no se imprima en la bitácora pública antes del filtro.
 - Archivos: `tools/vigilante.py`, `tools/test_vigilante.py`, `docs/VIGILANTE.md`, `.github/workflows/actualizar-matriz.yml` y este registro.
-- Verificación: primera vuelta real (10/12/2026 17:34): 22 piezas en orden, 2 en espera, ninguna falla. Simulacro de punta a punta (17:38, como si fueran las 09:05 del 11/12): detectó el turno de INDEP que no había corrido y lo relanzó de verdad (la corrida terminó bien), detectó el bucle detenido y el turno del TFCA sin correr, abrió y cerró el aviso de prueba (Issue 9) y no guardó nada del simulacro. 47 pruebas del vigilante, 133 en total.
+- Verificación: primera vuelta real (10/12/2026 17:34): 22 piezas en orden, 2 en espera, ninguna falla. Simulacro de punta a punta (17:38, como si fueran las 09:05 del 11/12): detectó el turno de INDEP que no había corrido y lo relanzó de verdad (la corrida terminó bien), detectó el bucle detenido y el turno del TFCA sin correr, abrió y cerró el aviso de prueba (Issue 9) y no guardó nada del simulacro. 48 pruebas del vigilante, 134 en total.
+- Hallazgo: los Issues de este repositorio no le llegan por correo a Emi (en 20 días no hay ninguno en su Gmail; sí llegan los de corridas fallidas). Falta activar Watch → All activity en su cuenta, o que el relevo le escriba.
 - Pendiente: crear en Claude la rutina «Vigilante · relevo»; que el Panel de la firma escriba `ESTADO_PANEL.json` al cargar sus datos; mostrar el vigilante en el panel de la Matriz.
 
 ## 2026-12-10 · Vigilante de las automatizaciones

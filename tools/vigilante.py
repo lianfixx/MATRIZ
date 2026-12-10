@@ -847,7 +847,15 @@ def correr(ahora: datetime, modo: str, env: dict, raiz: Path, gh=None) -> dict:
     previo = leer_local(raiz, SALIDA_JSON)
 
     # 1. Latido de las rutinas, si llegó en esta corrida.
+    # Se lee del evento y no de una variable de entorno: así el texto que manda la rutina no se imprime
+    # en la bitácora pública del workflow antes de pasar por el filtro.
     crudo = (env.get("RUTINAS") or "").strip()
+    if not crudo and env.get("GITHUB_EVENT_PATH"):
+        try:
+            evento = json.loads(Path(env["GITHUB_EVENT_PATH"]).read_text(encoding="utf-8"))
+            crudo = str((evento.get("inputs") or {}).get("rutinas") or "").strip()
+        except (OSError, ValueError, AttributeError):
+            crudo = ""
     if crudo and modo == "real":
         try:  # el mismo filtro de privacidad de la Matriz (expedientes, clientes reservados, correos, montos)
             import generar as g

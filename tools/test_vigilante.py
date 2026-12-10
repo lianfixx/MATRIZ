@@ -466,6 +466,16 @@ class VueltaCompleta(unittest.TestCase):
             rutinas = next(c for c in e["chequeos"] if c["id"] == "rutinas")
             self.assertEqual(rutinas["estado"], v.ATEN)
 
+    def test_el_latido_tambien_llega_por_el_evento_del_workflow(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            raiz, gh = raiz_de_prueba(tmp), mundo_sano()
+            evento = Path(tmp) / "evento.json"
+            latido = json.dumps({"rutinas": [{"nombre": "Cierre diario", "horario": "Diario 18:43", "ultima": "2026-12-14", "resultado": "ok"}]})
+            evento.write_text(json.dumps({"inputs": {"rutinas": latido}}), encoding="utf-8")
+            v.correr(mx("2026-12-14T20:30"), "real", {"GITHUB_EVENT_PATH": str(evento)}, raiz, gh=gh)
+            guardado = json.loads((raiz / v.RUTINAS_JSON).read_text(encoding="utf-8"))
+            self.assertEqual(guardado["rutinas"][0]["nombre"], "Cierre diario")
+
     def test_un_chequeo_que_truena_no_tumba_a_los_demas(self):
         with tempfile.TemporaryDirectory() as tmp:
             raiz, gh = raiz_de_prueba(tmp), mundo_sano()

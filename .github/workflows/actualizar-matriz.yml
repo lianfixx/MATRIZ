@@ -169,7 +169,6 @@ jobs:
           MATRIZ_TOKEN: ${{ secrets.MATRIZ_TOKEN }}
           MATRIZ_RESERVADOS: ${{ secrets.MATRIZ_RESERVADOS }}
           VIGILANTE_PANELES: ${{ secrets.VIGILANTE_PANELES }}
-          RUTINAS: ${{ inputs.rutinas || '' }}
           SIMULACRO: ${{ inputs.vigilante_simulacro || '' }}
         run: |
           if [ -n "$SIMULACRO" ]; then python3 tools/vigilante.py --simulacro --ahora "$SIMULACRO" | tee -a "$GITHUB_STEP_SUMMARY"

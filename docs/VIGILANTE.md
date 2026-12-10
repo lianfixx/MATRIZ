@@ -42,7 +42,9 @@ Lo demás (una lectura que falló, un correo que no salió, un cierre que falta)
 
 ## Cómo avisa
 
-Un único Issue en este repositorio, «Vigilante: algo necesita atención». Se abre cuando algo necesita a Emi o cuando un problema lleva horas sin resolverse, se actualiza en silencio, comenta solo si aparece algo nuevo y se cierra solo cuando todo vuelve a estar en orden. GitHub manda el correo.
+Un único Issue en este repositorio, «Vigilante: algo necesita atención». Se abre cuando algo necesita a Emi o cuando un problema lleva horas sin resolverse, se actualiza en silencio, comenta solo si aparece algo nuevo y se cierra solo cuando todo vuelve a estar en orden.
+
+El correo depende de GitHub: solo llega si la cuenta de Emi vigila este repositorio con aviso por correo (Watch → All activity). Comprobado el 10/12/2026: sin esa opción el Issue se abre pero no llega correo. Por eso la rutina «Vigilante · relevo» también le escribe a su Gmail personal cuando hay un aviso abierto.
 
 Lo que necesita a Emi avisa de inmediato: el bucle detenido, una llave o un tope de gasto, un vencimiento, las rutinas de Claude sin señal por más de 30 horas.
 
