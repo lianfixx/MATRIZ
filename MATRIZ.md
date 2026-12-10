@@ -16,7 +16,7 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 
 | Cerebro | Repos | Esta semana | Sin movimiento | Pendientes | Qué es |
 |---|---|---|---|---|---|
-| [[Castorena]] | 4 | 101 commits | 0 días | 0 | Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP, escritos y monitor del DOF. |
+| [[Castorena]] | 4 | 102 commits | 0 días | 0 | Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP, escritos y monitor del DOF. |
 | [[MILLA ABOGADOS]] | 5 | 0 commits | 36 días | 0 | El despacho de Emi: sitio, asesorías, monitoreo de expedientes, captación e Impulso Libre. |
 | [[Acción Tlalnepantla]] | 1 | 0 commits | 36 días | 0 | Acción Política Juvenil Tlalnepantla (PAN): sitio, formatos, eventos y materiales. |
 | [[Contenido y video]] | 8 | 3 commits | 0 días | 0 | Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio, X, Instagram, TikTok, LinkedIn, la matriz de redes (REDES) e historias de Instagram. |
@@ -27,10 +27,10 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 
 ## Lo último que se hizo
 
+- 10 dic 2026 · **Cerebro-Castorena-** · Libro único e71e121e2cfb: Alamillo (D.A. [expediente]) y Farmacias Moga · Agente: Claude Code (sesión con Emi; claude-opus-5-5)
 - 10 dic 2026 · **dof-juridico-monitor** · Lector por API · la última página en blanco ya no deja la entrega en PARCIAL · Agente: Claude Code (ejecución programada)
 - 9 dic 2026 · **Cerebro-Castorena-** · Libro único del despacho, segunda versión (correcciones de la auditoría) · Agente: Claude (subagente de la sesión con Emi; claude-fable-5-2)
 - 9 dic 2026 · **Cerebro-Castorena-** · Libro único de las tablas del despacho sin INDEP, con reporte y datos del Panel · Agente: Claude (subagente de la sesión con Emi; claude-opus-5-5)
-- 9 dic 2026 · **Cerebro-Castorena-** · TFCA v13 e INDEP v40 vigentes, en GitHub y en Drive · Agente: Claude (Opus 5.5, subagente de la sesión con Emi)
 - 6 dic 2026 · **TikTok** · Fuentes de TikTok verificadas · Agente: GitHub Actions (workflow fuentes.yml)
 - 3 dic 2026 · **dof-juridico-monitor** · Paquete · número de página en el Word aunque la librería parta el campo · Agente: Claude Code (Opus 5.5), revisión programada de la sesión de chat de Emi
 - 2 dic 2026 · **dof-juridico-monitor** · Skill 1.6.2 · título de SKILL.md al día · Agente: Claude Code (sesión de chat de Emi, claude-fable-5-2)
