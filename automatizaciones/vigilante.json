@@ -1,10 +1,10 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-11T02:41:39-0600",
+ "revisado": "2026-12-11T08:45:02-0600",
  "resumen": {
   "ok": 21,
   "pendiente": 2,
-  "atencion": 0,
+  "atencion": 1,
   "falla": 1
  },
  "chequeos": [
@@ -112,9 +112,18 @@
    "area": "INDEP",
    "nombre": "Lectura del boletín de la Junta (INDEP)",
    "estado": "ok",
-   "detalle": "Hoy todavía no toca; su última lectura fue hoy («sin_novedades»).",
+   "detalle": "Hoy todavía no toca; su última lectura fue hoy («ok»).",
    "quien": "",
    "desde": "2026-12-10T17:34"
+  },
+  {
+   "id": "indep-boletin",
+   "area": "INDEP",
+   "nombre": "Boletín de la Junta al corriente",
+   "estado": "atencion",
+   "detalle": "Hay 1 edición(es) publicada(s) sin cotejar.",
+   "quien": "relevo",
+   "desde": "2026-12-11T08:45"
   },
   {
    "id": "tfca-estado",
