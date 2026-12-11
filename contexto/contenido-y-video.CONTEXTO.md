@@ -21,14 +21,14 @@ Soy Emi (Yohualli Emiliano García Milla). Este es el cerebro «Contenido y vide
 
 ### VIDEOS-IA-SKILL-MILLA (público)
 
-https://github.com/lianfixx/VIDEOS-IA-SKILL-MILLA · último cambio: 26 nov 2026
+https://github.com/lianfixx/VIDEOS-IA-SKILL-MILLA · último cambio: 11 dic 2026
 
 Un método portable para producir videos de MILLA ABOGADOS: investigación, guion, conexiones, voz, imágenes, música, montaje y revisión. Incluye una skill, instrucciones para otras IAs, utilidades y un compositor nuevo.
 
 Skills: `editor-studio`, `milla-video-studio`, `pizarra-studio`, `vox-studio`
 
-Último registro: 25 nov 2026 · Versión para página web e informe de entrega (Vox Studio 0.15.0, Editor Studio 0.3.0, MILLA Video Studio 1.2.0) · Agente: Claude Code (sesión en la nube; modelo Claude Opus 5.5)
-Pendiente: instalar en la app los paquetes nuevos de Vox Studio y Editor Studio (en la cuenta, Vox y MILLA ya tienen la sección por tarjeta, con una ruta del script que estos paquetes corrigen).
+Último registro: 11 dic 2026 · Radar por API con relevo de la suscripción · Agente: Claude Code (subagente en una sesión en la nube; modelo Claude Opus 5.5)
+Pendiente: Emi agrega los secretos `ANTHROPIC_API_KEY` y `APIFY_TOKEN`; activa «Allow GitHub Actions to create and approve pull requests» si quiere que el PR lo abra Actions; agrega este repositorio con escritura a las fuentes de la tarea programada (el 30/11/2026 no pudo subir `radar/2026-S49`: 403); pega el párrafo de `docs/relevo-api.md` en la tarea y, de preferencia, la mueve a una hora después de la API. Primera prueba: correr el workflow en modo seco.
 
 ### X (público)
 

@@ -19,7 +19,7 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 | [[Castorena]] | 4 | 112 commits | 0 días | 0 | Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP, escritos y monitor del DOF. |
 | [[MILLA ABOGADOS]] | 5 | 0 commits | 36 días | 0 | El despacho de Emi: sitio, asesorías, monitoreo de expedientes, captación e Impulso Libre. |
 | [[Acción Tlalnepantla]] | 1 | 0 commits | 36 días | 0 | Acción Política Juvenil Tlalnepantla (PAN): sitio, formatos, eventos y materiales. |
-| [[Contenido y video]] | 8 | 3 commits | 0 días | 0 | Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio, X, Instagram, TikTok, LinkedIn, la matriz de redes (REDES) e historias de Instagram. |
+| [[Contenido y video]] | 8 | 4 commits | -1 días | 0 | Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio, X, Instagram, TikTok, LinkedIn, la matriz de redes (REDES) e historias de Instagram. |
 | [[Estudio]] | 2 | 0 commits | 15 días | 0 | Maestría en Alta Dirección y pizarras de estudio. |
 | [[Productos]] | 2 | 2 commits | 0 días | 0 | Productos propios de Emi: PANEL FIRMA (gestión jurídica) y Mes (finanzas personales). |
 | [[Herramientas]] | 6 | 0 commits | 9 días | 0 | Piezas que sirven a todos los cerebros: estilo de Emi, selector de modelo, entorno de Cloudflare, computadora virtual (Simular Box), ingeniería inversa y biblioteca de templates web de Imperio (PRIVADO-IMPERIO). |
@@ -27,6 +27,7 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 
 ## Lo último que se hizo
 
+- 11 dic 2026 · **VIDEOS-IA-SKILL-MILLA** · Radar por API con relevo de la suscripción · Agente: Claude Code (subagente en una sesión en la nube; modelo Claude Opus 5.5)
 - 10 dic 2026 · **Cerebro-Castorena-** · Libro único d1c5cb8e9e73: D.A. [expediente] turnado para sentencia (ID 16) · Agente: Claude Code (sesión con Emi; claude-opus-5-5)
 - 10 dic 2026 · **Cerebro-Castorena-** · Libro único af6e5197813c: D.A. [expediente] de Preferencia en Deportes (ID 16) · Agente: Claude Code (sesión con Emi; claude-opus-5-5)
 - 10 dic 2026 · **Cerebro-Castorena-** · Libro único efd2172b6b20: Preferencia en Deportes (ID 16) y búsqueda del ID 15 · Agente: Claude Code (sesión con Emi; claude-opus-5-5)
@@ -36,7 +37,6 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 - 2 dic 2026 · **dof-juridico-monitor** · Skill 1.6.2 · título de SKILL.md al día · Agente: Claude Code (sesión de chat de Emi, claude-fable-5-2)
 - 30 nov 2026 · **vicente-diablo** · Sitio publicado en Cloudflare Pages · Agente: Claude Code (claude-opus-5-5)
 - 30 nov 2026 · **vicente-diablo** · Responsable del sitio: Vicente García Torres · Agente: Claude Code (claude-opus-5-5)
-- 30 nov 2026 · **vicente-diablo** · Publicación automática en Cloudflare Pages · Agente: Claude Code (claude-opus-5-5)
 
 ## Repositorios nuevos por clasificar
 

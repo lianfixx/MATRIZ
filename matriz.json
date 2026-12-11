@@ -672,7 +672,7 @@
           "url": "https://github.com/lianfixx/VIDEOS-IA-SKILL-MILLA",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-11-26",
+          "ultimo_cambio": "2026-12-11",
           "resumen": "Un método portable para producir videos de MILLA ABOGADOS: investigación, guion, conexiones, voz, imágenes, música, montaje y revisión. Incluye una skill, instrucciones para otras IAs, utilidades y un compositor nuevo.",
           "skills": [
             {
@@ -694,6 +694,12 @@
           ],
           "protocolo": "1.1.0",
           "registro": [
+            {
+              "fecha": "2026-12-11",
+              "titulo": "Radar por API con relevo de la suscripción",
+              "agente": "Claude Code (subagente en una sesión en la nube; modelo Claude Opus 5.5)",
+              "pendiente": "Emi agrega los secretos `ANTHROPIC_API_KEY` y `APIFY_TOKEN`; activa «Allow GitHub Actions to create and approve pull requests» si quiere que el PR lo abra Actions; agrega este repositorio con escritura a las fuentes de la tarea programada (el 30/11/2026 no pudo subir `radar/2026-S49`: 403); pega el párrafo de `docs/relevo-api.md` en la tarea y, de preferencia, la mueve a una hora después de la API. Primera prueba: correr el workflow en modo seco."
+            },
             {
               "fecha": "2026-11-25",
               "titulo": "Versión para página web e informe de entrega (Vox Studio 0.15.0, Editor Studio 0.3.0, MILLA Video Studio 1.2.0)",
@@ -735,12 +741,6 @@
               "titulo": "Regla de Emi en las cuatro skills de video: nunca decir que el video lo hizo una IA",
               "agente": "Claude Code (sesión en la nube)",
               "pendiente": "que Emi suba los paquetes nuevos a la app; fusionar a `main`. Las etiquetas de contenido con IA que piden las plataformas al publicar son decisión aparte de Emi."
-            },
-            {
-              "fecha": "2026-11-11",
-              "titulo": "GitHub corre las pruebas de todas las skills en cada push",
-              "agente": "Claude Code (sesión en la nube)",
-              "pendiente": "mirar que el trabajo `pruebas` salga en verde en el pull request."
             }
           ],
           "actividad": {
@@ -762,10 +762,10 @@
               1,
               4,
               0,
-              0
+              1
             ],
             "actores_60d": {
-              "Claude": 45,
+              "Claude": 46,
               "Emi": 2
             }
           }
@@ -2341,11 +2341,11 @@
           64,
           18,
           7,
-          3
+          4
         ],
-        "esta_semana": 3,
+        "esta_semana": 4,
         "semana_pasada": 7,
-        "dias_sin_movimiento": 0,
+        "dias_sin_movimiento": -1,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 4,
@@ -2446,10 +2446,10 @@
       91,
       95,
       84,
-      117
+      118
     ],
     "actores_60d": {
-      "Claude": 641,
+      "Claude": 642,
       "Emi": 512,
       "GitHub Actions": 42,
       "ChatGPT · Codex": 39

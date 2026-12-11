@@ -56,13 +56,13 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Castorena | 4 | 112 | 64 | 0 | 0 | 0 |
 | MILLA ABOGADOS | 5 | 0 | 0 | 36 | 0 | 0 |
 | Acción Tlalnepantla | 1 | 0 | 0 | 36 | 0 | 0 |
-| Contenido y video | 8 | 3 | 7 | 0 | 0 | 0 |
+| Contenido y video | 8 | 4 | 7 | -1 | 0 | 0 |
 | Estudio | 2 | 0 | 0 | 15 | 0 | 0 |
 | Productos | 2 | 2 | 5 | 0 | 0 | 0 |
 | Herramientas | 6 | 0 | 2 | 9 | 0 | 0 |
 | Sitios web | 3 | 0 | 6 | 10 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 641, Emi 512, GitHub Actions 42, ChatGPT · Codex 39.
+Quién trabajó en los últimos 60 días (commits): Claude 642, Emi 512, GitHub Actions 42, ChatGPT · Codex 39.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -155,10 +155,10 @@ Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio,
 
 ### Repositorios
 
-- **VIDEOS-IA-SKILL-MILLA** (público) · https://github.com/lianfixx/VIDEOS-IA-SKILL-MILLA · último cambio 26 nov 2026 · skills: editor-studio, milla-video-studio, pizarra-studio, vox-studio
+- **VIDEOS-IA-SKILL-MILLA** (público) · https://github.com/lianfixx/VIDEOS-IA-SKILL-MILLA · último cambio 11 dic 2026 · skills: editor-studio, milla-video-studio, pizarra-studio, vox-studio
   - Un método portable para producir videos de MILLA ABOGADOS: investigación, guion, conexiones, voz, imágenes, música, montaje y revisión. Incluye una skill, instrucciones para otras IAs, utilidades y un compositor nuevo.
-  - Último: 25 nov 2026 · Versión para página web e informe de entrega (Vox Studio 0.15.0, Editor Studio 0.3.0, MILLA Video Studio 1.2.0) · Claude Code (sesión en la nube; modelo Claude Opus 5.5)
-  - Pendiente: instalar en la app los paquetes nuevos de Vox Studio y Editor Studio (en la cuenta, Vox y MILLA ya tienen la sección por tarjeta, con una ruta del script que estos paquetes corrigen).
+  - Último: 11 dic 2026 · Radar por API con relevo de la suscripción · Claude Code (subagente en una sesión en la nube; modelo Claude Opus 5.5)
+  - Pendiente: Emi agrega los secretos `ANTHROPIC_API_KEY` y `APIFY_TOKEN`; activa «Allow GitHub Actions to create and approve pull requests» si quiere que el PR lo abra Actions; agrega este repositorio con escritura a las fuentes de la tarea programada (el 30/11/2026 no pudo subir `radar/2026-S49`: 403); pega el párrafo de `docs/relevo-api.md` en la tarea y, de preferencia, la mueve a una hora después de la API. Primera prueba: correr el workflow en modo seco.
 - **X** (público) · https://github.com/lianfixx/X · último cambio 23 nov 2026 · skills: x-viral
   - Skill para planear, redactar, revisar, publicar con aprobación (API oficial de X) y medir las publicaciones de @emilianomilla en X, apoyada en el código público del algoritmo de X (xai-org/x-algorithm).
   - Último: 23 nov 2026 · Meme de la consulta de expedientes · Claude Code (sesión en la nube)
