@@ -775,7 +775,7 @@
           "url": "https://github.com/lianfixx/X",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-11-23",
+          "ultimo_cambio": "2026-12-11",
           "resumen": "Skill para planear, redactar, revisar, publicar con aprobación (API oficial de X) y medir las publicaciones de @emilianomilla en X, apoyada en el código público del algoritmo de X (xai-org/x-algorithm).",
           "skills": [
             {
@@ -785,6 +785,12 @@
           ],
           "protocolo": "1.1.0",
           "registro": [
+            {
+              "fecha": "2026-12-10",
+              "titulo": "Revisión del algoritmo por la API, con relevo de la suscripción",
+              "agente": "Claude Code (claude-opus-5-5), subagente de la sesión que coordina los tres flujos por API",
+              "pendiente": "que Emi añada el secreto `ANTHROPIC_API_KEY`, active «Allow GitHub Actions to create and approve pull requests» y pegue el párrafo de `docs/relevo-api.md` en la tarea; primera corrida real. X ya tiene cambios de parámetros desde el 10/11/2026 (commit `26cc435`): la próxima revisión los tomará."
+            },
             {
               "fecha": "2026-11-23",
               "titulo": "Meme de la consulta de expedientes",
@@ -826,12 +832,6 @@
               "titulo": "Premium en prueba y texto largo sobre The Economist",
               "agente": "Claude Code (sesión en la nube)",
               "pendiente": "que Emi reescriba y apruebe, y cancele las tres opciones cortas; revisar hacia el 25/11 si conserva Premium y, si no, volver a `false`."
-            },
-            {
-              "fecha": "2026-11-18",
-              "titulo": "The Economist, segunda ronda: Emi rechazó las primeras opciones",
-              "agente": "Claude Code (sesión en la nube)",
-              "pendiente": "que Emi elija, reescriba y apruebe una, y cancele las otras."
             }
           ],
           "actividad": {
@@ -853,10 +853,10 @@
               12,
               1,
               0,
-              0
+              1
             ],
             "actores_60d": {
-              "Claude": 29
+              "Claude": 30
             }
           }
         },
@@ -2347,9 +2347,9 @@
           64,
           18,
           7,
-          4
+          5
         ],
-        "esta_semana": 4,
+        "esta_semana": 5,
         "semana_pasada": 7,
         "dias_sin_movimiento": -1,
         "pendientes_abiertos": 0,
@@ -2452,10 +2452,10 @@
       91,
       95,
       84,
-      119
+      120
     ],
     "actores_60d": {
-      "Claude": 643,
+      "Claude": 644,
       "Emi": 512,
       "GitHub Actions": 42,
       "ChatGPT · Codex": 39
