@@ -1,9 +1,9 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-10T17:50:04-0600",
+ "revisado": "2026-12-10T18:00:45-0600",
  "resumen": {
-  "ok": 23,
-  "pendiente": 2,
+  "ok": 22,
+  "pendiente": 3,
   "atencion": 0,
   "falla": 0
  },
@@ -228,10 +228,10 @@
    "id": "rutinas",
    "area": "Claude",
    "nombre": "Rutinas de Claude (suscripción)",
-   "estado": "ok",
-   "detalle": "1 rutinas revisadas; todas corrieron bien en su último turno.",
+   "estado": "pendiente",
+   "detalle": "Aún no hay latido: falta crear la rutina «Vigilante · relevo». Mientras, la suscripción se vigila por el correo de INDEP y el cierre del Cerebro.",
    "quien": "",
-   "desde": "2026-12-10T17:50"
+   "desde": "2026-12-10T18:00"
   }
  ],
  "reparaciones": {},
