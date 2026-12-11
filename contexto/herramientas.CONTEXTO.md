@@ -37,8 +37,8 @@ https://github.com/lianfixx/cloudfare · último cambio: 11 dic 2026
 
 Entorno para que Claude Code, Codex y Muse trabajen con Cloudflare a través del CLI oficial cf. Solo la conexión, las reglas y el registro; no incluye proyectos.
 
-Último registro: 10 dic 2026 · Vía API de la revisión semanal de Cloudflare · Agente: Claude Code (subagente, claude-opus-5-5)
-Pendiente: secreto `ANTHROPIC_API_KEY`, agregar el repositorio a la tarea y pegar el párrafo (ver «Pendientes» de `docs/bitacora.md`).
+Último registro: 10 dic 2026 · Entorno Cloudflare por API: no_configurado · Agente: GitHub Actions (scripts/entorno_api.py)
+Pendiente: relevo de la suscripción
 
 ### box-simular (privado)
 

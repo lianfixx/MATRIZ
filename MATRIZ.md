@@ -22,7 +22,7 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 | [[Contenido y video]] | 8 | 6 commits | -1 días | 0 | Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio, X, Instagram, TikTok, LinkedIn, la matriz de redes (REDES) e historias de Instagram. |
 | [[Estudio]] | 2 | 0 commits | 15 días | 0 | Maestría en Alta Dirección y pizarras de estudio. |
 | [[Productos]] | 2 | 2 commits | 0 días | 0 | Productos propios de Emi: PANEL FIRMA (gestión jurídica) y Mes (finanzas personales). |
-| [[Herramientas]] | 6 | 1 commits | -1 días | 0 | Piezas que sirven a todos los cerebros: estilo de Emi, selector de modelo, entorno de Cloudflare, computadora virtual (Simular Box), ingeniería inversa y biblioteca de templates web de Imperio (PRIVADO-IMPERIO). |
+| [[Herramientas]] | 6 | 2 commits | -1 días | 0 | Piezas que sirven a todos los cerebros: estilo de Emi, selector de modelo, entorno de Cloudflare, computadora virtual (Simular Box), ingeniería inversa y biblioteca de templates web de Imperio (PRIVADO-IMPERIO). |
 | [[Sitios web]] | 3 | 0 commits | 10 días | 0 | Sitios web de Emi ya publicados que se recuperan y mantienen: su página personal (emilianomilla.site), Sistemas Digitales y Vicente Diablo (música en vivo). |
 
 ## Lo último que se hizo
@@ -34,9 +34,9 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 - 10 dic 2026 · **dof-juridico-monitor** · Lector por API · la última página en blanco ya no deja la entrega en PARCIAL · Agente: Claude Code (ejecución programada)
 - 10 dic 2026 · **X** · Algoritmo de X por la API: X cambió y falta la llave de la API; le toca a la suscripción · Agente: GitHub Actions (workflow «algoritmo-api.yml», corrida [teléfono]), sin modelo
 - 10 dic 2026 · **X** · Revisión del algoritmo por la API, con relevo de la suscripción · Agente: Claude Code (claude-opus-5-5), subagente de la sesión que coordina los tres flujos por API
+- 10 dic 2026 · **cloudfare** · Entorno Cloudflare por API: no_configurado · Agente: GitHub Actions (scripts/entorno_api.py)
 - 10 dic 2026 · **cloudfare** · Vía API de la revisión semanal de Cloudflare · Agente: Claude Code (subagente, claude-opus-5-5)
 - 6 dic 2026 · **TikTok** · Fuentes de TikTok verificadas · Agente: GitHub Actions (workflow fuentes.yml)
-- 3 dic 2026 · **dof-juridico-monitor** · Paquete · número de página en el Word aunque la librería parta el campo · Agente: Claude Code (Opus 5.5), revisión programada de la sesión de chat de Emi
 
 ## Repositorios nuevos por clasificar
 
