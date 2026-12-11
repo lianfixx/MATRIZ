@@ -1,6 +1,6 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-11T12:11:48-0600",
+ "revisado": "2026-12-11T12:50:44-0600",
  "resumen": {
   "ok": 21,
   "pendiente": 2,
@@ -40,7 +40,7 @@
    "area": "INDEP",
    "nombre": "Boletín TFCA por API",
    "estado": "ok",
-   "detalle": "Su turno de ayer corrió bien.",
+   "detalle": "Su turno de hoy corrió bien.",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
