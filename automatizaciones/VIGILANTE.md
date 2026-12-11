@@ -1,6 +1,6 @@
 # Vigilante de las automatizaciones
 
-Última novedad registrada el 10/12/2026 a las 18:00 (hora de México). 22 en orden, 3 en espera, 0 con atención y 0 con falla.
+Última novedad registrada el 10/12/2026 a las 18:15 (hora de México). 22 en orden, 3 en espera, 0 con atención y 0 con falla.
 
 Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cómo funciona: `docs/VIGILANTE.md`.
 
@@ -11,7 +11,7 @@ Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cóm
 | Cerebro | Auditoría de hashes del Cerebro | En orden | Su última corrida terminó bien. |
 | Cerebro | Cierre diario del Cerebro | En orden | Último cierre hoy. |
 | Cerebro | Integración de tareas programadas (Cerebro) | En orden | Su última corrida terminó bien. |
-| Claude | Rutinas de Claude (suscripción) | En espera | Aún no hay latido: falta crear la rutina «Vigilante · relevo». Mientras, la suscripción se vigila por el correo de INDEP y el cierre del Cerebro. |
+| Claude | Rutinas de Claude (suscripción) | En espera | La rutina «Vigilante · relevo» ya existe y todavía no le toca su primer turno. |
 | DOF | Lector del DOF por API | En orden | Su turno de ayer corrió bien. |
 | INDEP | Boletín TFCA por API | En orden | Su turno de hoy corrió bien. |
 | INDEP | Boletín de la Junta al corriente | En orden | Cotejado hasta la edición 216. |

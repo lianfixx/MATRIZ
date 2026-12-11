@@ -1,6 +1,6 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-10T18:00:45-0600",
+ "revisado": "2026-12-10T18:15:29-0600",
  "resumen": {
   "ok": 22,
   "pendiente": 3,
@@ -229,7 +229,7 @@
    "area": "Claude",
    "nombre": "Rutinas de Claude (suscripción)",
    "estado": "pendiente",
-   "detalle": "Aún no hay latido: falta crear la rutina «Vigilante · relevo». Mientras, la suscripción se vigila por el correo de INDEP y el cierre del Cerebro.",
+   "detalle": "La rutina «Vigilante · relevo» ya existe y todavía no le toca su primer turno.",
    "quien": "",
    "desde": "2026-12-10T18:00"
   }
