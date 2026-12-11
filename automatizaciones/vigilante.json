@@ -1,6 +1,6 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-11T08:50:45-0600",
+ "revisado": "2026-12-11T09:00:44-0600",
  "resumen": {
   "ok": 21,
   "pendiente": 2,
@@ -31,7 +31,7 @@
    "area": "INDEP",
    "nombre": "Seguimiento INDEP por API",
    "estado": "ok",
-   "detalle": "Su turno de ayer corrió bien.",
+   "detalle": "Su turno de hoy corrió bien.",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
