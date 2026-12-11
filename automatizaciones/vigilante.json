@@ -1,6 +1,6 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-11T08:45:02-0600",
+ "revisado": "2026-12-11T08:50:45-0600",
  "resumen": {
   "ok": 21,
   "pendiente": 2,
@@ -229,7 +229,7 @@
    "area": "Claude",
    "nombre": "Rutinas de Claude (suscripción)",
    "estado": "falla",
-   "detalle": "El relevo de Claude no ha dejado ninguna señal y su turno de las 19:50 de ayer ya pasó; puede que su sesión no alcance los repositorios o la lista de rutinas.",
+   "detalle": "El relevo de Claude no ha dejado ninguna señal y su turno de las 07:50 de hoy ya pasó; puede que su sesión no alcance los repositorios o la lista de rutinas.",
    "quien": "emi",
    "desde": "2026-12-10T20:50"
   }
@@ -240,6 +240,6 @@
   "ids": [
    "rutinas"
   ],
-  "huella": "fea3d25374fdcbca"
+  "huella": "b6eef71650774fbc"
  }
 }
