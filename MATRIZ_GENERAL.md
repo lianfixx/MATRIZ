@@ -59,10 +59,10 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Contenido y video | 8 | 4 | 7 | -1 | 0 | 0 |
 | Estudio | 2 | 0 | 0 | 15 | 0 | 0 |
 | Productos | 2 | 2 | 5 | 0 | 0 | 0 |
-| Herramientas | 6 | 0 | 2 | 9 | 0 | 0 |
+| Herramientas | 6 | 1 | 2 | -1 | 0 | 0 |
 | Sitios web | 3 | 0 | 6 | 10 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 642, Emi 512, GitHub Actions 42, ChatGPT · Codex 39.
+Quién trabajó en los últimos 60 días (commits): Claude 643, Emi 512, GitHub Actions 42, ChatGPT · Codex 39.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -236,9 +236,10 @@ Piezas que sirven a todos los cerebros: estilo de Emi, selector de modelo, entor
 
 - **estilo-emi** (privado) · https://github.com/lianfixx/estilo-emi · último cambio 12 nov 2026
 - **selector-modelos** (privado) · https://github.com/lianfixx/selector-modelos · último cambio 29 nov 2026
-- **cloudfare** (público) · https://github.com/lianfixx/cloudfare · último cambio 1 dic 2026
+- **cloudfare** (público) · https://github.com/lianfixx/cloudfare · último cambio 11 dic 2026
   - Entorno para que Claude Code, Codex y Muse trabajen con Cloudflare a través del CLI oficial cf. Solo la conexión, las reglas y el registro; no incluye proyectos.
-  - Último: 25 nov 2026 · Control automático entre IA (registro y secretos) · claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)
+  - Último: 10 dic 2026 · Vía API de la revisión semanal de Cloudflare · Claude Code (subagente, claude-opus-5-5)
+  - Pendiente: secreto `ANTHROPIC_API_KEY`, agregar el repositorio a la tarea y pegar el párrafo (ver «Pendientes» de `docs/bitacora.md`).
 - **box-simular** (privado) · https://github.com/lianfixx/box-simular · último cambio 11 nov 2026
 - **rea-ingenieria-inversa** (privado) · https://github.com/lianfixx/rea-ingenieria-inversa · último cambio 11 nov 2026
 - **PRIVADO-IMPERIO** (privado) · https://github.com/lianfixx/PRIVADO-IMPERIO · último cambio 28 nov 2026

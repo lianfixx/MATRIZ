@@ -1617,11 +1617,17 @@
           "url": "https://github.com/lianfixx/cloudfare",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-12-01",
+          "ultimo_cambio": "2026-12-11",
           "resumen": "Entorno para que Claude Code, Codex y Muse trabajen con Cloudflare a través del CLI oficial cf. Solo la conexión, las reglas y el registro; no incluye proyectos.",
           "skills": [],
           "protocolo": "1.1.0",
           "registro": [
+            {
+              "fecha": "2026-12-10",
+              "titulo": "Vía API de la revisión semanal de Cloudflare",
+              "agente": "Claude Code (subagente, claude-opus-5-5)",
+              "pendiente": "secreto `ANTHROPIC_API_KEY`, agregar el repositorio a la tarea y pegar el párrafo (ver «Pendientes» de `docs/bitacora.md`)."
+            },
             {
               "fecha": "2026-11-25",
               "titulo": "Control automático entre IA (registro y secretos)",
@@ -1648,10 +1654,10 @@
               2,
               2,
               2,
-              0
+              1
             ],
             "actores_60d": {
-              "Claude": 23,
+              "Claude": 24,
               "Emi": 3
             }
           }
@@ -2398,14 +2404,14 @@
           6,
           12,
           2,
-          0
+          1
         ],
-        "esta_semana": 0,
+        "esta_semana": 1,
         "semana_pasada": 2,
-        "dias_sin_movimiento": 9,
+        "dias_sin_movimiento": -1,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
-        "pendientes_de_repos": 0,
+        "pendientes_de_repos": 1,
         "tareas_falladas": 0
       },
       "sitios-web": {
@@ -2446,10 +2452,10 @@
       91,
       95,
       84,
-      118
+      119
     ],
     "actores_60d": {
-      "Claude": 642,
+      "Claude": 643,
       "Emi": 512,
       "GitHub Actions": 42,
       "ChatGPT · Codex": 39
