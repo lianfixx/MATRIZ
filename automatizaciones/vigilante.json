@@ -1,6 +1,6 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-10T20:50:43-0600",
+ "revisado": "2026-12-11T00:03:00-0600",
  "resumen": {
   "ok": 22,
   "pendiente": 2,
@@ -22,7 +22,7 @@
    "area": "DOF",
    "nombre": "Lector del DOF por API",
    "estado": "ok",
-   "detalle": "Su turno de ayer corrió bien.",
+   "detalle": "Su turno del miércoles 09/12 corrió bien.",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
@@ -31,7 +31,7 @@
    "area": "INDEP",
    "nombre": "Seguimiento INDEP por API",
    "estado": "ok",
-   "detalle": "Su turno de hoy corrió bien.",
+   "detalle": "Su turno de ayer corrió bien.",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
@@ -40,7 +40,7 @@
    "area": "INDEP",
    "nombre": "Boletín TFCA por API",
    "estado": "ok",
-   "detalle": "Su turno de hoy corrió bien.",
+   "detalle": "Su turno de ayer corrió bien.",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
@@ -112,7 +112,7 @@
    "area": "INDEP",
    "nombre": "Lectura del boletín de la Junta (INDEP)",
    "estado": "ok",
-   "detalle": "Leyó hoy («sin_novedades»).",
+   "detalle": "Hoy todavía no toca; su última lectura fue ayer («sin_novedades»).",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
@@ -130,7 +130,7 @@
    "area": "INDEP",
    "nombre": "Lectura del boletín del TFCA",
    "estado": "ok",
-   "detalle": "Leyó hoy («ok»).",
+   "detalle": "Hoy todavía no toca; su última lectura fue ayer («ok»).",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
@@ -148,7 +148,7 @@
    "area": "INDEP",
    "nombre": "Correo diario de INDEP",
    "estado": "ok",
-   "detalle": "El correo de la entrega de hoy consta como enviado y verificado.",
+   "detalle": "El correo de la entrega de ayer consta como enviado y verificado.",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
@@ -157,7 +157,7 @@
    "area": "INDEP",
    "nombre": "Reporte de expedientes INDEP",
    "estado": "ok",
-   "detalle": "Regenerado hoy.",
+   "detalle": "Hoy todavía no toca; se regeneró ayer.",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
@@ -166,7 +166,7 @@
    "area": "Cerebro",
    "nombre": "Cierre diario del Cerebro",
    "estado": "ok",
-   "detalle": "Último cierre hoy.",
+   "detalle": "Último cierre ayer.",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
@@ -229,7 +229,7 @@
    "area": "Claude",
    "nombre": "Rutinas de Claude (suscripción)",
    "estado": "falla",
-   "detalle": "El relevo de Claude no ha dejado ninguna señal y su turno de las 19:50 de hoy ya pasó; puede que su sesión no alcance los repositorios o la lista de rutinas.",
+   "detalle": "El relevo de Claude no ha dejado ninguna señal y su turno de las 19:50 de ayer ya pasó; puede que su sesión no alcance los repositorios o la lista de rutinas.",
    "quien": "emi",
    "desde": "2026-12-10T20:50"
   }
@@ -240,6 +240,6 @@
   "ids": [
    "rutinas"
   ],
-  "huella": "7dea2659fa2bba13"
+  "huella": "fea3d25374fdcbca"
  }
 }

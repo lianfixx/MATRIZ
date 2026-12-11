@@ -1,4 +1,4 @@
-# Matriz General de Emi · 10 dic 2026
+# Matriz General de Emi · 11 dic 2026
 
 Este es el archivo único de la Matriz General: el mapa de todo el trabajo de Emi. Si te lo adjuntaron, con esto basta para entender quién es, dónde trabaja, qué hay en cada cerebro, qué se hizo último, qué está pendiente y cómo continuar. Todo nace y se registra desde aquí.
 
@@ -53,14 +53,14 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 
 | Cerebro | Repos | Commits esta semana | Semana pasada | Días sin movimiento | Pendientes | Vencidos |
 |---|---|---|---|---|---|---|
-| Castorena | 4 | 112 | 64 | 0 | 0 | 0 |
-| MILLA ABOGADOS | 5 | 0 | 0 | 36 | 0 | 0 |
-| Acción Tlalnepantla | 1 | 0 | 0 | 36 | 0 | 0 |
-| Contenido y video | 8 | 6 | 7 | -1 | 0 | 0 |
-| Estudio | 2 | 0 | 0 | 15 | 0 | 0 |
-| Productos | 2 | 2 | 5 | 0 | 0 | 0 |
-| Herramientas | 6 | 2 | 2 | -1 | 0 | 0 |
-| Sitios web | 3 | 0 | 6 | 10 | 0 | 0 |
+| Castorena | 4 | 112 | 64 | 1 | 0 | 0 |
+| MILLA ABOGADOS | 5 | 0 | 0 | 37 | 0 | 0 |
+| Acción Tlalnepantla | 1 | 0 | 0 | 37 | 0 | 0 |
+| Contenido y video | 8 | 6 | 7 | 0 | 0 | 0 |
+| Estudio | 2 | 0 | 0 | 16 | 0 | 0 |
+| Productos | 2 | 2 | 5 | 1 | 0 | 0 |
+| Herramientas | 6 | 2 | 2 | 0 | 0 | 0 |
+| Sitios web | 3 | 0 | 6 | 11 | 0 | 0 |
 
 Quién trabajó en los últimos 60 días (commits): Claude 644, Emi 512, GitHub Actions 44, ChatGPT · Codex 39.
 
@@ -70,14 +70,14 @@ Avisos: repositorio nuevo sin cerebro: 3 repositorios privados (nombre reservado
 
 ## Guardián (seguridad y privacidad)
 
-**46/100 · En riesgo** · revisión del 10 dic 2026. Audita todos los repositorios: llaves, historial de Git, credenciales, accesos, qué sale, datos de clientes, memoria para IA y origen de las skills. Aquí solo hay conteos; el detalle es privado (ver `docs/GUARDIAN.md`).
+**46/100 · En riesgo** · revisión del 11 dic 2026. Audita todos los repositorios: llaves, historial de Git, credenciales, accesos, qué sale, datos de clientes, memoria para IA y origen de las skills. Aquí solo hay conteos; el detalle es privado (ver `docs/GUARDIAN.md`).
 
 - 🔑 Llaves a la vista: Bien (3 bajo, 2 aviso)
 - 🕵️ Secretos en el historial de Git: Bien (2 aviso)
 - 🪪 Credenciales expuestas y vencimientos: Bien (4 bajo)
 - 👥 Quién tiene acceso a qué: Revisar (1 medio, 5 bajo)
 - 📡 Qué sale de tu cuenta: Bien (2 aviso)
-- 🧾 Datos de clientes y personales expuestos: En riesgo (87 crítico, 160 alto, 36 bajo)
+- 🧾 Datos de clientes y personales expuestos: En riesgo (97 crítico, 178 alto, 37 bajo)
 - 🧠 Memoria para tus IA: Bien (sin hallazgos)
 - 📦 Origen de tus skills: Bien (sin hallazgos)
 

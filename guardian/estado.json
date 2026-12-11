@@ -1,7 +1,7 @@
 {
  "_doc": "Lo escribe tools/guardian.py. Público: solo puntaje, veredicto y conteos; nunca repositorios, rutas ni textos. El detalle es privado (ver docs/GUARDIAN.md).",
  "version": "1.0.0",
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "puntaje": 46,
  "veredicto": "En riesgo",
  "cobertura": {
@@ -75,9 +75,9 @@
    "estado": "En riesgo",
    "resta": 40,
    "conteo": {
-    "critico": 87,
-    "alto": 160,
-    "bajo": 36
+    "critico": 97,
+    "alto": 178,
+    "bajo": 37
    },
    "por_que": "Expedientes, CURP, RFC, teléfonos o nombres de clientes en un repositorio público violan el secreto profesional y la protección de datos personales, aunque sea en un archivo viejo.",
    "como": "Saca el dato del archivo (o vuelve privado el repositorio) y agrega el nombre del cliente al secreto MATRIZ_RESERVADOS. Si estuvo en el historial de un repositorio público, considéralo visto."

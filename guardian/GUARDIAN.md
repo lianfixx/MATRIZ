@@ -1,10 +1,10 @@
-# Guardián de la Matriz · 2026-12-10
+# Guardián de la Matriz · 2026-12-11
 
 **46/100 · En riesgo**
 
 Auditoría de seguridad y privacidad de todos los repositorios de Emi. Solo lee y aconseja. Aquí solo hay conteos: el detalle (qué repositorio, qué archivo) es privado. Cómo funciona: [docs/GUARDIAN.md](../docs/GUARDIAN.md).
 
-Evolución: 41 → 41 → 41 → 41 → 41 → 34 → 46 → 46
+Evolución: 41 → 41 → 41 → 41 → 34 → 46 → 46 → 46
 
 Revisados: 35 repositorios (21 públicos). Acceso por API: 35 revisados, 0 sin permiso para revisar.
 
@@ -45,7 +45,7 @@ Hallazgos: 2 aviso.
 
 ## 🧾 Datos de clientes y personales expuestos · En riesgo
 
-Hallazgos: 87 crítico, 160 alto, 36 bajo.
+Hallazgos: 97 crítico, 178 alto, 37 bajo.
 
 - **Por qué importa:** Expedientes, CURP, RFC, teléfonos o nombres de clientes en un repositorio público violan el secreto profesional y la protección de datos personales, aunque sea en un archivo viejo.
 - **Cómo lo arreglas:** Saca el dato del archivo (o vuelve privado el repositorio) y agrega el nombre del cliente al secreto MATRIZ_RESERVADOS. Si estuvo en el historial de un repositorio público, considéralo visto.
