@@ -105,7 +105,7 @@
           "url": "https://github.com/lianfixx/INDEP",
           "visibilidad": "privado",
           "leido": true,
-          "ultimo_cambio": "2026-12-10",
+          "ultimo_cambio": "2026-12-11",
           "resumen": "",
           "skills": [],
           "protocolo": "",
@@ -129,10 +129,10 @@
               9,
               22,
               45,
-              84
+              85
             ],
             "actores_60d": {
-              "Claude": 194,
+              "Claude": 195,
               "Emi": 346,
               "ChatGPT · Codex": 30
             }
@@ -2298,11 +2298,11 @@
           19,
           60,
           64,
-          112
+          113
         ],
-        "esta_semana": 112,
+        "esta_semana": 113,
         "semana_pasada": 64,
-        "dias_sin_movimiento": 1,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 1,
@@ -2460,10 +2460,10 @@
       91,
       95,
       84,
-      123
+      124
     ],
     "actores_60d": {
-      "Claude": 644,
+      "Claude": 645,
       "Emi": 512,
       "GitHub Actions": 45,
       "ChatGPT · Codex": 39

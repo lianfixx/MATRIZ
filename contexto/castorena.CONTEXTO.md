@@ -32,7 +32,7 @@ Pendiente: expediente electrónico; promoción; Panel; Escritorio e iCloud.
 
 ### INDEP (privado)
 
-https://github.com/lianfixx/INDEP · último cambio: 10 dic 2026
+https://github.com/lianfixx/INDEP · último cambio: 11 dic 2026
 
 Privado: pide acceso a Emi o usa un conector de GitHub con su sesión.
 
