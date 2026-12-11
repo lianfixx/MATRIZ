@@ -1,5 +1,13 @@
 # Cambios
 
+## 2026-12-10 · Lanzador: radar de video, algoritmo de X y entorno Cloudflare
+
+- Agente: Claude Code (sesión con Emi en Claude Duet, tarea «Hacer que todas tus tareas por API corran bien por API»)
+- Solicitud: Emi, 10/12/2026: «Arma los tres» (flujos por API del radar de video, X y Cloudflare, con la suscripción como relevo).
+- Cambios: el lanzador suma tres tareas semanales, cada una antes de su tarea de la suscripción: entorno Cloudflare (domingo 10:30 a 11:50, rama `claude/adoring-gauss-sd3kbr`), radar de video (domingo 19:30 a 21:15, un solo intento porque Apify cobra) y algoritmo de X (lunes 11:00 a 12:40). Van en una lista aparte (`TAREAS_SEMANALES`) que el vigilante todavía no vigila, para que no avise de algo que espera un paso de Emi. Una tarea puede indicar su rama con `ref` (antes siempre `main`). Mientras el token del lanzador no incluya esos tres repositorios, el lanzador no ve sus corridas y no lanza nada.
+- Archivos: `tools/lanzador.py`, `tools/test_lanzador.py` y este registro.
+- Verificación: `python3 -m pytest tools/test_lanzador.py` (17 pruebas, 3 nuevas), `python3 -m unittest discover -s tools -p 'test_*.py'` y `python3 ia/test_guard.py` y `tools/lanzador.py --seco --ahora 2026-12-13T11:00`. Los tres workflows corrieron a mano el 11/12/2026 00:12 UTC y terminaron en verde con `no_configurado` (falta su llave). No comprobado: un lanzamiento real de estas tres.
+
 ## 2026-12-10 · Vigilante: el relevo ya existe y su latido tiene plazo
 
 - Agente: Claude Code (sesión con Emi en Claude Duet)

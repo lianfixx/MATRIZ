@@ -1,7 +1,7 @@
 """Pruebas de tools/lanzador.py sin red ni tokens."""
 import sys
 import unittest
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 from unittest import mock
 
@@ -110,3 +110,30 @@ class Correr(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TareasSemanales(unittest.TestCase):
+    def _tarea(self, tid):
+        return next(t for t in la.TAREAS + la.TAREAS_SEMANALES if t["id"] == tid)
+
+    def test_cloudflare_usa_su_rama_y_domingo(self):
+        t = self._tarea("cloudflare-entorno")
+        self.assertEqual(t["ref"], "claude/adoring-gauss-sd3kbr")
+        domingo = datetime(2026, 12, 13, 17, 0, tzinfo=timezone.utc)  # 11:00 CDMX
+        self.assertEqual(la.decidir(t, domingo, [])[0], "lanzar")
+        lunes = datetime(2026, 12, 14, 17, 0, tzinfo=timezone.utc)
+        self.assertEqual(la.decidir(t, lunes, [])[0], "nada")
+
+    def test_radar_y_x_antes_de_su_rutina(self):
+        radar = self._tarea("radar-video")
+        self.assertEqual(la.decidir(radar, datetime(2026, 12, 14, 2, 0, tzinfo=timezone.utc), [])[0], "lanzar")  # dom 20:00
+        self.assertEqual(la.decidir(radar, datetime(2026, 12, 14, 3, 20, tzinfo=timezone.utc), [])[0], "nada")  # dom 21:20
+        x = self._tarea("x-algoritmo")
+        self.assertEqual(la.decidir(x, datetime(2026, 12, 14, 18, 0, tzinfo=timezone.utc), [])[0], "lanzar")  # lun 12:00
+        self.assertEqual(la.decidir(x, datetime(2026, 12, 14, 18, 45, tzinfo=timezone.utc), [])[0], "nada")  # lun 12:45
+
+    def test_un_solo_intento_si_falla(self):
+        radar = self._tarea("radar-video")
+        ahora = datetime(2026, 12, 14, 2, 30, tzinfo=timezone.utc)
+        corridas = [{"created_at": "2026-12-14T02:00:00Z", "status": "completed", "conclusion": "failure"}]
+        self.assertEqual(la.decidir(radar, ahora, corridas)[0], "nada")

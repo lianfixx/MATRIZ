@@ -90,6 +90,49 @@ TAREAS = [
     },
 ]
 
+# Semanales con relevo de la suscripción (10/12/2026). Van aparte porque el vigilante (tools/vigilante.py)
+# solo vigila TAREAS: estas dependen de que Emi agregue sus repositorios al token del lanzador y guarde la
+# llave de la API en cada uno; mientras tanto el lanzador no ve sus corridas y no lanza nada.
+TAREAS_SEMANALES = [
+    {
+        "id": "cloudflare-entorno",
+        "nombre": "Entorno Cloudflare por API",
+        "repo": "lianfixx/cloudfare",
+        "workflow": "entorno-api.yml",
+        "ref": "claude/adoring-gauss-sd3kbr",  # rama principal de ese repositorio
+        "token": "LANZADOR_TOKEN",
+        "dias": [7],
+        # Antes de la tarea de la suscripción «Actualizar entorno Cloudflare» (domingo 11:58), que releva.
+        "ventanas": [("10:30", "11:50")],
+        "inputs": {},
+        "max_fallas": 1,
+    },
+    {
+        "id": "radar-video",
+        "nombre": "Radar de video por API",
+        "repo": "lianfixx/VIDEOS-IA-SKILL-MILLA",
+        "workflow": "radar-api.yml",
+        "token": "LANZADOR_TOKEN",
+        "dias": [7],
+        # Antes del «Radar semanal de tendencias de video» (domingo 21:23). Un solo intento: Apify cobra.
+        "ventanas": [("19:30", "21:15")],
+        "inputs": {},
+        "max_fallas": 1,
+    },
+    {
+        "id": "x-algoritmo",
+        "nombre": "Algoritmo de X por API",
+        "repo": "lianfixx/X",
+        "workflow": "algoritmo-api.yml",
+        "token": "LANZADOR_TOKEN",
+        "dias": [1],
+        # Antes de la «Revisión semanal del algoritmo de X» (lunes 12:47).
+        "ventanas": [("11:00", "12:40")],
+        "inputs": {},
+        "max_fallas": 1,
+    },
+]
+
 
 def _hm(texto: str) -> tuple[int, int]:
     h, m = texto.split(":")
@@ -166,7 +209,7 @@ def corridas(tarea: dict, token: str) -> list[dict] | None:
 
 
 def lanzar(tarea: dict, token: str) -> bool:
-    cuerpo = {"ref": "main"}
+    cuerpo = {"ref": tarea.get("ref", "main")}
     if tarea["inputs"]:
         cuerpo["inputs"] = tarea["inputs"]
     try:
@@ -178,7 +221,7 @@ def lanzar(tarea: dict, token: str) -> bool:
 
 def correr(ahora: datetime, seco: bool, env=os.environ, raiz: Path = RAIZ) -> list[dict]:
     resultado = []
-    for t in TAREAS:
+    for t in TAREAS + TAREAS_SEMANALES:
         fila = {"id": t["id"], "nombre": t["nombre"]}
         if ventana_actual(t, ahora) is None:
             fila.update(accion="nada", motivo="fuera de su ventana")
