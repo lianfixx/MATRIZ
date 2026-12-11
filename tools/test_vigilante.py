@@ -245,7 +245,13 @@ class OtrasPiezas(unittest.TestCase):
 
     def test_rutinas_de_claude(self):
         ahora = mx("2026-12-14T20:00")
-        self.assertEqual(v.ch_rutinas(None, ahora)["estado"], v.PEND)
+        # Sin latido: en espera hasta una hora después del primer turno del relevo (10/12/2026 19:50); después es falla.
+        self.assertEqual(v.ch_rutinas(None, mx("2026-12-10T19:00"))["estado"], v.PEND)
+        self.assertEqual(v.ch_rutinas(None, mx("2026-12-10T20:40"))["estado"], v.PEND)
+        r = v.ch_rutinas(None, mx("2026-12-10T20:55"))
+        self.assertEqual((r["estado"], r["quien"], r["_avisar"]), (v.FALLA, "emi", 0))
+        self.assertIn("19:50 de hoy", r["detalle"])
+        self.assertEqual(v.ch_rutinas(None, ahora)["estado"], v.FALLA)
         sano = {"revisado": "2026-12-14T19:52:00-0600", "rutinas": [{"nombre": "A", "resultado": "ok"}]}
         self.assertEqual(v.ch_rutinas(sano, ahora)["estado"], v.OK)
         viejo = {"revisado": "2026-12-12T19:52:00-0600", "rutinas": []}
@@ -255,6 +261,19 @@ class OtrasPiezas(unittest.TestCase):
         r = v.ch_rutinas(malas, ahora)
         self.assertEqual(r["estado"], v.ATEN)
         self.assertIn("1 de 2", r["detalle"])
+        # El relevo se saltó su turno más reciente: atención, y aviso a Emi si sigue así 12 horas.
+        manana = {"revisado": "2026-12-14T07:55:00-0600", "rutinas": [{"nombre": "A", "resultado": "ok"}]}
+        self.assertEqual(v.ch_rutinas(manana, mx("2026-12-14T20:45"))["estado"], v.OK)  # aún dentro del margen
+        r = v.ch_rutinas(manana, mx("2026-12-14T21:00"))
+        self.assertEqual((r["estado"], r["quien"], r["_avisar"]), (v.ATEN, "emi", 720))
+        self.assertIn("19:50 de hoy", r["detalle"])
+
+    def test_turno_del_relevo(self):
+        self.assertIsNone(v.turno_relevo(mx("2026-12-10T20:49")))
+        self.assertEqual(v.turno_relevo(mx("2026-12-10T20:50")), mx("2026-12-10T19:50"))
+        self.assertEqual(v.turno_relevo(mx("2026-12-11T08:49")), mx("2026-12-10T19:50"))
+        self.assertEqual(v.turno_relevo(mx("2026-12-11T08:50")), mx("2026-12-11T07:50"))
+        self.assertEqual(v.turno_relevo(mx("2026-12-12T03:00")), mx("2026-12-11T19:50"))
 
 
 class LatidoDeLasRutinas(unittest.TestCase):
@@ -392,6 +411,8 @@ def raiz_de_prueba(tmp, dia="2026-12-14"):
     (raiz / "guardian/estado.json").write_text(json.dumps({"fecha": dia}), encoding="utf-8")
     (raiz / "automatizaciones/redes-api.json").write_text(json.dumps({"fecha": dia, "estado": "sin_novedades"}), encoding="utf-8")
     (raiz / "inventario.json").write_text(json.dumps({"vencimientos": [{"nombre": "Token", "fecha": "2027-06-01"}]}), encoding="utf-8")
+    latido = {"formato": "rutinas-v1", "revisado": f"{dia}T19:52:00-0600", "rutinas": [{"nombre": "Cierre diario", "resultado": "ok"}]}
+    (raiz / "automatizaciones/rutinas.json").write_text(json.dumps(latido), encoding="utf-8")
     return raiz
 
 

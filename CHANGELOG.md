@@ -1,5 +1,13 @@
 # Cambios
 
+## 2026-12-10 · Vigilante: el relevo ya existe y su latido tiene plazo
+
+- Agente: Claude Code (sesión con Emi en Claude Duet)
+- Solicitud: Emi, 10/12/2026: el vigilante de las automatizaciones; ese día respondió «Crear rutina» y la rutina de Claude «Vigilante · relevo» quedó creada (07:50 y 19:50).
+- Cambios: el renglón «Rutinas de Claude (suscripción)» deja de esperar sin plazo. El vigilante espera el latido del relevo una hora después de cada turno: si el relevo se salta un turno marca «Atención» (y entra al aviso si sigue así 12 horas); si nunca ha dejado latido o el último pasa de 30 horas marca «Falla» y entra al aviso de inmediato. Antes, un relevo que nunca lograra dejar su latido se quedaba «En espera» para siempre.
+- Archivos: `tools/vigilante.py`, `tools/test_vigilante.py`, `docs/VIGILANTE.md` y este registro.
+- Verificación: `python3 -m unittest discover -s tools -p 'test_*.py'` (135 pruebas, 49 del vigilante). No comprobado todavía: la primera corrida real del relevo (10/12/2026 19:50).
+
 ## 2026-12-10 · Continuidad: mapa de skills jurídicas, abrir y cerrar un trabajo, cambiar de IA
 
 - Agente: Claude (app de Emi, tarea «Dejar tus skills jurídicas listas para cualquier trabajo o IA»)

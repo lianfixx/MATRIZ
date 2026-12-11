@@ -9,7 +9,7 @@ Tres niveles, del más barato al más caro.
 | Nivel | Quién | Cada cuánto | Qué hace | Costo |
 | --- | --- | --- | --- | --- |
 | 1 | `tools/vigilante.py`, dentro de «Actualizar la Matriz» | Cada 10 minutos | Revisa todo, relanza lo simple y abre el aviso | Ninguno (sin IA) |
-| 2 | Rutina de Claude «Vigilante · relevo» | Una vez al día | Deja el latido de las rutinas y repara lo que pide criterio | Suscripción |
+| 2 | Rutina de Claude «Vigilante · relevo» | A las 07:50 y a las 19:50 | Deja el latido de las rutinas y repara lo que pide criterio | Suscripción |
 | 3 | Emi | Solo si hace falta | Lo que nadie más puede: llaves, topes de gasto, la suscripción | — |
 
 El resultado al día está en [`automatizaciones/VIGILANTE.md`](../automatizaciones/VIGILANTE.md) (para leer) y en `automatizaciones/vigilante.json` (para las máquinas).
@@ -29,7 +29,7 @@ El resultado al día está en [`automatizaciones/VIGILANTE.md`](../automatizacio
 | Paneles | Que respondan en línea | Una petición a cada panel |
 | Paneles | Panel de la firma: que sus datos se carguen | `ESTADO_PANEL.json` de su repositorio (en espera hasta que exista) |
 | Vencimientos | Llaves, tokens y conexiones por vencer (10 días antes) | `inventario.json` y la fecha que GitHub declara para cada token |
-| Claude | Que las rutinas de la suscripción corran | Latido diario en `automatizaciones/rutinas.json` |
+| Claude | Que las rutinas de la suscripción corran y que el relevo deje su latido en cada turno | Latido en `automatizaciones/rutinas.json` |
 
 Un workflow que termina «en verde» no basta: el vigilante lee el archivo de estado que deja cada programa, porque varios terminan bien aunque no hayan podido trabajar.
 
@@ -61,6 +61,8 @@ La rutina «Vigilante · relevo» lista las rutinas de Claude y manda su resulta
 ```
 
 `resultado` es `ok`, `fallo`, `sin_correr`, `pausada` o `sin_dato`. Cualquier otro campo se descarta. El texto de las rutinas nunca se manda ni se guarda aquí.
+
+La rutina existe desde el 10/12/2026 y corre a las 07:50 y a las 19:50 (hora de México). El vigilante espera su latido una hora después de cada turno. Si el relevo se salta un turno, el renglón pasa a «Atención» y entra al aviso si sigue así 12 horas. Si nunca ha dejado latido, o el último tiene más de 30 horas, pasa a «Falla» y entra al aviso de inmediato. Si cambia el horario de la rutina, se cambia `RELEVO_TURNOS` en `tools/vigilante.py`.
 
 ## Probarlo
 

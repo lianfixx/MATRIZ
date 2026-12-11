@@ -93,6 +93,10 @@ ESTADOS_DE_EMI = {"no_configurado", "tope_mensual"}  # llave o tope de gasto: so
 ESTADOS_MALOS = {"fallo", "fallo_descarga"}
 ESTADOS_CONOCIDOS = ESTADOS_BUENOS | ESTADOS_DUDA | ESTADOS_DE_EMI | ESTADOS_MALOS
 RESULTADOS_RUTINA = {"ok", "fallo", "sin_correr", "pausada", "sin_dato"}
+# La rutina de Claude «Vigilante · relevo» existe desde el 10/12/2026 y deja su latido en estos turnos (Ciudad de México).
+RELEVO_TURNOS = ("07:50", "19:50")
+RELEVO_PRIMER_TURNO = "2026-12-10T19:50"
+RELEVO_MARGEN = 60  # minutos que tiene el relevo para dejar su latido después de su turno
 AREA_POR_REPO = {DOF: "DOF", INDEP: "INDEP", MATRIZ: "Matriz", CEREBRO: "Cerebro"}
 
 
@@ -559,11 +563,26 @@ def ch_vencimientos(inventario: dict | None, ahora: datetime, dias_aviso: int = 
     return salida
 
 
+def turno_relevo(ahora: datetime) -> datetime | None:
+    """El turno más reciente en que el relevo ya debió dejar su latido (turno más margen); None si aún no le toca."""
+    local = ahora.astimezone(CDMX)
+    primero = datetime.fromisoformat(RELEVO_PRIMER_TURNO).replace(tzinfo=CDMX)
+    limite = local - timedelta(minutes=RELEVO_MARGEN)
+    turnos = [a_las(local - timedelta(days=d), hm) for d in (0, 1) for hm in RELEVO_TURNOS]
+    cumplidos = [t for t in turnos if primero <= t <= limite]
+    return max(cumplidos) if cumplidos else None
+
+
 def ch_rutinas(rutinas: dict | None, ahora: datetime) -> dict:
-    """Latido de la suscripción: lo deja «Vigilante · relevo» (rutina de Claude) una vez al día."""
+    """Latido de la suscripción: lo deja «Vigilante · relevo» (rutina de Claude) en cada uno de sus turnos."""
     base = ("rutinas", "Claude", "Rutinas de Claude (suscripción)")
+    hoy = ahora.astimezone(CDMX).date()
+    turno = turno_relevo(ahora)
     if not rutinas:
-        return res(*base, PEND, "Aún no hay latido: falta crear la rutina «Vigilante · relevo». Mientras, la suscripción se vigila por el correo de INDEP y el cierre del Cerebro.")
+        if turno is None:
+            return res(*base, PEND, "La rutina «Vigilante · relevo» ya existe y todavía no le toca su primer turno.")
+        return res(*base, FALLA, f"El relevo de Claude no ha dejado ninguna señal y su turno de las {turno:%H:%M} {de_cuando(turno.date(), hoy)} ya pasó; "
+                   "puede que su sesión no alcance los repositorios o la lista de rutinas.", "emi", 0)
     try:
         visto = _fecha(rutinas.get("revisado", ""))
     except ValueError:
@@ -572,11 +591,14 @@ def ch_rutinas(rutinas: dict | None, ahora: datetime) -> dict:
     if horas > 30:
         return res(*base, FALLA, f"Las rutinas de Claude no dan señal desde hace {int(horas)} horas; puede ser el límite de uso o un corte de la suscripción.",
                    "emi", 0)
+    if turno and visto < turno:
+        return res(*base, ATEN, f"El relevo de Claude no dejó su señal en el turno de las {turno:%H:%M} {de_cuando(turno.date(), hoy)}; "
+                   f"la última es {de_cuando(visto.astimezone(CDMX).date(), hoy)}.", "emi", 720)
     lista = [r for r in rutinas.get("rutinas") or [] if isinstance(r, dict)]
     malas = [r for r in lista if r.get("resultado") in ("fallo", "sin_correr")]
     if malas:
         nombres = ", ".join(f"«{r.get('nombre', '')}»" for r in malas[:4]) + (" y otras" if len(malas) > 4 else "")
-        return res(*base, ATEN, f"{len(malas)} de {len(lista)} rutinas fallaron o no corrieron en su último turno: {nombres}.", "relevo", 1440)
+        return res(*base, ATEN, f"{len(malas)} de {len(lista)} rutinas fallaron o no corrieron en su último turno ({nombres}).", "relevo", 1440)
     return res(*base, OK, f"{len(lista)} rutinas revisadas; todas corrieron bien en su último turno.")
 
 
