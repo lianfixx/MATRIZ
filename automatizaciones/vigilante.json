@@ -1,6 +1,6 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-12T02:57:31-0600",
+ "revisado": "2026-12-12T05:50:42-0600",
  "resumen": {
   "ok": 21,
   "pendiente": 2,
@@ -238,8 +238,9 @@
  "aviso": {
   "numero": 10,
   "ids": [
+   "cerebro-cierre",
    "rutinas"
   ],
-  "huella": "fea3d25374fdcbca"
+  "huella": "321edd7fde3051a2"
  }
 }

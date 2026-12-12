@@ -1,6 +1,6 @@
 # Vigilante de las automatizaciones
 
-Última novedad registrada el 12/12/2026 a las 02:57 (hora de México). 21 en orden, 2 en espera, 0 con atención y 2 con falla.
+Última novedad registrada el 12/12/2026 a las 05:50 (hora de México). 21 en orden, 2 en espera, 0 con atención y 2 con falla.
 
 Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cómo funciona: `docs/VIGILANTE.md`.
 
