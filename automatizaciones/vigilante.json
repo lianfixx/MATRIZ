@@ -1,11 +1,11 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-11T17:30:42-0600",
+ "revisado": "2026-12-11T19:50:43-0600",
  "resumen": {
-  "ok": 20,
+  "ok": 19,
   "pendiente": 2,
   "atencion": 1,
-  "falla": 2
+  "falla": 3
  },
  "chequeos": [
   {
@@ -165,10 +165,10 @@
    "id": "cerebro-cierre",
    "area": "Cerebro",
    "nombre": "Cierre diario del Cerebro",
-   "estado": "ok",
-   "detalle": "Último cierre ayer.",
-   "quien": "",
-   "desde": "2026-12-10T17:34"
+   "estado": "falla",
+   "detalle": "Falta el cierre de hoy; el último es de ayer.",
+   "quien": "relevo",
+   "desde": "2026-12-11T19:50"
   },
   {
    "id": "guardian",
