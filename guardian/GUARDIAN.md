@@ -1,10 +1,10 @@
-# Guardián de la Matriz · 2026-12-11
+# Guardián de la Matriz · 2026-12-12
 
 **46/100 · En riesgo**
 
 Auditoría de seguridad y privacidad de todos los repositorios de Emi. Solo lee y aconseja. Aquí solo hay conteos: el detalle (qué repositorio, qué archivo) es privado. Cómo funciona: [docs/GUARDIAN.md](../docs/GUARDIAN.md).
 
-Evolución: 41 → 41 → 41 → 41 → 34 → 46 → 46 → 46
+Evolución: 41 → 41 → 41 → 34 → 46 → 46 → 46 → 46
 
 Revisados: 35 repositorios (21 públicos). Acceso por API: 35 revisados, 0 sin permiso para revisar.
 
