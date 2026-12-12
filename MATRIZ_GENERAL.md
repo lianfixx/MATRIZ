@@ -53,7 +53,7 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 
 | Cerebro | Repos | Commits esta semana | Semana pasada | Días sin movimiento | Pendientes | Vencidos |
 |---|---|---|---|---|---|---|
-| Castorena | 4 | 117 | 64 | 1 | 0 | 0 |
+| Castorena | 4 | 118 | 64 | 0 | 0 | 0 |
 | MILLA ABOGADOS | 5 | 0 | 0 | 38 | 0 | 0 |
 | Acción Tlalnepantla | 1 | 0 | 0 | 38 | 0 | 0 |
 | Contenido y video | 8 | 8 | 7 | 0 | 0 | 0 |
@@ -62,7 +62,7 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Herramientas | 6 | 2 | 2 | 1 | 0 | 0 |
 | Sitios web | 3 | 0 | 6 | 12 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 649, Emi 512, GitHub Actions 46, ChatGPT · Codex 39.
+Quién trabajó en los últimos 60 días (commits): Claude 650, Emi 512, GitHub Actions 46, ChatGPT · Codex 39.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -91,7 +91,7 @@ Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP,
   - Matriz documental de Emi para Castorena Abogados. Aquí están las cinco tablas de referencia, las versiones recuperadas, las reglas de trabajo y los pendientes.
   - Último: 10 dic 2026 · Libro único d1c5cb8e9e73: D.A. [expediente] turnado para sentencia (ID 16) · Claude Code (sesión con Emi; claude-opus-5-5)
   - Pendiente: expediente electrónico; promoción; Panel; Escritorio e iCloud.
-- **INDEP** (privado) · https://github.com/lianfixx/INDEP · último cambio 11 dic 2026
+- **INDEP** (privado) · https://github.com/lianfixx/INDEP · último cambio 12 dic 2026
 - **Escritos-juridicos-CASTORENA** (público) · https://github.com/lianfixx/Escritos-juridicos-CASTORENA · último cambio 4 nov 2026 · skills: escritos-juridicos-castorena
   - Último: 4 nov 2026 · corrección: puentes de skill con YAML válido · Claude Code (sesión en la nube)
 - **dof-juridico-monitor** (público) · https://github.com/lianfixx/dof-juridico-monitor · último cambio 10 dic 2026 · skills: dof-castorena
