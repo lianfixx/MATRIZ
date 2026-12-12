@@ -944,7 +944,7 @@
           "url": "https://github.com/lianfixx/REDES",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-12-11",
+          "ultimo_cambio": "2026-12-12",
           "resumen": "La capa de decisión por encima de las skills de cada red (X, LinkedIn, TikTok, Instagram) y de video (Vox Studio, Pizarra Studio, Editor Studio, MILLA Video Studio, Historias Studio). Registra las ideas, decide en qué red y formato sale cada una, arma el calendario de todas…",
           "skills": [
             {
@@ -1022,10 +1022,10 @@
               28,
               8,
               6,
-              4
+              5
             ],
             "actores_60d": {
-              "GitHub Actions": 42,
+              "GitHub Actions": 43,
               "Claude": 49,
               "Emi": 1
             }
@@ -2355,11 +2355,11 @@
           64,
           18,
           7,
-          7
+          8
         ],
-        "esta_semana": 7,
+        "esta_semana": 8,
         "semana_pasada": 7,
-        "dias_sin_movimiento": 1,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 4,
@@ -2460,12 +2460,12 @@
       91,
       95,
       84,
-      128
+      129
     ],
     "actores_60d": {
       "Claude": 649,
       "Emi": 512,
-      "GitHub Actions": 45,
+      "GitHub Actions": 46,
       "ChatGPT · Codex": 39
     },
     "vencimientos": [
