@@ -53,7 +53,7 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 
 | Cerebro | Repos | Commits esta semana | Semana pasada | Días sin movimiento | Pendientes | Vencidos |
 |---|---|---|---|---|---|---|
-| Castorena | 4 | 118 | 64 | 0 | 0 | 0 |
+| Castorena | 4 | 119 | 64 | 0 | 0 | 0 |
 | MILLA ABOGADOS | 5 | 0 | 0 | 38 | 0 | 0 |
 | Acción Tlalnepantla | 1 | 0 | 0 | 38 | 0 | 0 |
 | Contenido y video | 8 | 8 | 7 | 0 | 0 | 0 |
@@ -62,7 +62,7 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Herramientas | 6 | 2 | 2 | 1 | 0 | 0 |
 | Sitios web | 3 | 0 | 6 | 12 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 650, Emi 512, GitHub Actions 46, ChatGPT · Codex 39.
+Quién trabajó en los últimos 60 días (commits): Claude 651, Emi 512, GitHub Actions 46, ChatGPT · Codex 39.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
