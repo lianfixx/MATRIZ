@@ -1,13 +1,13 @@
 # Vigilante de las automatizaciones
 
-Última novedad registrada el 11/12/2026 a las 19:50 (hora de México). 19 en orden, 2 en espera, 1 con atención y 3 con falla.
+Última novedad registrada el 11/12/2026 a las 20:50 (hora de México). 19 en orden, 2 en espera, 1 con atención y 3 con falla.
 
 Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cómo funciona: `docs/VIGILANTE.md`.
 
 ## Qué necesita atención
 
 - **Cierre diario del Cerebro** · Falla (lo toma el relevo de Claude). Falta el cierre de hoy; el último es de ayer. Desde 11/12 a las 19:50.
-- **Rutinas de Claude (suscripción)** · Falla (necesita a Emi). El relevo de Claude no ha dejado ninguna señal y su turno de las 07:50 de hoy ya pasó; puede que su sesión no alcance los repositorios o la lista de rutinas. Desde 10/12 a las 20:50.
+- **Rutinas de Claude (suscripción)** · Falla (necesita a Emi). El relevo de Claude no ha dejado ninguna señal y su turno de las 19:50 de hoy ya pasó; puede que su sesión no alcance los repositorios o la lista de rutinas. Desde 10/12 a las 20:50.
 - **Reporte de expedientes INDEP** · Falla (lo toma el relevo de Claude). Hoy no se ha regenerado; el último es de ayer. Desde 11/12 a las 14:30.
 - **Boletín de la Junta al corriente** · Atención (lo toma el relevo de Claude). Hay 1 edición(es) publicada(s) sin cotejar. Desde 11/12 a las 08:45.
 
@@ -18,7 +18,7 @@ Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cóm
 | Cerebro | Auditoría de hashes del Cerebro | En orden | Su última corrida terminó bien. |
 | Cerebro | Cierre diario del Cerebro | Falla | Falta el cierre de hoy; el último es de ayer. |
 | Cerebro | Integración de tareas programadas (Cerebro) | En orden | Su última corrida terminó bien. |
-| Claude | Rutinas de Claude (suscripción) | Falla | El relevo de Claude no ha dejado ninguna señal y su turno de las 07:50 de hoy ya pasó; puede que su sesión no alcance los repositorios o la lista de rutinas. |
+| Claude | Rutinas de Claude (suscripción) | Falla | El relevo de Claude no ha dejado ninguna señal y su turno de las 19:50 de hoy ya pasó; puede que su sesión no alcance los repositorios o la lista de rutinas. |
 | DOF | Lector del DOF por API | En orden | Su turno del miércoles 09/12 corrió bien. |
 | INDEP | Boletín TFCA por API | En orden | Su turno de hoy corrió bien. |
 | INDEP | Boletín de la Junta al corriente | Atención | Hay 1 edición(es) publicada(s) sin cotejar. |
