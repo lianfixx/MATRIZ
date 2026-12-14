@@ -1476,9 +1476,10 @@
               0,
               5,
               2,
-              9
+              10
             ],
             "actores_60d": {
+              "GitHub Actions": 1,
               "Claude": 21,
               "ChatGPT · Codex": 3
             }
@@ -2393,9 +2394,9 @@
           1,
           5,
           2,
-          9
+          10
         ],
-        "esta_semana": 9,
+        "esta_semana": 10,
         "semana_pasada": 2,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2460,12 +2461,12 @@
       95,
       84,
       132,
-      13
+      14
     ],
     "actores_60d": {
       "Claude": 662,
       "Emi": 454,
-      "GitHub Actions": 47,
+      "GitHub Actions": 48,
       "ChatGPT · Codex": 39
     },
     "vencimientos": [
@@ -2671,10 +2672,10 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-14T07:23:24-0600",
+    "revisado": "2026-12-14T07:42:35-0600",
     "resumen": {
-      "ok": 22,
-      "pendiente": 2,
+      "ok": 23,
+      "pendiente": 1,
       "atencion": 0,
       "falla": 1
     },
@@ -2836,8 +2837,8 @@
       {
         "area": "Paneles",
         "nombre": "Panel de la firma (carga de datos)",
-        "estado": "pendiente",
-        "detalle": "Todavía no publica el estado de su carga de datos; mientras tanto no se vigila.",
+        "estado": "ok",
+        "detalle": "Datos cargados hoy.",
         "quien": ""
       },
       {
