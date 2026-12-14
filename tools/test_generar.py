@@ -263,6 +263,26 @@ class Generacion(unittest.TestCase):
         self.assertTrue(any("fecha inválida" in e for e in errores))
         self.assertTrue(any("privado" in e for e in errores))
 
+    def test_vigilante_publico(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            self.assertEqual(g.leer_vigilante(base), {})
+            (base / "automatizaciones").mkdir()
+            (base / "automatizaciones" / "vigilante.json").write_text(json.dumps({
+                "revisado": "2026-12-14T07:09:23-0600", "aviso": "x", "reparaciones": [{"x": 1}],
+                "chequeos": [
+                    {"id": "a", "area": "Matriz", "nombre": "Bucle", "estado": "ok", "detalle": "Corre.", "quien": "", "desde": "2026-12-10T17:34"},
+                    {"id": "b", "area": "INDEP", "nombre": "Correo", "estado": "falla", "detalle": "Expediente 99999/21-11-01-1", "quien": "emi"},
+                    {"id": "c", "area": "X", "nombre": "Raro", "estado": "inventado"}, "basura"]}))
+            v = g.leer_vigilante(base)
+            self.assertEqual(v["resumen"], {"ok": 1, "pendiente": 0, "atencion": 0, "falla": 1})
+            self.assertEqual(len(v["chequeos"]), 2)
+            self.assertNotIn("desde", v["chequeos"][0])
+            self.assertNotIn("aviso", v)
+            self.assertNotIn("99999/21-11-01-1", json.dumps(v))
+            (base / "automatizaciones" / "vigilante.json").write_text("{roto")
+            self.assertEqual(g.leer_vigilante(base), {})
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,5 +1,10 @@
 # Cambios
 
+## 2026-12-14 · Vigilante: semáforo en el panel de la Matriz
+- Agente: Claude Code (sesión con Emi en Claude Duet)
+- Cambios: `tools/generar.py` copia a `matriz.json` el semáforo del vigilante (área, nombre, estado, detalle y quién, con datos reservados tapados). `panel/app.js` lo muestra en la tarjeta «Vigilante · tus automatizaciones» de «Hoy» y sube a «Necesita tu atención» lo que falla o le toca a Emi. Prueba nueva en `tools/test_generar.py`. `docs/VIGILANTE.md` registra lo que Emi decidió el 14/12.
+- Pendiente: que Emi active Watch → All activity en este repositorio; que el Panel de la firma escriba `ESTADO_PANEL.json`.
+
 ## 2026-12-14 · Núcleo jurídico: los trece métodos de Emi como skill, con sus fichas de datos
 
 - Agente: Claude (app de Emi, tarea «Dejar tus skills jurídicas listas para cualquier trabajo o IA»)

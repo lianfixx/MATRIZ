@@ -856,6 +856,23 @@ def leer_guardian(base: Path) -> dict:
             "chequeos": chequeos, "historial": [x for x in h if isinstance(x, dict)][-30:]}
 
 
+VIGILANTE_ESTADOS = ("ok", "pendiente", "atencion", "falla")
+
+
+def leer_vigilante(base: Path) -> dict:
+    """Semáforo público del vigilante (tools/vigilante.py): áreas, nombres, estados y detalle, sin fechas internas."""
+    try:
+        v = json.loads((base / "automatizaciones" / "vigilante.json").read_text(encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        return {}
+    if not isinstance(v, dict) or not isinstance(v.get("chequeos"), list):
+        return {}
+    chequeos = [{k: reservar(str(c.get(k) or "")) for k in ("area", "nombre", "estado", "detalle", "quien")}
+                for c in v["chequeos"] if isinstance(c, dict) and c.get("estado") in VIGILANTE_ESTADOS]
+    resumen = {e: sum(1 for c in chequeos if c["estado"] == e) for e in VIGILANTE_ESTADOS}
+    return {"revisado": str(v.get("revisado") or ""), "resumen": resumen, "chequeos": chequeos}
+
+
 def bloque_guardian(gd: dict) -> list[str]:
     if not gd:
         return []
@@ -946,6 +963,9 @@ def generar(cfg: dict, salida: Path, repos_dir: Path | None, clonar: bool, hoy: 
              "inventario": inv, "por_clasificar": nuevos, "proyectos": proyectos, "metricas": met}
     if guardian:
         datos["guardian"] = guardian
+    vigilante = leer_vigilante(base)
+    if vigilante:
+        datos["vigilante"] = vigilante
     escribir(salida / "matriz.json", json.dumps(datos, ensure_ascii=False, indent=2) + "\n")
     return datos
 

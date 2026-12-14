@@ -92,6 +92,27 @@ function tarjetaGuardian(G, retraso) {
   </section>`;
 }
 
+// ---------------------------------------------------------------- Vigilante (semáforo de las automatizaciones)
+// Datos: matriz.json → vigilante (lo escribe tools/vigilante.py cada 10 minutos). Solo nombres, estados y detalle.
+
+const VIG = { ok: ["En orden", "bien"], pendiente: ["En espera", ""], atencion: ["Atención", "acento"], falla: ["Falla", "alerta"] };
+const VIG_QUIEN = { emi: "te toca a ti", relevo: "lo atiende el relevo de Claude", vigilante: "lo repara el vigilante" };
+
+function tarjetaVigilante(V, retraso) {
+  if (!V || !Array.isArray(V.chequeos)) return "";
+  const r = V.resumen || {}, malos = V.chequeos.filter((c) => c.estado !== "ok");
+  const luz = r.falla ? "falla" : r.atencion ? "atencion" : "ok";
+  const cuentas = ["ok", "pendiente", "atencion", "falla"].filter((e) => r[e]).map((e) => `<span class="pastilla ${VIG[e][1]}">${r[e]} ${VIG[e][0].toLowerCase()}</span>`).join(" ");
+  const filas = malos.map((c) => `<div class="fila"><span class="nombre">${esc(c.nombre)}</span><span class="pastilla ${VIG[c.estado]?.[1] || ""}">${VIG[c.estado]?.[0] || esc(c.estado)}</span>
+    <span class="sub">${esc(c.area)} · ${esc(c.detalle)}${VIG_QUIEN[c.quien] ? ` · ${VIG_QUIEN[c.quien]}` : ""}</span></div>`).join("");
+  return `<section class="tarjeta" style="animation-delay:${retraso}s">
+    <h2>Vigilante · tus automatizaciones</h2>
+    <div style="display:flex;gap:6px;flex-wrap:wrap;align-items:center"><span class="pastilla ${VIG[luz][1]}">${luz === "ok" ? "Todo corre" : VIG[luz][0]}</span>${cuentas}</div>
+    ${filas ? `<div class="filas">${filas}</div>` : `<p class="tenue" style="margin:10px 0 0">Todo lo que se revisa está en orden.</p>`}
+    <p class="tenue" style="margin:10px 0 0;font-size:12px">Revisión del ${f(V.revisado)} a las ${esc(String(V.revisado).slice(11, 16))}. Revisa cada 10 minutos tareas por API, boletines, rutinas de Claude y paneles.</p>
+  </section>`;
+}
+
 // ---------------------------------------------------------------- vista «Hoy»
 
 function vistaHoy() {
@@ -106,6 +127,7 @@ function vistaHoy() {
   for (const { c } of cerebros) for (const p of (c.tablero?.pendientes || [])) if (!p.hecho && p.vence && p.vence < hoyISO()) atencion.push({ t: `Vencido: ${esc(p.texto)}`, sub: `${esc(c.nombre)} · venció el ${f(p.vence)}`, ir: c.id, nivel: "alerta" });
   for (const t of (inv.tareas || [])) if (String(t.resultado || "").startsWith("falló")) atencion.push({ t: `Falló «${esc(t.nombre)}»`, sub: `${f(t.ultima_corrida)} · ${esc(t.resultado.replace(/^falló:?\s*/, ""))}`, ir: t.cerebro !== "matriz" ? t.cerebro : "", nivel: "alerta" });
   for (const v of (M.vencimientos || [])) if (v.dias <= 30) atencion.push({ t: esc(v.nombre), sub: v.dias < 0 ? "vencido" : `vence en ${v.dias} días · ${f(v.fecha)}`, nivel: v.dias <= 7 ? "alerta" : "" });
+  for (const c of (D.vigilante?.chequeos || [])) if (c.estado === "falla" || (c.estado === "atencion" && c.quien === "emi")) atencion.unshift({ t: `Vigilante: ${esc(c.nombre)}`, sub: `${esc(c.detalle)} · mira la tarjeta del Vigilante`, nivel: "alerta" });
   if (D.guardian && ["Expuesto", "En riesgo"].includes(D.guardian.veredicto)) atencion.unshift({ t: `Guardián: ${D.guardian.puntaje}/100 · ${esc(D.guardian.veredicto)}`, sub: "seguridad y privacidad de tus repositorios · mira la tarjeta del Guardián", nivel: "alerta" });
   for (const r of (D.por_clasificar || [])) atencion.push({ t: `Repositorio nuevo: ${esc(r.nombre)}`, sub: "se acomodará en su cerebro", nivel: "" });
   for (const { c, m } of cerebros) if ((m.dias_sin_movimiento ?? 0) > 21) atencion.push({ t: `${esc(c.nombre)} lleva ${m.dias_sin_movimiento} días quieto`, sub: "ningún cambio en sus proyectos", ir: c.id, nivel: "" });
@@ -143,6 +165,7 @@ function vistaHoy() {
       <span class="nombre">${a.t}</span>${a.nivel ? `<span class="pastilla alerta">revisar</span>` : `<span></span>`}<span class="sub">${a.sub}</span>${a.ir ? "</button>" : "</div>"}`).join("")}</div>
   </section>` : `<section class="tarjeta" style="animation-delay:.05s"><h2>Necesita tu atención</h2><p class="vacio">Nada. Todo en orden.</p></section>`}
 
+  ${tarjetaVigilante(D.vigilante, .07)}
   ${tarjetaGuardian(D.guardian, .08)}
 
   <section class="tarjeta" style="animation-delay:.1s">

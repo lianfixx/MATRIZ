@@ -46,6 +46,10 @@ Un único Issue en este repositorio, «Vigilante: algo necesita atención». Se 
 
 El correo depende de GitHub: solo llega si la cuenta de Emi vigila este repositorio con aviso por correo (Watch → All activity). Comprobado el 10/12/2026: sin esa opción el Issue se abre pero no llega correo. Por eso la rutina «Vigilante · relevo» también le escribe a su Gmail personal cuando hay un aviso abierto.
 
+El panel de la Matriz muestra el mismo semáforo en la tarjeta «Vigilante · tus automatizaciones» de la vista «Hoy», con cada renglón que no está en orden y quién lo atiende. Lo que falla o le toca a Emi sube también a «Necesita tu atención». `tools/generar.py` copia a `matriz.json` solo área, nombre, estado, detalle y quién, pasados por el mismo filtro de datos reservados.
+
+Decidido por Emi el 14/12/2026: avisos por correo con las dos vías (Watch de GitHub, que activa él, y el correo del relevo a su Gmail personal), el Panel de la firma vigilado por `ESTADO_PANEL.json`, la tarjeta en el panel de la Matriz y ningún diagnóstico con la API de Claude.
+
 Lo que necesita a Emi avisa de inmediato: el bucle detenido, una llave o un tope de gasto, un vencimiento, las rutinas de Claude sin señal por más de 30 horas.
 
 ## Privacidad
