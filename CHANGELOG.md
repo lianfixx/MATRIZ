@@ -1,5 +1,14 @@
 # Cambios
 
+## 2026-12-14 · Revisión semanal de la Matriz
+
+- Agente: Claude Code (ejecución programada)
+- Solicitud: Emi, 11/11/2026: revisar la Matriz todas las semanas (tarea programada «Revisión semanal de la Matriz», domingo 20:13; se detuvo por el límite de uso y terminó el lunes 14/12).
+- Cambios: `matriz.config.json` suma `dof-trabajo` a Castorena y a `privados`, y una lista `ignorar` con `guardian-detalle` (detalle privado del Guardián, como MATRIZ). `inventario.json` al día: 27 tareas programadas con su última corrida (10 detenidas en la semana por el límite de uso; 4 recuperadas), 20 skills instaladas (entran correo-castorena, imperio-templates, paginas-de-venta y editor-studio; sale video-vox) y `revisado` 2026-12-14. Informe en `revisiones/2026-12-14.md`.
+- Archivos: matriz.config.json, inventario.json, revisiones/2026-12-14.md, CHANGELOG.md.
+- Verificación: `python3 -m unittest discover -s tools -p 'test_*.py'` (139 pruebas) y `python3 ia/test_guard.py` → aprobado; `generar.validar` sin errores.
+- Pendiente: Emi decide el cerebro de un repositorio privado nuevo y de la skill paginas-de-venta, el repositorio público con hallazgos de datos del Guardián, recrear «Vigilante · relevo» con sus repositorios y reinstalar dof-castorena y matriz-castorena.
+
 ## 2026-12-14 · Vigilante: semáforo en el panel de la Matriz
 - Agente: Claude Code (sesión con Emi en Claude Duet)
 - Cambios: `tools/generar.py` copia a `matriz.json` el semáforo del vigilante (área, nombre, estado, detalle y quién, con datos reservados tapados). `panel/app.js` lo muestra en la tarjeta «Vigilante · tus automatizaciones» de «Hoy» y sube a «Necesita tu atención» lo que falla o le toca a Emi. Prueba nueva en `tools/test_generar.py`. `docs/VIGILANTE.md` registra lo que Emi decidió el 14/12.

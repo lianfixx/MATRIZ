@@ -11,7 +11,8 @@
         "Cerebro-Castorena-",
         "INDEP",
         "Escritos-juridicos-CASTORENA",
-        "dof-juridico-monitor"
+        "dof-juridico-monitor",
+        "dof-trabajo"
       ]
     },
     {
@@ -102,8 +103,13 @@
     "meta-ads-client-onboarding",
     "box-simular",
     "rea-ingenieria-inversa",
-    "PRIVADO-IMPERIO"
+    "PRIVADO-IMPERIO",
+    "dof-trabajo"
   ],
+  "ignorar": [
+    "guardian-detalle"
+  ],
+  "_doc_ignorar": "Repositorios de la propia Matriz que no son trabajo de un cerebro (como MATRIZ): guardian-detalle guarda el detalle privado del Guardián (docs/GUARDIAN.md).",
   "terminos_reservados": [],
   "_doc_reservas": "Nombres de clientes que nunca se publican: van solo en el secreto MATRIZ_RESERVADOS de GitHub (separados por coma), que usan la actualización diaria y el panel. Nunca los escribas en este archivo, ni en claro ni como huella: es público. Sin ese secreto, la actualización diaria se detiene en vez de publicar."
 }
