@@ -1,6 +1,6 @@
 # Continuidad · tus skills jurídicas listas para cualquier trabajo, proyecto o IA
 
-Hecho el 10 de diciembre de 2026 a petición de Emi. No se borró ni se cambió nada en ninguna cuenta: esto es el análisis y el procedimiento.
+Hecho el 10 de diciembre de 2026 a petición de Emi y completado el 11 con el núcleo jurídico. No se borró ni se cambió nada en ninguna cuenta: esto es el análisis, el procedimiento y el método.
 
 ## Tres instrucciones
 
@@ -12,6 +12,8 @@ Hecho el 10 de diciembre de 2026 a petición de Emi. No se borró ni se cambió 
 
 ## Archivos
 
+- [`skills/nucleo-juridico/`](../../skills/nucleo-juridico/SKILL.md) · **el núcleo jurídico ya construido**: los trece métodos completos, sin el nombre de ningún despacho, y las fichas de datos de MILLA ABOGADOS y Acción Tlalnepantla.
+- Versión privada de Castorena · un archivo de datos por método, la ficha del trabajo y la ficha de cierre completa. Está fuera de GitHub hasta que exista el repositorio privado `lianfixx/matriz-privada` (ver pendientes).
 - `MAPA_DE_SKILLS.md` · qué es método (se va contigo) y qué es de cada trabajo, skill por skill.
 - `ABRIR_UN_TRABAJO.md` · cómo nace un trabajo para que cerrarlo sea fácil.
 - `CERRAR_UN_TRABAJO.md` · el cierre con una instrucción y cuatro destinos (conservar, entregar, archivar, borrar).
@@ -23,13 +25,14 @@ Hecho el 10 de diciembre de 2026 a petición de Emi. No se borró ni se cambió 
 
 ## Pendientes de Emi
 
-Guardado aquí el 10 de diciembre de 2026 por decisión de Emi («en MATRIZ»). Este repositorio es público: estas fichas llevan solo nombres y lugares, nunca clientes, expedientes, llaves ni el tema de un encargo.
+Guardado aquí por decisión de Emi («en MATRIZ», 10 de diciembre de 2026) y completado con datos por su instrucción («jamás dejes afuera nada y construye por favor pero con datos», 10 de diciembre de 2026). Este repositorio es público: lo tuyo va entero aquí; lo del despacho va en una versión privada (hoy fuera de GitHub, prevista en `lianfixx/matriz-privada`), y los expedientes siguen solo en `INDEP`.
 
-1. **Cinco avisos de una sola vez** (diciembre de 2026 y 4 de enero de 2027). No consta a qué trabajo pertenecen.
+1. **Cinco avisos de una sola vez** (diciembre de 2026 y 4 de enero de 2027). No consta a qué trabajo pertenecen. Su tema está solo en la versión privada porque puede ser encargo del despacho.
 2. **Qué pide el despacho al salir.** Qué se devuelve, qué se conserva y qué se borra. Con esa respuesta, los renglones «entregar» de la ficha quedan definidos.
 3. **Los repositorios públicos del trabajo.** El Guardián de la Matriz marca datos de clientes y personales en repositorios públicos. Revisar cuáles deben pasar a privado no depende de dejar un trabajo.
-4. **Construir el núcleo jurídico.** Una skill con los trece métodos sin el nombre de ningún despacho, más la ficha por trabajo. Hoy está descrito, no construido.
-5. **La revisión semanal y el botón de cierre** de la Matriz (ver el final de `CERRAR_UN_TRABAJO.md`).
+4. **Diferencias dentro de tus skills.** Al construir el núcleo aparecieron ediciones que no coinciden entre encabezado y cuerpo, horarios y fórmulas que se contradicen en la del DOF, y copias instaladas más viejas que su repositorio. Están anotadas en cada ficha de datos. Corregirlas en su origen es decisión tuya.
+5. **Repositorio privado para los datos del despacho.** Crear `lianfixx/matriz-privada` (privado) o elegir otro privado; desde aquí no se pudo crear ni abrir uno.
+6. **La revisión semanal y el botón de cierre** de la Matriz (ver el final de `CERRAR_UN_TRABAJO.md`).
 
 ## Qué se comprobó y qué no
 

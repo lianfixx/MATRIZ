@@ -30,7 +30,7 @@ No hay ninguna otra skill jurídica tuya instalada. Las de nombre `legal:` y `li
 
 ## 2. El núcleo jurídico (lo que sirve en cualquier trabajo)
 
-Trece métodos ya probados. Cada uno dice de dónde sale hoy.
+Trece métodos ya probados. Cada uno dice de dónde sale hoy. Ya están escritos completos en [`skills/nucleo-juridico/`](../../skills/nucleo-juridico/SKILL.md).
 
 1. **Escrito auditado.** Ficha de hechos, auditoría en orden fijo y registro de aprendizajes. Origen: `escritos-juridicos-castorena`.
 2. **Documento verificado.** Huella, lectura completa, entrega que no se sobrescribe. Origen: `indep`.
@@ -65,7 +65,7 @@ Además viajan siempre contigo tu voz (`estilo-emi`) y el selector de modelo.
 
 ## 4. Lo que falta para que todo esto sea automático
 
-1. Un **núcleo jurídico** sin el nombre de ningún despacho, con los métodos de la sección 2 y una ficha por trabajo. Hoy el método está escrito con apellido.
+1. ~~Un núcleo jurídico sin el nombre de ningún despacho.~~ Hecho el 11 de diciembre de 2026: `skills/nucleo-juridico/`, con una ficha de datos por trabajo (la de Castorena es privada y va en un repositorio privado).
 2. Una **ficha de cierre por trabajo** que se llena desde el primer día (ver `CERRAR_UN_TRABAJO.md`). Hoy solo existe la de Castorena, hecha hacia atrás en `cierres/castorena.cierre.json`.
 3. Que la revisión semanal de la Matriz compare cada ficha de cierre con la realidad, para que nunca se desactualice.
 

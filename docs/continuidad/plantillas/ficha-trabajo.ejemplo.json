@@ -1,6 +1,6 @@
 {
-  "_doc": "Ficha de un trabajo, proyecto o espacio político. Es lo único que cambia entre un trabajo y otro: el método no se toca. Sin nombres de clientes ni secretos. Modelo: configuracion.ejemplo.json de milla-asesoria-juridica.",
-  "version": "1.0.0",
+  "_doc": "Ficha de un trabajo, proyecto o espacio político. Es lo único que cambia entre un trabajo y otro: el método no se toca. Sin nombres de clientes ni secretos. Modelo: configuracion.ejemplo.json de milla-asesoria-juridica. Los valores de cada método del núcleo jurídico (skills/nucleo-juridico) van aparte, un archivo por método en la carpeta datos/ del trabajo.",
+  "version": "1.1.0",
   "trabajo": {
     "id": "nombre-corto-sin-espacios",
     "nombre": "",
@@ -31,12 +31,31 @@
     "carpeta_computadora_virtual": ""
   },
   "metodos_del_nucleo": [
-    "escrito-auditado",
-    "documento-verificado",
-    "fuente-oficial-monitoreada",
-    "correo-de-trabajo-limpio",
-    "cerebro-del-trabajo"
+    "01-escrito-auditado",
+    "02-documento-verificado",
+    "03-fuente-oficial-monitoreada",
+    "08-correo-de-trabajo-limpio",
+    "09-cerebro-del-trabajo"
   ],
+  "datos_por_metodo": {
+    "_doc": "Un archivo por método usado, con renglones «campo de la ficha → valor». Cada método lista sus campos al final de su archivo en skills/nucleo-juridico/references/. Si el trabajo es de un tercero, esta carpeta vive en un repositorio privado.",
+    "carpeta": "trabajos/<id>/datos/",
+    "ejemplo": "datos/01-escritos.datos.md"
+  },
+  "relevo": {
+    "archivo_de_registro": "CHANGELOG.md",
+    "lleva_registro_de_sesion": false,
+    "pruebas_del_proyecto": [],
+    "fuente_principal": "",
+    "ia_en_uso": ""
+  },
+  "api": {
+    "espacio": "",
+    "llave_en": "nombre del repositorio donde está el secreto, nunca la llave",
+    "tareas": [],
+    "autorizacion_de_datos": "no | si, con fecha y dónde quedó anotado",
+    "repositorio_de_salida": ""
+  },
   "automatizaciones_permitidas": {
     "rutinas": false,
     "flujos_por_api": false,

@@ -1,5 +1,14 @@
 # Cambios
 
+## 2026-12-14 · Núcleo jurídico: los trece métodos de Emi como skill, con sus fichas de datos
+
+- Agente: Claude (app de Emi, tarea «Dejar tus skills jurídicas listas para cualquier trabajo o IA»)
+- Solicitud: Emi, 10 de diciembre de 2026, en su chat de Claude: «jamás dejes afuera nada y construye por favor pero con datos por favor», en respuesta a la pregunta de construir el núcleo jurídico en MATRIZ.
+- Cambios: nueva skill `skills/nucleo-juridico/` con los trece métodos completos sacados de sus skills jurídicas, sin el nombre de ningún despacho (cada uno con origen, pasos, frenos, formatos, verificación y los campos de ficha que usa) y las fichas de datos de MILLA ABOGADOS y Acción Tlalnepantla con lo que sus skills ya publican. En `docs/continuidad/`: se devuelven los nombres de la carpeta «GITHUB DRIVE» y del espacio de API «castorena-dof» en la ficha de cierre de Castorena; la plantilla de ficha suma datos por método, relevo y API; el README, el mapa y AGENTS.md apuntan al núcleo. La versión con datos del despacho (ficha, cierre completo y datos por método) es privada y no se sube aquí; queda fuera de GitHub hasta que exista un repositorio privado para ella.
+- Archivos: skills/nucleo-juridico/SKILL.md, skills/nucleo-juridico/references/ (14 archivos), skills/nucleo-juridico/fichas/ (2 archivos), docs/continuidad/README.md, docs/continuidad/MAPA_DE_SKILLS.md, docs/continuidad/cierres/castorena.cierre.json, docs/continuidad/plantillas/ficha-trabajo.ejemplo.json, AGENTS.md, CHANGELOG.md.
+- Verificación: python3 ia/check_skill.py skills/nucleo-juridico → aprobado; python3 ia/test_guard.py → aprobado; python3 -m unittest discover -s tools -p 'test_*.py' → aprobado; revisión de correos, llaves, expedientes y nombres en lo público → aprobado.
+- Pendiente: repositorio privado para los datos del despacho; de qué trabajo son los cinco avisos de una sola vez; qué pide el despacho devolver o borrar al salir.
+
 ## 2026-12-13 · Revisión semanal de la IA (API)
 
 - Agente: GitHub Actions · API de Claude (claude-sonnet-5-5)
