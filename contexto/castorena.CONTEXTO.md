@@ -32,7 +32,7 @@ Pendiente: publicar este commit (repositorio público, decisión de Emi); Panel;
 
 ### INDEP (privado)
 
-https://github.com/lianfixx/INDEP · último cambio: 12 dic 2026
+https://github.com/lianfixx/INDEP · último cambio: 14 dic 2026
 
 Privado: pide acceso a Emi o usa un conector de GitHub con su sesión.
 
