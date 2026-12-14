@@ -43,3 +43,7 @@ Sitio público: https://vicente-diablo.emilianomilla.chatgpt.site
 
 Último registro: 30 nov 2026 · Sitio publicado en Cloudflare Pages · Agente: Claude Code (claude-opus-5-5)
 Pendiente: crear a mano la llave «Cloudflare Pages: Edit» y guardarla como secreto `CLOUDFLARE_API_TOKEN` en GitHub para publicar solo; correo del responsable; domicilio completo; enlaces de Stripe; dominio definitivo.
+
+## Skills instaladas en Claude
+
+- `paginas-de-venta` · sin repositorio

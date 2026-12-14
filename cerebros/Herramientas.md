@@ -24,7 +24,9 @@ Parte de la [[MATRIZ]].
 
 ## Tareas programadas
 
-- Selector de modelos · aprendizaje semanal · Domingos 18:23 · repo `selector-modelos`
+- Selector de modelos · aprendizaje semanal · Domingos 18:23 · última: 13 dic 2026, falló: límite de uso de la suscripción · repo `selector-modelos`
+- Actualizar entorno Cloudflare · Domingos 11:58 · última: 13 dic 2026, falló: límite de uso de la suscripción · repo `cloudfare`
+- Box · aviso de renovación de la conexión con Claude · Días 5 y 8 de cada mes, 12:37 · última: 8 dic 2026, recuperada: el 8/12 se detuvo por el límite de uso; el box sí responde (comprobado el 14/12) · repo `box-simular`
 
 ## Skills instaladas en Claude
 
@@ -32,5 +34,6 @@ Parte de la [[MATRIZ]].
 - `selector-de-modelo` · [[selector-modelos|selector-modelos]]
 - `box-simular` · [[box-simular|box-simular]]
 - `rea-ingenieria-inversa` · [[rea-ingenieria-inversa|rea-ingenieria-inversa]]
+- `imperio-templates` · [[PRIVADO-IMPERIO|PRIVADO-IMPERIO]]
 
 Tablero editable: `tablero/herramientas.md` (o desde el panel). Para otra IA: [[herramientas.CONTEXTO|archivo de contexto]].

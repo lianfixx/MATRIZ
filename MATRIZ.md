@@ -8,7 +8,7 @@ generado: "tools/generar.py · no editar a mano: se reescribe cada día"
 
 # Matriz General
 
-31 repositorios en 8 cerebros · actualizada el 14 dic 2026.
+32 repositorios en 8 cerebros · actualizada el 14 dic 2026.
 
 Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel: https://matriz.milla-abogados.workers.dev
 
@@ -16,7 +16,7 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 
 | Cerebro | Repos | Esta semana | Sin movimiento | Pendientes | Qué es |
 |---|---|---|---|---|---|
-| [[Castorena]] | 4 | 8 commits | 0 días | 0 | Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP, escritos y monitor del DOF. |
+| [[Castorena]] | 5 | 8 commits | 0 días | 0 | Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP, escritos y monitor del DOF. |
 | [[MILLA ABOGADOS]] | 5 | 0 commits | 40 días | 0 | El despacho de Emi: sitio, asesorías, monitoreo de expedientes, captación e Impulso Libre. |
 | [[Acción Tlalnepantla]] | 1 | 0 commits | 40 días | 0 | Acción Política Juvenil Tlalnepantla (PAN): sitio, formatos, eventos y materiales. |
 | [[Contenido y video]] | 8 | 1 commits | 0 días | 0 | Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio, X, Instagram, TikTok, LinkedIn, la matriz de redes (REDES) e historias de Instagram. |
@@ -40,7 +40,7 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 
 ## Repositorios nuevos por clasificar
 
-- `3 repositorios privados (nombre reservado)` · privado
+- `1 repositorio privado (nombre reservado)` · privado
 
 La revisión semanal los asigna a su cerebro; si alguno es dudoso, le pregunta a Emi.
 
@@ -54,11 +54,22 @@ La revisión semanal los asigna a su cerebro; si alguno es dudoso, le pregunta a
 
 ## Automatizaciones y skills
 
-15 tareas programadas activas y 17 skills instaladas en Claude · inventario revisado el 11 nov 2026.
+24 tareas programadas activas y 20 skills instaladas en Claude · inventario revisado el 14 dic 2026.
 
-Skills en un repositorio pero no instaladas en Claude: `editor-studio`, `historias-studio`, `instagram-studio`, `linkedin-pro`, `matriz-redes`, `pizarra-studio`, `tiktok-studio`.
+Fallaron en su última corrida:
+
+- Vigilante · relevo · Diario 07:50 y 19:50 · última: 14 dic 2026, falló: corre, pero su latido no llega a la Matriz desde el 10/12
+- DOF Castorena · SJF viernes · Viernes 15:37 · última: 11 dic 2026, falló: límite de uso de la suscripción (el lector nocturno del lunes recoge el Semanario)
+- Radar semanal de tendencias de video · Domingos 21:23 · última: 13 dic 2026, falló: límite de uso de la suscripción
+- Matriz de Redes · paquete semanal (y revisión mensual el primer domingo) · Domingos 19:47 · última: 13 dic 2026, falló: límite de uso de la suscripción
+- Selector de modelos · aprendizaje semanal · Domingos 18:23 · última: 13 dic 2026, falló: límite de uso de la suscripción
+- Actualizar entorno Cloudflare · Domingos 11:58 · última: 13 dic 2026, falló: límite de uso de la suscripción
+
+Skills instaladas sin repositorio: `correo-castorena`, `paginas-de-venta`.
+
+Skills en un repositorio pero no instaladas en Claude: `historias-studio`, `instagram-studio`, `linkedin-pro`, `matriz-redes`, `pizarra-studio`, `tiktok-studio`, `video-vox`.
 
 
 ## Visibilidad
 
-20 públicos y 11 privados. Cualquier persona puede leer los públicos.
+20 públicos y 12 privados. Cualquier persona puede leer los públicos.

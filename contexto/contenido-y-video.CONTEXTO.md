@@ -103,14 +103,16 @@ Skills: `video-vox`
 
 ## Tareas programadas
 
-- Revisión semanal del algoritmo de X (x-viral) · Lunes 12:47 · repo `X`
-- Arranque de la primera semana en X · Una vez: lunes 16 nov 2026, 08:00 · repo `X`
-- Revisión semanal del nicho de historias · Domingos 18:47 · repo `HISTORIAS-`
-- Radar semanal de tendencias de video · Domingos 21:23 · repo `VIDEOS-IA-SKILL-MILLA`
+- Revisión semanal del algoritmo de X (x-viral) · Lunes 12:47 · última: 14 dic 2026, bien · repo `X`
+- Revisión semanal del nicho de historias · Domingos 18:47 · última: 13 dic 2026, bien · repo `HISTORIAS-`
+- Radar semanal de tendencias de video · Domingos 21:23 · última: 13 dic 2026, falló: límite de uso de la suscripción · repo `VIDEOS-IA-SKILL-MILLA`
+- Matriz de Redes · paquete semanal (y revisión mensual el primer domingo) · Domingos 19:47 · última: 13 dic 2026, falló: límite de uso de la suscripción · repo `REDES`
+- Redes: analizar inspiración del panel · Diario 13:17 y 21:17 · última: 14 dic 2026, bien · repo `REDES`
+- LinkedIn · revisión semanal de fuentes · Lunes 13:19 · última: 14 dic 2026, bien · repo `LinkedIn`
 
 ## Skills instaladas en Claude
 
 - `vox-studio` · `VIDEOS-IA-SKILL-MILLA`
 - `milla-video-studio` · `VIDEOS-IA-SKILL-MILLA`
+- `editor-studio` · `VIDEOS-IA-SKILL-MILLA`
 - `x-viral` · `X`
-- `video-vox` · `video-vox`

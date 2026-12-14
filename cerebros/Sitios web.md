@@ -19,4 +19,8 @@ Parte de la [[MATRIZ]].
 - [[sistemas-digitales|sistemas-digitales]] · público · 25 nov 2026
 - [[vicente-diablo|vicente-diablo]] · público · 30 nov 2026
 
+## Skills instaladas en Claude
+
+- `paginas-de-venta` · sin repositorio
+
 Tablero editable: `tablero/sitios-web.md` (o desde el panel). Para otra IA: [[sitios-web.CONTEXTO|archivo de contexto]].
