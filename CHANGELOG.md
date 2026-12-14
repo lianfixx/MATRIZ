@@ -1,5 +1,13 @@
 # Cambios
 
+## 2026-12-13 · Revisión semanal de la IA (API)
+
+- Agente: GitHub Actions · API de Claude (claude-sonnet-5-5)
+- Solicitud: Emi, 23/11/2026: retroalimentación semanal y propuesta de clasificación con la API.
+- Cambios: `revisiones/2026-12-13-ia.md` y `.json`. Solo propone; no cambia la configuración.
+- Verificación: 6 puntos comprobados contra la bitácora, 10 descartados. Costo: USD 0.0394.
+- Pendiente: la revisión semanal de Claude decide qué aplicar.
+
 ## 2026-12-10 · Lanzador: radar de video, algoritmo de X y entorno Cloudflare
 
 - Agente: Claude Code (sesión con Emi en Claude Duet, tarea «Hacer que todas tus tareas por API corran bien por API»)

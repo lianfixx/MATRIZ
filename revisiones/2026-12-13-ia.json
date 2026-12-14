@@ -1,0 +1,93 @@
+{
+ "formato": "matriz-revision-ia-v1",
+ "fecha": "2026-12-13",
+ "estado": "ok",
+ "usos": [
+  {
+   "tarea": "retroalimentacion",
+   "modelo": "claude-sonnet-5-5",
+   "entrada": 4537,
+   "salida": 3029,
+   "costo_usd": 0.039364
+  }
+ ],
+ "costo_usd": 0.039364,
+ "descartados_por_verificacion": 10,
+ "sha256_entrada": "c75bb850d7ddd9548d4be564f524c69f8e58bb102f59614b4b28a5068ed69ab6",
+ "sha256_salida": "745e730aa0fc42c55e0d2360baabbfb4420f350fee4bdb9fad1a130cae7cbeab",
+ "run_id": "49188777017",
+ "commit_base": "b9c3cd0ff7c799dfb17daee729249ff82ff2208e",
+ "pulso": [
+  "Cerebro-Castorena concentró casi todo el trabajo: 120 commits contra 64 de la semana pasada.",
+  "El 8 y 9 de diciembre se publicaron en cadena las versiones vigentes de TFCA (de v5 a v13) e INDEP (de v30 a v40) en GitHub y Drive.",
+  "El Libro único del despacho tuvo dos versiones el 9 y nueve actualizaciones por caso el 10.",
+  "El 10 y 11 se montaron revisiones por API con relevo de la suscripción (X, cloudfare, VIDEOS-IA-SKILL-MILLA); X y cloudfare quedaron pendientes de configuración.",
+  "Detenidos: milla-abogados y accion-tlalnepantla llevan 39 días sin movimiento, estudio 18 y sitios-web 13 (pasó de 6 commits a 0)."
+ ],
+ "repetido": [
+  {
+   "texto": "El mismo patrón en tres repositorios: revisión por API con relevo de la suscripción (algoritmo de X, revisión semanal de Cloudflare y radar de videos).",
+   "repos": [
+    "VIDEOS-IA-SKILL-MILLA",
+    "X",
+    "cloudfare"
+   ],
+   "dias": [
+    "2026-12-10",
+    "2026-12-11"
+   ]
+  }
+ ],
+ "fallos": [
+  {
+   "texto": "El algoritmo de X por API no corrió: X cambió y falta la llave de la API, por lo que le tocó a la suscripción.",
+   "repos": [
+    "X"
+   ],
+   "dias": [
+    "2026-12-10"
+   ]
+  },
+  {
+   "texto": "El entorno de Cloudflare por API quedó en «no_configurado».",
+   "repos": [
+    "cloudfare"
+   ],
+   "dias": [
+    "2026-12-10"
+   ]
+  },
+  {
+   "texto": "El lector por API del DOF dejaba la entrega en PARCIAL por una última página en blanco; se corrigió.",
+   "repos": [
+    "dof-juridico-monitor"
+   ],
+   "dias": [
+    "2026-12-10"
+   ]
+  }
+ ],
+ "hecho_a_mano": [],
+ "propuestas": [
+  {
+   "texto": "Configurar la llave de la API de X para que el algoritmo corra sin depender de la suscripción.",
+   "repos": [
+    "X"
+   ],
+   "dias": [
+    "2026-12-10"
+   ]
+  },
+  {
+   "texto": "Terminar la configuración del entorno de Cloudflare por API para que deje de salir «no_configurado».",
+   "repos": [
+    "cloudfare"
+   ],
+   "dias": [
+    "2026-12-10"
+   ]
+  }
+ ],
+ "clasificacion": [],
+ "preguntar_a_emi": []
+}
