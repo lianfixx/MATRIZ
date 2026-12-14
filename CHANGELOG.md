@@ -1,5 +1,14 @@
 # Cambios
 
+## 2026-12-14 · Auditoría: la Matriz deja de copiar el texto de los repositorios del despacho
+
+- Agente: Claude Code (sesión de la revisión semanal, a pedido de Emi)
+- Solicitud: Emi, 14/12/2026, después de la revisión semanal: «Audita y arregla».
+- Cambios: `tools/generar.py` admite `solo_conteos` en `matriz.config.json` (cerebros o repositorios): de esos repositorios publica nombre, fecha, actividad y skills, pero no su README ni su CHANGELOG, y la bitácora borra sus líneas viejas. Se activa para el cerebro Castorena, cuyos registros públicos nombraban empresas cliente (el filtro tapaba los expedientes, no esos nombres). `revisiones/2026-12-14.md` corrige el conteo de corridas recuperadas (cinco, no cuatro, como decía la entrada anterior) y suma la auditoría.
+- Archivos: tools/generar.py, tools/test_generar.py, matriz.config.json, revisiones/2026-12-14.md, CHANGELOG.md.
+- Verificación: `python3 -m unittest discover -s tools -p 'test_*.py'` (140 pruebas, una nueva de regresión) y `python3 ia/test_guard.py` → aprobado; generación completa en una copia con los clones locales: ningún nombre de cliente en la salida.
+- Pendiente: lo que ya se publicó sigue en el historial de Git de la Matriz y en el repositorio de origen (decisión de Emi); recrear «Vigilante · relevo» desde una sesión con sus repositorios; reinstalar dof-castorena y matriz-castorena.
+
 ## 2026-12-14 · Revisión semanal de la Matriz
 
 - Agente: Claude Code (ejecución programada)

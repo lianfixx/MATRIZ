@@ -106,6 +106,10 @@
     "PRIVADO-IMPERIO",
     "dof-trabajo"
   ],
+  "solo_conteos": [
+    "castorena"
+  ],
+  "_doc_solo_conteos": "Cerebros (o repositorios) cuyo texto puede nombrar asuntos o clientes de terceros: de sus repositorios la Matriz publica nombre, fecha, actividad y skills, pero no copia su README ni su CHANGELOG (tools/generar.py).",
   "ignorar": [
     "guardian-detalle"
   ],

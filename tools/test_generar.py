@@ -178,6 +178,36 @@ class Generacion(unittest.TestCase):
             g.generar(CFG, t / "out", t / "clones", False, "2026-11-13", {}, {**API, "abierto": {"nombre": "abierto", "visibilidad": "privado"}}, None, t)
             self.assertNotIn("algo de antes", b.read_text())
 
+    def test_solo_conteos(self):
+        # Regresión 14/12/2026: un repositorio público cuyo CHANGELOG nombra asuntos de clientes no se copia a la Matriz.
+        cl = "# Cambios\n\n## 2026-11-10 · Libro único: Empresa Ficticia Uno (ID 16)\n- Agente: Claude Code\n- Pendiente: hablar con Empresa Ficticia Uno.\n"
+        cfg = {**CFG, "solo_conteos": ["uno"]}  # el cerebro entero
+        with tempfile.TemporaryDirectory() as t:
+            t = Path(t)
+            repo(t / "clones", "abierto", "README de Empresa Ficticia Uno", changelog=cl)
+            # Una bitácora vieja con su texto también se limpia.
+            (t / "out" / "bitacora").mkdir(parents=True)
+            (t / "out" / "bitacora" / "2026-11.md").write_text(
+                "## 9 nov 2026\n\n- [[abierto|abierto]] · Empresa Ficticia Uno de antes · Agente: Codex\n")
+            datos = g.generar(cfg, t / "out", t / "clones", False, "2026-11-11", {}, API, None, t)
+            a = datos["cerebros"][0]["repos"][0]
+            self.assertEqual((a["visibilidad"], a["resumen"], a["registro"]), ("público", "", []))
+            self.assertEqual([s["nombre"] for s in a["skills"]], ["demo-skill"])
+            self.assertEqual(sum(a["actividad"]["commits"]), 1)
+            todo = "".join(p.read_text() for p in (t / "out").rglob("*") if p.is_file())
+            self.assertNotIn("Empresa Ficticia", todo)
+            # Si no se pudo leer, lo de la corrida anterior tampoco trae su texto.
+            import shutil
+            shutil.rmtree(t / "clones" / "abierto")
+            previo = {**datos}
+            previo["cerebros"][0]["repos"][0] = {**a, "resumen": "Empresa Ficticia Uno", "registro": [
+                {"fecha": "2026-11-10", "titulo": "Empresa Ficticia Uno", "agente": "x", "pendiente": ""}]}
+            datos = g.generar(cfg, t / "out", t / "clones", False, "2026-11-12", {}, API, previo, t)
+            self.assertEqual((datos["cerebros"][0]["repos"][0]["resumen"], datos["cerebros"][0]["repos"][0]["registro"]), ("", []))
+        self.assertEqual(g.validar({**CFG, "solo_conteos": ["otro"]}),
+                         ["«otro» figura en solo_conteos pero no es un cerebro ni un repositorio de un cerebro"])
+        self.assertEqual(g.validar({**CFG, "solo_conteos": ["uno"]}), [])
+
     def test_lectura_anterior(self):
         with tempfile.TemporaryDirectory() as t:
             t = Path(t)

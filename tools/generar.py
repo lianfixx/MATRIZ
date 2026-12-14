@@ -266,7 +266,9 @@ def actividad(carpeta: Path, hoy: dt.date) -> dict:
 # ---------------------------------------------------------------- lectura de repositorios
 
 def leer_repo(nombre: str, carpeta: Path | None, privado: bool, detalle: bool, propietario: str,
-              hoy: dt.date | None = None) -> dict:
+              hoy: dt.date | None = None, solo_conteos: bool = False) -> dict:
+    """`solo_conteos`: repositorio público cuyo texto (README y CHANGELOG) nombra clientes o asuntos;
+    se publican su nombre, fecha, actividad y skills, pero no su texto (`matriz.config.json` → `solo_conteos`)."""
     d: dict = {
         "nombre": nombre,
         "url": f"https://github.com/{propietario}/{nombre}",
@@ -285,10 +287,13 @@ def leer_repo(nombre: str, carpeta: Path | None, privado: bool, detalle: bool, p
     d["actividad"] = actividad(carpeta, hoy or dt.date.today())
     if privado and not detalle:
         return d
-    d["resumen"] = reservar(resumen_readme(leer(carpeta / "README.md")))
     d["skills"] = skills(carpeta)
     m = re.search(r"(\d+\.\d+\.\d+)", leer(carpeta / "ia" / "PROTOCOLO.md")[:200])
     d["protocolo"] = m.group(1) if m else ""
+    if solo_conteos:
+        d["solo_conteos"] = True
+        return d
+    d["resumen"] = reservar(resumen_readme(leer(carpeta / "README.md")))
     d["registro"] = [{"fecha": e["fecha"], "titulo": reservar(e["titulo"]), "agente": reservar(e["agente"]),
                       "pendiente": reservar(pendiente_real(e["pendiente"]))}
                      for e in entradas_changelog(leer(carpeta / "CHANGELOG.md"))]
@@ -557,6 +562,8 @@ def nota_repo(r: dict, cerebro: dict) -> str:
         L.append("Sin lectura en esta corrida (falta acceso o el token de la Matriz).\n")
     elif r["visibilidad"] == "privado" and not r["resumen"]:
         L.append("Repositorio privado: aquí solo se publica su nombre, su fecha y su actividad.\n")
+    elif r.get("solo_conteos"):
+        L.append("Su texto puede nombrar asuntos de terceros: aquí solo se publican su nombre, su fecha, su actividad y sus skills.\n")
     if r["resumen"]:
         L.append(r["resumen"] + "\n")
     if r["skills"]:
@@ -760,9 +767,9 @@ LINEA_BITACORA = re.compile(r"^- \[\[.+?\]\] · .+")
 def bitacoras(todos: list[dict], salida: Path) -> dict[str, str]:
     """Bitácora acumulativa: junta lo leído hoy con lo que ya estaba escrito.
 
-    Solo borra las líneas de repositorios que hoy son privados o ya no están en la Matriz: lo que dejó de
-    ser público no se sigue publicando."""
-    publicos = {slug(r["nombre"]) for r in todos if r.get("visibilidad") == "público"}
+    Solo borra las líneas de repositorios que hoy son privados, que publican solo conteos o que ya no están
+    en la Matriz: lo que dejó de ser público no se sigue publicando."""
+    publicos = {slug(r["nombre"]) for r in todos if r.get("visibilidad") == "público" and not r.get("solo_conteos")}
     por_mes: dict[str, dict[str, set]] = {}
     for p in (salida / "bitacora").glob("*.md"):
         mes, dia = p.stem, ""
@@ -810,6 +817,8 @@ def validar(cfg: dict, inv: dict | None = None) -> list[str]:
     errores += [f"Dos notas tendrían el mismo nombre ({', '.join(v)}): Obsidian en la Mac no distingue mayúsculas"
                 for v in notas.values() if len(v) > 1]
     errores += [f"«{p}» figura como privado pero no pertenece a ningún cerebro" for p in cfg.get("privados", []) if p not in vistos]
+    errores += [f"«{p}» figura en solo_conteos pero no es un cerebro ni un repositorio de un cerebro"
+                for p in cfg.get("solo_conteos", []) if p not in vistos and p not in {c["id"] for c in cfg["cerebros"]}]
     ids = {c["id"] for c in cfg["cerebros"]} | {"matriz"}
     inv = inv or {}
     for clave in ("tareas", "skills_instaladas"):
@@ -897,6 +906,9 @@ def generar(cfg: dict, salida: Path, repos_dir: Path | None, clonar: bool, hoy: 
         raise SystemExit("Configuración inválida:\n- " + "\n- ".join(errores))
     inv = inventario_publico(inv or {})
     prop, privados, detalle = cfg["propietario"], set(cfg.get("privados", [])), bool(cfg.get("detalle_privados"))
+    # Un nombre de cerebro en la lista vale por todos sus repositorios (así la lista no señala uno en particular).
+    solo_conteos = set(cfg.get("solo_conteos", []))
+    solo_conteos |= {r for c in cfg["cerebros"] if c["id"] in solo_conteos for r in c["repos"]}
     hoy_d = dt.date.fromisoformat(hoy)
     anteriores = {r["nombre"]: r for c in (previo or {}).get("cerebros", []) for r in c.get("repos", [])}
     conocidos = {r for c in cfg["cerebros"] for r in c["repos"]}
@@ -916,12 +928,15 @@ def generar(cfg: dict, salida: Path, repos_dir: Path | None, clonar: bool, hoy: 
         for c in cfg["cerebros"]:
             lista = []
             for n in c["repos"]:
-                r = leer_repo(n, localizar(n, repos_dir, clonar, prop, Path(tmp)), es_privado(n), detalle, prop, hoy_d)
+                r = leer_repo(n, localizar(n, repos_dir, clonar, prop, Path(tmp)), es_privado(n), detalle, prop, hoy_d,
+                              n in solo_conteos)
                 ant = anteriores.get(n)
                 if not r["leido"] and ant and (ant.get("leido") or ant.get("lectura") == "anterior"):
                     r = {**ant, "visibilidad": r["visibilidad"], "leido": False, "lectura": "anterior"}
                     if r["visibilidad"] == "privado" and not detalle:
                         r.update(resumen="", skills=[], registro=[], protocolo="")
+                    if n in solo_conteos:
+                        r.update(resumen="", registro=[], solo_conteos=True)
                     # Lo anterior también pasa por el filtro: las reservas pudieron cambiar desde entonces.
                     r["resumen"] = reservar(r.get("resumen", ""))
                     r["registro"] = [{k: reservar(v) if isinstance(v, str) and k != "fecha" else v for k, v in e.items()}
