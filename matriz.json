@@ -14,7 +14,7 @@
           "visibilidad": "público",
           "leido": true,
           "ultimo_cambio": "2026-12-14",
-          "resumen": "Matriz documental de Emi para Castorena Abogados. Aquí están las cinco tablas de referencia, las versiones recuperadas, las reglas de trabajo y los pendientes.",
+          "resumen": "",
           "skills": [
             {
               "nombre": "matriz-castorena",
@@ -22,56 +22,7 @@
             }
           ],
           "protocolo": "1.1.0",
-          "registro": [
-            {
-              "fecha": "2026-12-14",
-              "titulo": "Libro único 33cfac730f4e: reporte completo y novedades de los ID 5, 6, 11, 12 y 33",
-              "agente": "Claude Code (hilo de la tarea «Reporte oficial de asuntos sin INDEP», con Emi)",
-              "pendiente": "publicar este commit (repositorio público, decisión de Emi); Panel; Escritorio e iCloud; dudas abiertas con Emi."
-            },
-            {
-              "fecha": "2026-12-10",
-              "titulo": "Libro único d1c5cb8e9e73: D.A. [expediente] turnado para sentencia (ID 16)",
-              "agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
-              "pendiente": "expediente electrónico; promoción; Panel; Escritorio e iCloud."
-            },
-            {
-              "fecha": "2026-12-10",
-              "titulo": "Libro único af6e5197813c: D.A. [expediente] de Preferencia en Deportes (ID 16)",
-              "agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
-              "pendiente": "síntesis 8 a 11; Panel; Escritorio e iCloud."
-            },
-            {
-              "fecha": "2026-12-10",
-              "titulo": "Libro único efd2172b6b20: Preferencia en Deportes (ID 16) y búsqueda del ID 15",
-              "agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
-              "pendiente": "SISE del D.A. [expediente]; número correcto del ID 15; Panel; Escritorio e iCloud."
-            },
-            {
-              "fecha": "2026-12-10",
-              "titulo": "Libro único 864873bee124: amparo [expediente] en cumplimiento (ID 14)",
-              "agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
-              "pendiente": "respuesta de la autoridad; acuerdo 58; Panel; Escritorio e iCloud."
-            },
-            {
-              "fecha": "2026-12-10",
-              "titulo": "Libro único f2fe0fe73f05: Grupo Editorial FA-C (ID 13)",
-              "agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
-              "pendiente": "efectos y cumplimiento de la sentencia; Panel; Escritorio e iCloud."
-            },
-            {
-              "fecha": "2026-12-10",
-              "titulo": "Libro único 3126408f617d: amparo [expediente] (ID 9) y novedades en el reporte",
-              "agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
-              "pendiente": "juzgado auxiliar, sentido de la queja y número de la revisión; Panel; Escritorio e iCloud."
-            },
-            {
-              "fecha": "2026-12-10",
-              "titulo": "Libro único 76d494c81404: acuse de firmeza de Visión Comercial (ID 6)",
-              "agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
-              "pendiente": "promoción al Sexto Colegiado; regenerar el resto del reporte y el Panel; Escritorio e iCloud."
-            }
-          ],
+          "registro": [],
           "actividad": {
             "semanas": [
               "2026-10-26",
@@ -98,7 +49,8 @@
               "Emi": 6,
               "ChatGPT · Codex": 1
             }
-          }
+          },
+          "solo_conteos": true
         },
         {
           "nombre": "INDEP",
@@ -133,7 +85,7 @@
             ],
             "actores_60d": {
               "Claude": 209,
-              "Emi": 279,
+              "Emi": 268,
               "ChatGPT · Codex": 30
             }
           }
@@ -152,50 +104,7 @@
             }
           ],
           "protocolo": "1.1.0",
-          "registro": [
-            {
-              "fecha": "2026-11-04",
-              "titulo": "corrección: puentes de skill con YAML válido",
-              "agente": "Claude Code (sesión en la nube)",
-              "pendiente": ""
-            },
-            {
-              "fecha": "2026-11-04",
-              "titulo": "corrección: flag de push mal formado",
-              "agente": "Claude Code (sesión en la nube)",
-              "pendiente": ""
-            },
-            {
-              "fecha": "2026-11-04",
-              "titulo": "frenos de git también para Codex, ChatGPT y Gemini",
-              "agente": "Claude Code (sesión en la nube)",
-              "pendiente": ""
-            },
-            {
-              "fecha": "2026-11-04",
-              "titulo": "arranque común entre IA (protocolo 1.1.0)",
-              "agente": "Claude Code (sesión en la nube)",
-              "pendiente": ""
-            },
-            {
-              "fecha": "2026-11-04",
-              "titulo": "1.1.1 · registro obligatorio y trabajo entre IA",
-              "agente": "Claude Code (sesión en la nube; modelo según la sesión)",
-              "pendiente": "activar los hooks de git en cada copia (`sh ia/instalar.sh`); opcionalmente exigir el check `registro-ia` con protección de rama en GitHub."
-            },
-            {
-              "fecha": "2026-11-04",
-              "titulo": "1.1.0",
-              "agente": "",
-              "pendiente": ""
-            },
-            {
-              "fecha": "2026-11-03",
-              "titulo": "1.0.0",
-              "agente": "",
-              "pendiente": ""
-            }
-          ],
+          "registro": [],
           "actividad": {
             "semanas": [
               "2026-10-26",
@@ -222,7 +131,8 @@
               "Emi": 8,
               "ChatGPT · Codex": 1
             }
-          }
+          },
+          "solo_conteos": true
         },
         {
           "nombre": "dof-juridico-monitor",
@@ -230,7 +140,7 @@
           "visibilidad": "público",
           "leido": true,
           "ultimo_cambio": "2026-12-10",
-          "resumen": "Sistema autónomo, auditable y agnóstico de proveedor para revisar el Diario Oficial de la Federación (DOF), verificar cobertura, detectar novedades jurídicas relevantes y producir entregables ejecutivos y de estudio.",
+          "resumen": "",
           "skills": [
             {
               "nombre": "dof-castorena",
@@ -238,56 +148,7 @@
             }
           ],
           "protocolo": "1.1.0",
-          "registro": [
-            {
-              "fecha": "2026-12-10",
-              "titulo": "Lector por API · la última página en blanco ya no deja la entrega en PARCIAL",
-              "agente": "Claude Code (ejecución programada)",
-              "pendiente": ""
-            },
-            {
-              "fecha": "2026-12-03",
-              "titulo": "Paquete · número de página en el Word aunque la librería parta el campo",
-              "agente": "Claude Code (Opus 5.5), revisión programada de la sesión de chat de Emi",
-              "pendiente": ""
-            },
-            {
-              "fecha": "2026-12-02",
-              "titulo": "Skill 1.6.2 · título de SKILL.md al día",
-              "agente": "Claude Code (sesión de chat de Emi, claude-fable-5-2)",
-              "pendiente": ""
-            },
-            {
-              "fecha": "2026-12-01",
-              "titulo": "Skill 1.6.2 · el cierre hace el relevo si la noche no corrió",
-              "agente": "Claude Code (sesión de chat de Emi, claude-fable-5-2)",
-              "pendiente": "Emi guarda la tarjeta de la skill 1.6.2."
-            },
-            {
-              "fecha": "2026-12-01",
-              "titulo": "Registro · precisión sobre el arreglo del Word (auditoría)",
-              "agente": "Claude Code (sesión de chat de Emi, claude-fable-5-2)",
-              "pendiente": ""
-            },
-            {
-              "fecha": "2026-12-01",
-              "titulo": "Paquete · la tabla del Word sin cuadrícula, como en el PDF",
-              "agente": "Claude Code (sesión de chat de Emi, claude-opus-5-5)",
-              "pendiente": "ninguno. Reporte y guía del 01/12 reenviados a Emi."
-            },
-            {
-              "fecha": "2026-12-01",
-              "titulo": "Paquete · el Word se ve igual que el PDF",
-              "agente": "Claude Code (sesión de chat de Emi, claude-opus-5-5)",
-              "pendiente": "ninguno. A Emi se le entregaron el reporte y la guía del 01/12 corregidos."
-            },
-            {
-              "fecha": "2026-11-26",
-              "titulo": "Skill 1.6.1 · auditoría de la escala de relevancia",
-              "agente": "Claude Code (sesión de la guardia del lector por API, claude-fable-5-2)",
-              "pendiente": "la skill instalada en la cuenta de Claude de Emi sigue en la 1.2.1 (solo afecta al uso en chat; las tareas programadas leen este repositorio): se le entrega el ZIP de `scripts/empaquetar_skill.sh` para que la guarde."
-            }
-          ],
+          "registro": [],
           "actividad": {
             "semanas": [
               "2026-10-26",
@@ -314,7 +175,8 @@
               "ChatGPT · Codex": 1,
               "Emi": 47
             }
-          }
+          },
+          "solo_conteos": true
         },
         {
           "nombre": "dof-trabajo",
@@ -2480,7 +2342,7 @@
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
-        "pendientes_de_repos": 1,
+        "pendientes_de_repos": 0,
         "tareas_falladas": 1
       },
       "milla-abogados": {
@@ -2639,7 +2501,7 @@
     ],
     "actores_60d": {
       "Claude": 689,
-      "Emi": 443,
+      "Emi": 432,
       "GitHub Actions": 59,
       "ChatGPT · Codex": 39
     },

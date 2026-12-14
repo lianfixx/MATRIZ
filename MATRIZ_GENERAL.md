@@ -62,7 +62,7 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Herramientas | 6 | 2 | 2 | 0 | 0 | 0 |
 | Sitios web | 3 | 0 | 0 | 14 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 689, Emi 443, GitHub Actions 59, ChatGPT · Codex 39.
+Quién trabajó en los últimos 60 días (commits): Claude 689, Emi 432, GitHub Actions 59, ChatGPT · Codex 39.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -88,15 +88,9 @@ Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP,
 ### Repositorios
 
 - **Cerebro-Castorena-** (público) · https://github.com/lianfixx/Cerebro-Castorena- · último cambio 14 dic 2026 · skills: matriz-castorena
-  - Matriz documental de Emi para Castorena Abogados. Aquí están las cinco tablas de referencia, las versiones recuperadas, las reglas de trabajo y los pendientes.
-  - Último: 14 dic 2026 · Libro único 33cfac730f4e: reporte completo y novedades de los ID 5, 6, 11, 12 y 33 · Claude Code (hilo de la tarea «Reporte oficial de asuntos sin INDEP», con Emi)
-  - Pendiente: publicar este commit (repositorio público, decisión de Emi); Panel; Escritorio e iCloud; dudas abiertas con Emi.
 - **INDEP** (privado) · https://github.com/lianfixx/INDEP · último cambio 14 dic 2026
 - **Escritos-juridicos-CASTORENA** (público) · https://github.com/lianfixx/Escritos-juridicos-CASTORENA · último cambio 4 nov 2026 · skills: escritos-juridicos-castorena
-  - Último: 4 nov 2026 · corrección: puentes de skill con YAML válido · Claude Code (sesión en la nube)
 - **dof-juridico-monitor** (público) · https://github.com/lianfixx/dof-juridico-monitor · último cambio 10 dic 2026 · skills: dof-castorena
-  - Sistema autónomo, auditable y agnóstico de proveedor para revisar el Diario Oficial de la Federación (DOF), verificar cobertura, detectar novedades jurídicas relevantes y producir entregables ejecutivos y de estudio.
-  - Último: 10 dic 2026 · Lector por API · la última página en blanco ya no deja la entrega en PARCIAL · Claude Code (ejecución programada)
 - **dof-trabajo** (privado) · https://github.com/lianfixx/dof-trabajo · último cambio 10 dic 2026
 
 ### Tareas programadas

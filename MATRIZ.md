@@ -27,16 +27,16 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 
 ## Lo último que se hizo
 
-- 14 dic 2026 · **Cerebro-Castorena-** · Libro único 33cfac730f4e: reporte completo y novedades de los ID 5, 6, 11, 12 y 33 · Agente: Claude Code (hilo de la tarea «Reporte oficial de asuntos sin INDEP», con Emi)
 - 11 dic 2026 · **VIDEOS-IA-SKILL-MILLA** · Radar por API con relevo de la suscripción · Agente: Claude Code (subagente en una sesión en la nube; modelo Claude Opus 5.5)
-- 10 dic 2026 · **Cerebro-Castorena-** · Libro único d1c5cb8e9e73: D.A. [expediente] turnado para sentencia (ID 16) · Agente: Claude Code (sesión con Emi; claude-opus-5-5)
-- 10 dic 2026 · **Cerebro-Castorena-** · Libro único af6e5197813c: D.A. [expediente] de Preferencia en Deportes (ID 16) · Agente: Claude Code (sesión con Emi; claude-opus-5-5)
-- 10 dic 2026 · **dof-juridico-monitor** · Lector por API · la última página en blanco ya no deja la entrega en PARCIAL · Agente: Claude Code (ejecución programada)
 - 10 dic 2026 · **X** · Algoritmo de X por la API: X cambió y falta la llave de la API; le toca a la suscripción · Agente: GitHub Actions (workflow «algoritmo-api.yml», corrida [teléfono]), sin modelo
 - 10 dic 2026 · **X** · Revisión del algoritmo por la API, con relevo de la suscripción · Agente: Claude Code (claude-opus-5-5), subagente de la sesión que coordina los tres flujos por API
 - 10 dic 2026 · **cloudfare** · Entorno Cloudflare por API: no_configurado · Agente: GitHub Actions (scripts/entorno_api.py)
 - 10 dic 2026 · **cloudfare** · Vía API de la revisión semanal de Cloudflare · Agente: Claude Code (subagente, claude-opus-5-5)
 - 6 dic 2026 · **TikTok** · Fuentes de TikTok verificadas · Agente: GitHub Actions (workflow fuentes.yml)
+- 30 nov 2026 · **vicente-diablo** · Sitio publicado en Cloudflare Pages · Agente: Claude Code (claude-opus-5-5)
+- 30 nov 2026 · **vicente-diablo** · Responsable del sitio: Vicente García Torres · Agente: Claude Code (claude-opus-5-5)
+- 30 nov 2026 · **vicente-diablo** · Publicación automática en Cloudflare Pages · Agente: Claude Code (claude-opus-5-5)
+- 25 nov 2026 · **VIDEOS-IA-SKILL-MILLA** · Versión para página web e informe de entrega (Vox Studio 0.15.0, Editor Studio 0.3.0, MILLA Video Studio 1.2.0) · Agente: Claude Code (sesión en la nube; modelo Claude Opus 5.5)
 
 ## Repositorios nuevos por clasificar
 

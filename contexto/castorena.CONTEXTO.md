@@ -23,12 +23,7 @@ Soy Emi (Yohualli Emiliano García Milla). Este es el cerebro «Castorena» de m
 
 https://github.com/lianfixx/Cerebro-Castorena- · último cambio: 14 dic 2026
 
-Matriz documental de Emi para Castorena Abogados. Aquí están las cinco tablas de referencia, las versiones recuperadas, las reglas de trabajo y los pendientes.
-
 Skills: `matriz-castorena`
-
-Último registro: 14 dic 2026 · Libro único 33cfac730f4e: reporte completo y novedades de los ID 5, 6, 11, 12 y 33 · Agente: Claude Code (hilo de la tarea «Reporte oficial de asuntos sin INDEP», con Emi)
-Pendiente: publicar este commit (repositorio público, decisión de Emi); Panel; Escritorio e iCloud; dudas abiertas con Emi.
 
 ### INDEP (privado)
 
@@ -42,17 +37,11 @@ https://github.com/lianfixx/Escritos-juridicos-CASTORENA · último cambio: 4 no
 
 Skills: `escritos-juridicos-castorena`
 
-Último registro: 4 nov 2026 · corrección: puentes de skill con YAML válido · Agente: Claude Code (sesión en la nube)
-
 ### dof-juridico-monitor (público)
 
 https://github.com/lianfixx/dof-juridico-monitor · último cambio: 10 dic 2026
 
-Sistema autónomo, auditable y agnóstico de proveedor para revisar el Diario Oficial de la Federación (DOF), verificar cobertura, detectar novedades jurídicas relevantes y producir entregables ejecutivos y de estudio.
-
 Skills: `dof-castorena`
-
-Último registro: 10 dic 2026 · Lector por API · la última página en blanco ya no deja la entrega en PARCIAL · Agente: Claude Code (ejecución programada)
 
 ### dof-trabajo (privado)
 
