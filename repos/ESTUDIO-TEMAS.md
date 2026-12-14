@@ -4,7 +4,7 @@ cerebro: "Estudio"
 visibilidad: "público"
 ultimo_cambio: 2026-11-25
 skills: 1
-commits_8_semanas: 15
+commits_8_semanas: 10
 ultimo_agente: "claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)"
 github: "https://github.com/lianfixx/ESTUDIO-TEMAS"
 tags:

@@ -4,7 +4,7 @@ cerebro: "Castorena"
 visibilidad: "público"
 ultimo_cambio: 2026-12-10
 skills: 1
-commits_8_semanas: 91
+commits_8_semanas: 44
 ultimo_agente: "Claude Code (ejecución programada)"
 github: "https://github.com/lianfixx/dof-juridico-monitor"
 tags:
