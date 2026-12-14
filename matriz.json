@@ -129,10 +129,10 @@
               22,
               45,
               92,
-              2
+              3
             ],
             "actores_60d": {
-              "Claude": 204,
+              "Claude": 205,
               "Emi": 288,
               "ChatGPT · Codex": 30
             }
@@ -2299,9 +2299,9 @@
           60,
           64,
           120,
-          3
+          4
         ],
-        "esta_semana": 3,
+        "esta_semana": 4,
         "semana_pasada": 120,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2461,10 +2461,10 @@
       95,
       84,
       132,
-      15
+      16
     ],
     "actores_60d": {
-      "Claude": 663,
+      "Claude": 664,
       "Emi": 454,
       "GitHub Actions": 48,
       "ChatGPT · Codex": 39
@@ -2672,11 +2672,11 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-14T07:42:35-0600",
+    "revisado": "2026-12-14T08:44:31-0600",
     "resumen": {
-      "ok": 23,
+      "ok": 22,
       "pendiente": 1,
-      "atencion": 0,
+      "atencion": 1,
       "falla": 1
     },
     "chequeos": [
@@ -2761,15 +2761,15 @@
         "area": "INDEP",
         "nombre": "Lectura del boletín de la Junta (INDEP)",
         "estado": "ok",
-        "detalle": "Hoy todavía no toca; su última lectura fue el sábado 12/12 («sin_novedades»).",
+        "detalle": "Hoy todavía no toca; su última lectura fue hoy («ok»).",
         "quien": ""
       },
       {
         "area": "INDEP",
         "nombre": "Boletín de la Junta al corriente",
-        "estado": "ok",
-        "detalle": "Cotejado hasta la edición 217.",
-        "quien": ""
+        "estado": "atencion",
+        "detalle": "Hay 1 edición(es) publicada(s) sin cotejar.",
+        "quien": "relevo"
       },
       {
         "area": "INDEP",
