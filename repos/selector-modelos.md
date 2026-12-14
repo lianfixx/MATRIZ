@@ -3,7 +3,7 @@ tipo: "repo"
 cerebro: "Herramientas"
 visibilidad: "privado"
 ultimo_cambio: 2026-12-14
-commits_8_semanas: 15
+commits_8_semanas: 16
 github: "https://github.com/lianfixx/selector-modelos"
 tags:
   - "repo"
