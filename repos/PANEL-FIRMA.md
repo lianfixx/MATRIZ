@@ -3,7 +3,7 @@ tipo: "repo"
 cerebro: "Productos"
 visibilidad: "privado"
 ultimo_cambio: 2026-12-14
-commits_8_semanas: 24
+commits_8_semanas: 25
 github: "https://github.com/lianfixx/PANEL-FIRMA-"
 tags:
   - "repo"
