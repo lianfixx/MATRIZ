@@ -1,13 +1,12 @@
 # Vigilante de las automatizaciones
 
-Última novedad registrada el 14/12/2026 a las 09:10 (hora de México). 22 en orden, 1 en espera, 1 con atención y 1 con falla.
+Última novedad registrada el 14/12/2026 a las 09:41 (hora de México). 23 en orden, 1 en espera, 0 con atención y 1 con falla.
 
 Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cómo funciona: `docs/VIGILANTE.md`.
 
 ## Qué necesita atención
 
 - **Rutinas de Claude (suscripción)** · Falla (necesita a Emi). El relevo de Claude no ha dejado ninguna señal y su turno de las 07:50 de hoy ya pasó; puede que su sesión no alcance los repositorios o la lista de rutinas. Desde 10/12 a las 20:50.
-- **Boletín de la Junta al corriente** · Atención (lo toma el relevo de Claude). Hay 1 edición(es) publicada(s) sin cotejar. Desde 14/12 a las 08:44.
 
 ## Todo lo que se vigila
 
@@ -19,10 +18,10 @@ Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cóm
 | Claude | Rutinas de Claude (suscripción) | Falla | El relevo de Claude no ha dejado ninguna señal y su turno de las 07:50 de hoy ya pasó; puede que su sesión no alcance los repositorios o la lista de rutinas. |
 | DOF | Lector del DOF por API | En orden | Su turno del miércoles 09/12 corrió bien. |
 | INDEP | Boletín TFCA por API | En orden | Su turno del viernes 11/12 corrió bien. |
-| INDEP | Boletín de la Junta al corriente | Atención | Hay 1 edición(es) publicada(s) sin cotejar. |
+| INDEP | Boletín de la Junta al corriente | En orden | Cotejado hasta la edición 218. |
 | INDEP | Correo diario de INDEP | En orden | El correo de la entrega de hoy consta como enviado y verificado. |
 | INDEP | Integración de tareas programadas (INDEP) | En orden | Su última corrida terminó bien. |
-| INDEP | Lectura del boletín de la Junta (INDEP) | En orden | Leyó hoy («ok»). |
+| INDEP | Lectura del boletín de la Junta (INDEP) | En orden | Leyó hoy («sin_novedades»). |
 | INDEP | Lectura del boletín del TFCA | En orden | Hoy todavía no toca; su última lectura fue el sábado 12/12 («sin_boletin»). |
 | INDEP | Pre-cotejo de boletines | En orden | Su última corrida terminó bien. |
 | INDEP | Reporte de expedientes INDEP | En orden | Regenerado hoy. |
