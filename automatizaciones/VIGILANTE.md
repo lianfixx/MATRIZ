@@ -1,6 +1,6 @@
 # Vigilante de las automatizaciones
 
-Última novedad registrada el 14/12/2026 a las 09:00 (hora de México). 22 en orden, 1 en espera, 1 con atención y 1 con falla.
+Última novedad registrada el 14/12/2026 a las 09:10 (hora de México). 22 en orden, 1 en espera, 1 con atención y 1 con falla.
 
 Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cómo funciona: `docs/VIGILANTE.md`.
 
@@ -20,14 +20,14 @@ Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cóm
 | DOF | Lector del DOF por API | En orden | Su turno del miércoles 09/12 corrió bien. |
 | INDEP | Boletín TFCA por API | En orden | Su turno del viernes 11/12 corrió bien. |
 | INDEP | Boletín de la Junta al corriente | Atención | Hay 1 edición(es) publicada(s) sin cotejar. |
-| INDEP | Correo diario de INDEP | En orden | El correo de la entrega del jueves 10/12 consta como enviado y verificado. |
+| INDEP | Correo diario de INDEP | En orden | El correo de la entrega de hoy consta como enviado y verificado. |
 | INDEP | Integración de tareas programadas (INDEP) | En orden | Su última corrida terminó bien. |
-| INDEP | Lectura del boletín de la Junta (INDEP) | En orden | Hoy todavía no toca; su última lectura fue hoy («ok»). |
+| INDEP | Lectura del boletín de la Junta (INDEP) | En orden | Leyó hoy («ok»). |
 | INDEP | Lectura del boletín del TFCA | En orden | Hoy todavía no toca; su última lectura fue el sábado 12/12 («sin_boletin»). |
 | INDEP | Pre-cotejo de boletines | En orden | Su última corrida terminó bien. |
 | INDEP | Reporte de expedientes INDEP | En orden | Regenerado hoy. |
 | INDEP | Seguimiento INDEP por API | En orden | Su turno de hoy corrió bien. |
-| INDEP | Tablas de INDEP | En orden | Entrega 80 completa y sincronizada. |
+| INDEP | Tablas de INDEP | En orden | Entrega 82 completa y sincronizada. |
 | Matriz | Bucle de la Matriz (cada 10 minutos) | En orden | Corre sin huecos. |
 | Matriz | Guardián (revisión diaria de seguridad) | En orden | Revisó hoy. |
 | Matriz | Integración de tareas programadas (Matriz) | En espera | Sin corridas todavía. |

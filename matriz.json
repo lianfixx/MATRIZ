@@ -129,10 +129,10 @@
               22,
               45,
               92,
-              4
+              5
             ],
             "actores_60d": {
-              "Claude": 206,
+              "Claude": 207,
               "Emi": 288,
               "ChatGPT · Codex": 30
             }
@@ -2299,9 +2299,9 @@
           60,
           64,
           120,
-          5
+          6
         ],
-        "esta_semana": 5,
+        "esta_semana": 6,
         "semana_pasada": 120,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2461,10 +2461,10 @@
       95,
       84,
       132,
-      17
+      18
     ],
     "actores_60d": {
-      "Claude": 665,
+      "Claude": 666,
       "Emi": 454,
       "GitHub Actions": 48,
       "ChatGPT · Codex": 39
@@ -2672,7 +2672,7 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-14T09:00:54-0600",
+    "revisado": "2026-12-14T09:10:49-0600",
     "resumen": {
       "ok": 22,
       "pendiente": 1,
@@ -2761,7 +2761,7 @@
         "area": "INDEP",
         "nombre": "Lectura del boletín de la Junta (INDEP)",
         "estado": "ok",
-        "detalle": "Hoy todavía no toca; su última lectura fue hoy («ok»).",
+        "detalle": "Leyó hoy («ok»).",
         "quien": ""
       },
       {
@@ -2782,14 +2782,14 @@
         "area": "INDEP",
         "nombre": "Tablas de INDEP",
         "estado": "ok",
-        "detalle": "Entrega 80 completa y sincronizada.",
+        "detalle": "Entrega 82 completa y sincronizada.",
         "quien": ""
       },
       {
         "area": "INDEP",
         "nombre": "Correo diario de INDEP",
         "estado": "ok",
-        "detalle": "El correo de la entrega del jueves 10/12 consta como enviado y verificado.",
+        "detalle": "El correo de la entrega de hoy consta como enviado y verificado.",
         "quien": ""
       },
       {

@@ -1,6 +1,6 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-14T09:00:54-0600",
+ "revisado": "2026-12-14T09:10:49-0600",
  "resumen": {
   "ok": 22,
   "pendiente": 1,
@@ -112,7 +112,7 @@
    "area": "INDEP",
    "nombre": "Lectura del boletín de la Junta (INDEP)",
    "estado": "ok",
-   "detalle": "Hoy todavía no toca; su última lectura fue hoy («ok»).",
+   "detalle": "Leyó hoy («ok»).",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
@@ -139,7 +139,7 @@
    "area": "INDEP",
    "nombre": "Tablas de INDEP",
    "estado": "ok",
-   "detalle": "Entrega 80 completa y sincronizada.",
+   "detalle": "Entrega 82 completa y sincronizada.",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
@@ -148,7 +148,7 @@
    "area": "INDEP",
    "nombre": "Correo diario de INDEP",
    "estado": "ok",
-   "detalle": "El correo de la entrega del jueves 10/12 consta como enviado y verificado.",
+   "detalle": "El correo de la entrega de hoy consta como enviado y verificado.",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
