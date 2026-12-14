@@ -2672,7 +2672,7 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-14T12:11:38-0600",
+    "revisado": "2026-12-14T12:50:45-0600",
     "resumen": {
       "ok": 23,
       "pendiente": 1,
@@ -2705,7 +2705,7 @@
         "area": "INDEP",
         "nombre": "Boletín TFCA por API",
         "estado": "ok",
-        "detalle": "Su turno del viernes 11/12 corrió bien.",
+        "detalle": "Su turno de hoy corrió bien.",
         "quien": ""
       },
       {

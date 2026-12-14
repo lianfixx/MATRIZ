@@ -1,6 +1,6 @@
 # Vigilante de las automatizaciones
 
-Última novedad registrada el 14/12/2026 a las 12:11 (hora de México). 23 en orden, 1 en espera, 0 con atención y 1 con falla.
+Última novedad registrada el 14/12/2026 a las 12:50 (hora de México). 23 en orden, 1 en espera, 0 con atención y 1 con falla.
 
 Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cómo funciona: `docs/VIGILANTE.md`.
 
@@ -17,7 +17,7 @@ Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cóm
 | Cerebro | Integración de tareas programadas (Cerebro) | En orden | Su última corrida terminó bien. |
 | Claude | Rutinas de Claude (suscripción) | Falla | El relevo de Claude no ha dejado ninguna señal y su turno de las 07:50 de hoy ya pasó; puede que su sesión no alcance los repositorios o la lista de rutinas. |
 | DOF | Lector del DOF por API | En orden | Su turno del miércoles 09/12 corrió bien. |
-| INDEP | Boletín TFCA por API | En orden | Su turno del viernes 11/12 corrió bien. |
+| INDEP | Boletín TFCA por API | En orden | Su turno de hoy corrió bien. |
 | INDEP | Boletín de la Junta al corriente | En orden | Cotejado hasta la edición 218. |
 | INDEP | Correo diario de INDEP | En orden | El correo de la entrega de hoy consta como enviado y verificado. |
 | INDEP | Integración de tareas programadas (INDEP) | En orden | Su última corrida terminó bien. |
