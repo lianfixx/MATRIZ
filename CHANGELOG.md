@@ -1,5 +1,14 @@
 # Cambios
 
+## 2026-12-14 · Vigilante: relevo de respaldo por API
+
+- Agente: Claude Code (sesión con Emi en Claude Duet)
+- Solicitud: Emi, 14/12/2026, en su canal: «y además hazlo tú en API», además del relevo con suscripción.
+- Cambios: `tools/relevo_api.py` (nivel 2b) entra en «Actualizar la Matriz» solo cuando «Vigilante · relevo» no dejó su latido en su turno, una vez por turno. Reduce la bitácora de cada falla a etiquetas en el runner, decide con Haiku 5.5 (con una regla fija que manda sobre el modelo), relanza hasta dos flujos y le escribe a Emi en su propio Issue con textos fijos. Tope propio de USD 1 al mes. Entrada nueva `relevo_prueba` para una llamada real con asuntos ficticios. Pruebas en `tools/test_relevo_api.py`; `docs/VIGILANTE.md` explica el nivel 2b.
+- Archivos: tools/relevo_api.py, tools/test_relevo_api.py, .github/workflows/actualizar-matriz.yml, docs/VIGILANTE.md, CHANGELOG.md.
+- Verificación: `python3 -m unittest discover -s tools -p 'test_*.py'` → aprobado; `--seco` a varias horas → sin cambios.
+- Pendiente: la prueba real con `relevo_prueba` después de subirlo. «Vigilante · relevo» ya se recreó en Claude Code con sus cuatro repositorios el 14/12 a las 17:12 (primer turno, 19:50).
+
 ## 2026-12-14 · Auditoría: la Matriz deja de copiar el texto de los repositorios del despacho
 
 - Agente: Claude Code (sesión de la revisión semanal, a pedido de Emi)

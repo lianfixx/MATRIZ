@@ -29,6 +29,10 @@ on:
         description: "Prueba del vigilante: AAAA-MM-DDTHH:MM (hora de México); no guarda, relanza una tarea y abre y cierra un aviso de prueba"
         type: string
         default: ""
+      relevo_prueba:
+        description: "Prueba del relevo por API: cualquier texto hace una llamada real con asuntos ficticios (no relanza ni avisa)"
+        type: string
+        default: ""
       rutinas:
         description: "Latido de las rutinas de Claude (JSON que manda «Vigilante · relevo»: solo nombres, horarios, fechas y resultados)"
         type: string
@@ -173,6 +177,21 @@ jobs:
         run: |
           if [ -n "$SIMULACRO" ]; then python3 tools/vigilante.py --simulacro --ahora "$SIMULACRO" | tee -a "$GITHUB_STEP_SUMMARY"
           else python3 tools/vigilante.py | tee -a "$GITHUB_STEP_SUMMARY"; fi
+      # Relevo por API (pedido de Emi, 14/12/2026): entra solo si «Vigilante · relevo» (suscripción) no dejó su
+      # latido en su turno; una vez por turno, con Haiku 5.5 y un tope propio de USD 1 al mes. La bitácora de las
+      # fallas se reduce a etiquetas aquí mismo; en consola solo salen conteos, tokens y costo.
+      - name: Relevo por API (solo si falta el latido de la suscripción)
+        continue-on-error: true
+        timeout-minutes: 4
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LANZADOR_TOKEN: ${{ secrets.LANZADOR_TOKEN }}
+          MATRIZ_TOKEN: ${{ secrets.MATRIZ_TOKEN }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PRUEBA: ${{ inputs.relevo_prueba || '' }}
+        run: |
+          if [ -n "$PRUEBA" ]; then python3 tools/relevo_api.py --prueba | tee -a "$GITHUB_STEP_SUMMARY"
+          else python3 tools/relevo_api.py | tee -a "$GITHUB_STEP_SUMMARY"; fi
       - name: Generar
         env:
           MATRIZ_TOKEN: ${{ secrets.MATRIZ_TOKEN }}

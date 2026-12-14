@@ -10,6 +10,7 @@ Tres niveles, del más barato al más caro.
 | --- | --- | --- | --- | --- |
 | 1 | `tools/vigilante.py`, dentro de «Actualizar la Matriz» | Cada 10 minutos | Revisa todo, relanza lo simple y abre el aviso | Ninguno (sin IA) |
 | 2 | Rutina de Claude «Vigilante · relevo» | A las 07:50 y a las 19:50 | Deja el latido de las rutinas y repara lo que pide criterio | Suscripción |
+| 2b | `tools/relevo_api.py`, dentro de «Actualizar la Matriz» | Solo si el nivel 2 no dejó su latido en su turno | Relanza lo pasajero y le avisa a Emi lo que necesita una persona | API, Haiku 5.5, tope de USD 1 al mes |
 | 3 | Emi | Solo si hace falta | Lo que nadie más puede: llaves, topes de gasto, la suscripción | — |
 
 El resultado al día está en [`automatizaciones/VIGILANTE.md`](../automatizaciones/VIGILANTE.md) (para leer) y en `automatizaciones/vigilante.json` (para las máquinas).
@@ -48,9 +49,27 @@ El correo depende de GitHub: solo llega si la cuenta de Emi vigila este reposito
 
 El panel de la Matriz muestra el mismo semáforo en la tarjeta «Vigilante · tus automatizaciones» de la vista «Hoy», con cada renglón que no está en orden y quién lo atiende. Lo que falla o le toca a Emi sube también a «Necesita tu atención». `tools/generar.py` copia a `matriz.json` solo área, nombre, estado, detalle y quién, pasados por el mismo filtro de datos reservados.
 
-Decidido por Emi el 14/12/2026: avisos por correo con las dos vías (Watch de GitHub, que activa él, y el correo del relevo a su Gmail personal), el Panel de la firma vigilado por `ESTADO_PANEL.json`, la tarjeta en el panel de la Matriz y ningún diagnóstico con la API de Claude.
+Decidido por Emi el 14/12/2026: avisos por correo con las dos vías (Watch de GitHub, que activa él, y el correo del relevo a su Gmail personal), el Panel de la firma vigilado por `ESTADO_PANEL.json`, la tarjeta en el panel de la Matriz y ningún diagnóstico con la API de Claude. El mismo día, más tarde, Emi pidió además un relevo por API («y además hazlo tú en API»): es el nivel 2b, que solo entra cuando falta el relevo de la suscripción.
 
 Lo que necesita a Emi avisa de inmediato: el bucle detenido, una llave o un tope de gasto, un vencimiento, las rutinas de Claude sin señal por más de 30 horas.
+
+## Relevo por API (nivel 2b)
+
+Pedido de Emi el 14/12/2026. Si «Vigilante · relevo» no deja su latido una hora después de su turno (por ejemplo, porque se agotó el límite semanal de la suscripción), `tools/relevo_api.py` entra una sola vez por ese turno, en la misma vuelta de 10 minutos y después del vigilante:
+
+1. Toma de `automatizaciones/vigilante.json` lo que quedó para el relevo o para Emi.
+2. De lo que tiene un flujo que se puede relanzar (tareas del lanzador y `FLUJOS`), lee la bitácora de la última corrida fallida en el runner y la reduce a etiquetas fijas: red, límite, permiso, llave, crédito, código, conflicto. La bitácora no sale del runner.
+3. Le pregunta a Haiku 5.5, con solo identificadores, nombres públicos y etiquetas, si relanzar, avisar a Emi o esperar. Una regla fija manda sobre el modelo: nunca relanza por llave, permiso, crédito o código, ni más de dos flujos por turno. Sin llave, sin respuesta de la API o con el tope del mes usado, decide la regla fija.
+4. Escribe en su propio Issue, «Relevo por API: el relevo de Claude no corrió», con textos fijos (nunca texto del modelo); le llega a Emi por su Watch. El Issue se cierra solo cuando el relevo de la suscripción vuelve a dar señal.
+
+No ve las rutinas de Claude ni el correo; eso queda para el relevo de la suscripción. Usa la llave `ANTHROPIC_API_KEY` y el token del lanzador que ya existen; no crea ni cambia llaves ni topes. Lleva su gasto en `automatizaciones/relevo-api.json` y se detiene solo en USD 1 al mes. Costo esperado: unos USD 0.001 por turno cubierto; aun si faltaran los dos turnos de todos los días, unos USD 0.06 al mes.
+
+```
+python3 tools/relevo_api.py --seco --ahora 2026-12-15T09:00  # qué haría, sin llamar a nadie
+python3 -m unittest tools.test_relevo_api
+```
+
+Prueba real: «Actualizar la Matriz» → Run workflow → `relevo_prueba` con cualquier texto. Hace una llamada a la API con tres asuntos ficticios e imprime solo decisiones, tokens y costo; no relanza ni avisa.
 
 ## Privacidad
 
