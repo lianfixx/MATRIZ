@@ -16,7 +16,7 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 
 | Cerebro | Repos | Esta semana | Sin movimiento | Pendientes | Qué es |
 |---|---|---|---|---|---|
-| [[Castorena]] | 4 | 0 commits | 2 días | 0 | Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP, escritos y monitor del DOF. |
+| [[Castorena]] | 4 | 1 commits | 0 días | 0 | Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP, escritos y monitor del DOF. |
 | [[MILLA ABOGADOS]] | 5 | 0 commits | 40 días | 0 | El despacho de Emi: sitio, asesorías, monitoreo de expedientes, captación e Impulso Libre. |
 | [[Acción Tlalnepantla]] | 1 | 0 commits | 40 días | 0 | Acción Política Juvenil Tlalnepantla (PAN): sitio, formatos, eventos y materiales. |
 | [[Contenido y video]] | 8 | 1 commits | 0 días | 0 | Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio, X, Instagram, TikTok, LinkedIn, la matriz de redes (REDES) e historias de Instagram. |
@@ -27,10 +27,10 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 
 ## Lo último que se hizo
 
+- 14 dic 2026 · **Cerebro-Castorena-** · Libro único 33cfac730f4e: reporte completo y novedades de los ID 5, 6, 11, 12 y 33 · Agente: Claude Code (hilo de la tarea «Reporte oficial de asuntos sin INDEP», con Emi)
 - 11 dic 2026 · **VIDEOS-IA-SKILL-MILLA** · Radar por API con relevo de la suscripción · Agente: Claude Code (subagente en una sesión en la nube; modelo Claude Opus 5.5)
 - 10 dic 2026 · **Cerebro-Castorena-** · Libro único d1c5cb8e9e73: D.A. [expediente] turnado para sentencia (ID 16) · Agente: Claude Code (sesión con Emi; claude-opus-5-5)
 - 10 dic 2026 · **Cerebro-Castorena-** · Libro único af6e5197813c: D.A. [expediente] de Preferencia en Deportes (ID 16) · Agente: Claude Code (sesión con Emi; claude-opus-5-5)
-- 10 dic 2026 · **Cerebro-Castorena-** · Libro único efd2172b6b20: Preferencia en Deportes (ID 16) y búsqueda del ID 15 · Agente: Claude Code (sesión con Emi; claude-opus-5-5)
 - 10 dic 2026 · **dof-juridico-monitor** · Lector por API · la última página en blanco ya no deja la entrega en PARCIAL · Agente: Claude Code (ejecución programada)
 - 10 dic 2026 · **X** · Algoritmo de X por la API: X cambió y falta la llave de la API; le toca a la suscripción · Agente: GitHub Actions (workflow «algoritmo-api.yml», corrida [teléfono]), sin modelo
 - 10 dic 2026 · **X** · Revisión del algoritmo por la API, con relevo de la suscripción · Agente: Claude Code (claude-opus-5-5), subagente de la sesión que coordina los tres flujos por API

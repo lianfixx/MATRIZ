@@ -1,12 +1,11 @@
 # Vigilante de las automatizaciones
 
-Última novedad registrada el 14/12/2026 a las 00:03 (hora de México). 21 en orden, 2 en espera, 0 con atención y 2 con falla.
+Última novedad registrada el 14/12/2026 a las 07:09 (hora de México). 22 en orden, 2 en espera, 0 con atención y 1 con falla.
 
 Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cómo funciona: `docs/VIGILANTE.md`.
 
 ## Qué necesita atención
 
-- **Cierre diario del Cerebro** · Falla (lo toma el relevo de Claude). Falta el cierre de ayer; el último es del jueves 10/12. Desde 11/12 a las 19:50.
 - **Rutinas de Claude (suscripción)** · Falla (necesita a Emi). El relevo de Claude no ha dejado ninguna señal y su turno de las 19:50 de ayer ya pasó; puede que su sesión no alcance los repositorios o la lista de rutinas. Desde 10/12 a las 20:50.
 
 ## Todo lo que se vigila
@@ -14,7 +13,7 @@ Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cóm
 | Área | Qué | Estado | Detalle |
 | --- | --- | --- | --- |
 | Cerebro | Auditoría de hashes del Cerebro | En orden | Su última corrida terminó bien. |
-| Cerebro | Cierre diario del Cerebro | Falla | Falta el cierre de ayer; el último es del jueves 10/12. |
+| Cerebro | Cierre diario del Cerebro | En orden | Último cierre hoy. |
 | Cerebro | Integración de tareas programadas (Cerebro) | En orden | Su última corrida terminó bien. |
 | Claude | Rutinas de Claude (suscripción) | Falla | El relevo de Claude no ha dejado ninguna señal y su turno de las 19:50 de ayer ya pasó; puede que su sesión no alcance los repositorios o la lista de rutinas. |
 | DOF | Lector del DOF por API | En orden | Su turno del miércoles 09/12 corrió bien. |

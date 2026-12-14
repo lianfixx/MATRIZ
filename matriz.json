@@ -13,7 +13,7 @@
           "url": "https://github.com/lianfixx/Cerebro-Castorena-",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-12-10",
+          "ultimo_cambio": "2026-12-14",
           "resumen": "Matriz documental de Emi para Castorena Abogados. Aquí están las cinco tablas de referencia, las versiones recuperadas, las reglas de trabajo y los pendientes.",
           "skills": [
             {
@@ -23,6 +23,12 @@
           ],
           "protocolo": "1.1.0",
           "registro": [
+            {
+              "fecha": "2026-12-14",
+              "titulo": "Libro único 33cfac730f4e: reporte completo y novedades de los ID 5, 6, 11, 12 y 33",
+              "agente": "Claude Code (hilo de la tarea «Reporte oficial de asuntos sin INDEP», con Emi)",
+              "pendiente": "publicar este commit (repositorio público, decisión de Emi); Panel; Escritorio e iCloud; dudas abiertas con Emi."
+            },
             {
               "fecha": "2026-12-10",
               "titulo": "Libro único d1c5cb8e9e73: D.A. [expediente] turnado para sentencia (ID 16)",
@@ -64,12 +70,6 @@
               "titulo": "Libro único 76d494c81404: acuse de firmeza de Visión Comercial (ID 6)",
               "agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
               "pendiente": "promoción al Sexto Colegiado; regenerar el resto del reporte y el Panel; Escritorio e iCloud."
-            },
-            {
-              "fecha": "2026-12-10",
-              "titulo": "Libro único 1c44364af3ca: ADR [expediente] desechado (ID 3)",
-              "agente": "Claude Code (sesión con Emi; claude-opus-5-5)",
-              "pendiente": "originales en la SCJN; regenerar reporte y Panel; Escritorio e iCloud."
             }
           ],
           "actividad": {
@@ -91,10 +91,10 @@
               14,
               13,
               27,
-              0
+              1
             ],
             "actores_60d": {
-              "Claude": 86,
+              "Claude": 87,
               "Emi": 6,
               "ChatGPT · Codex": 1
             }
@@ -2298,11 +2298,11 @@
           60,
           64,
           120,
-          0
+          1
         ],
-        "esta_semana": 0,
+        "esta_semana": 1,
         "semana_pasada": 120,
-        "dias_sin_movimiento": 2,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 1,
@@ -2460,10 +2460,10 @@
       95,
       84,
       132,
-      1
+      2
     ],
     "actores_60d": {
-      "Claude": 650,
+      "Claude": 651,
       "Emi": 454,
       "GitHub Actions": 47,
       "ChatGPT · Codex": 39
