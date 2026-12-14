@@ -2672,7 +2672,7 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-14T08:44:31-0600",
+    "revisado": "2026-12-14T08:50:47-0600",
     "resumen": {
       "ok": 22,
       "pendiente": 1,
@@ -2852,7 +2852,7 @@
         "area": "Claude",
         "nombre": "Rutinas de Claude (suscripción)",
         "estado": "falla",
-        "detalle": "El relevo de Claude no ha dejado ninguna señal y su turno de las 19:50 de ayer ya pasó; puede que su sesión no alcance los repositorios o la lista de rutinas.",
+        "detalle": "El relevo de Claude no ha dejado ninguna señal y su turno de las 07:50 de hoy ya pasó; puede que su sesión no alcance los repositorios o la lista de rutinas.",
         "quien": "emi"
       }
     ]
