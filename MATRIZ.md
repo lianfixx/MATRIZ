@@ -27,6 +27,7 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 
 ## Lo último que se hizo
 
+- 15 dic 2026 · **ACCION-TLALNEPANTLA-** · la rama publicada pasa a la principal · Agente: Claude (claude-fable-5-2)
 - 15 dic 2026 · **ACCION-TLALNEPANTLA-** · estado de la skill al 15 de diciembre · Agente: Claude (claude-fable-5-2)
 - 15 dic 2026 · **X** · Algoritmo de X por la API: X cambió y falta la llave de la API; le toca a la suscripción · Agente: GitHub Actions (workflow «algoritmo-api.yml», corrida [teléfono]), sin modelo
 - 14 dic 2026 · **LinkedIn** · Post del cierre como Enlace Universitario Banxico publicado · Agente: Claude Code (sesión en la nube)
@@ -36,7 +37,6 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 - 10 dic 2026 · **cloudfare** · Entorno Cloudflare por API: no_configurado · Agente: GitHub Actions (scripts/entorno_api.py)
 - 10 dic 2026 · **cloudfare** · Vía API de la revisión semanal de Cloudflare · Agente: Claude Code (subagente, claude-opus-5-5)
 - 6 dic 2026 · **TikTok** · Fuentes de TikTok verificadas · Agente: GitHub Actions (workflow fuentes.yml)
-- 30 nov 2026 · **vicente-diablo** · Sitio publicado en Cloudflare Pages · Agente: Claude Code (claude-opus-5-5)
 
 ## Repositorios nuevos por clasificar
 

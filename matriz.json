@@ -498,39 +498,51 @@
           "registro": [
             {
               "fecha": "2026-12-15",
+              "titulo": "la rama publicada pasa a la principal",
+              "agente": "Claude (claude-fable-5-2)",
+              "pendiente": ""
+            },
+            {
+              "fecha": "2026-12-15",
               "titulo": "estado de la skill al 15 de diciembre",
               "agente": "Claude (claude-fable-5-2)",
               "pendiente": "llevar a `main` la rama publicada, con autorización de Emi."
             },
             {
-              "fecha": "2026-11-04",
-              "titulo": "corrección: puentes de skill con YAML válido",
+              "fecha": "2026-11-30",
+              "titulo": "Pausa de Enlaces APJ 2027 y del registro a comisiones",
               "agente": "Claude Code (sesión en la nube)",
               "pendiente": ""
             },
             {
-              "fecha": "2026-11-04",
-              "titulo": "corrección: flag de push mal formado",
+              "fecha": "2026-11-23",
+              "titulo": "Apertura de Enlaces APJ 2027 comprobada",
+              "agente": "Claude Code (sesión en la nube, tarea programada)",
+              "pendiente": "ninguna prueba con una cuenta real todavía; la primera postulación lo acreditará."
+            },
+            {
+              "fecha": "2026-11-17",
+              "titulo": "Decisiones de Emi sobre cuentas, retiros y evidencias",
               "agente": "Claude Code (sesión en la nube)",
               "pendiente": ""
             },
             {
-              "fecha": "2026-11-04",
-              "titulo": "frenos de git también para Codex, ChatGPT y Gemini",
+              "fecha": "2026-11-16",
+              "titulo": "Panel más rápido y auditoría de interfaz y funcionamiento",
               "agente": "Claude Code (sesión en la nube)",
               "pendiente": ""
             },
             {
-              "fecha": "2026-11-04",
-              "titulo": "arranque común entre IA (protocolo 1.1.0)",
+              "fecha": "2026-11-16",
+              "titulo": "Enlaces APJ 2027 publicado, a la espera de la apertura",
               "agente": "Claude Code (sesión en la nube)",
-              "pendiente": ""
+              "pendiente": "Emi activa Workers Paid antes del 23/11; el 23/11 por la mañana, comprobar en producción que la página muestra las bases, el PDF abre y «Postularme» lleva al formulario, y registrarlo aquí. No se probó con sesión real en producción."
             },
             {
-              "fecha": "2026-11-04",
-              "titulo": "1.1.1 · registro obligatorio y trabajo entre IA",
-              "agente": "Claude Code (sesión en la nube; modelo según la sesión)",
-              "pendiente": "activar los hooks de git en cada copia (`sh ia/instalar.sh`); opcionalmente exigir el check `registro-ia` con protección de rama en GitHub."
+              "fecha": "2026-11-16",
+              "titulo": "Enlaces APJ 2027: correcciones de la auditoría",
+              "agente": "Claude Code (sesión en la nube)",
+              "pendiente": "publicación (migraciones 0017 a 0019, PDF oficial y despliegue) y comprobación en producción."
             }
           ],
           "actividad": {
@@ -547,15 +559,15 @@
             "commits": [
               0,
               9,
-              0,
-              0,
-              0,
-              0,
+              21,
+              10,
+              1,
+              2,
               0,
               1
             ],
             "actores_60d": {
-              "Claude": 8,
+              "Claude": 42,
               "ChatGPT · Codex": 1,
               "Emi": 2
             }
@@ -2383,10 +2395,10 @@
         "semanas": [
           0,
           9,
-          0,
-          0,
-          0,
-          0,
+          21,
+          10,
+          1,
+          2,
           0,
           1
         ],
@@ -2395,7 +2407,7 @@
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
-        "pendientes_de_repos": 1,
+        "pendientes_de_repos": 0,
         "tareas_falladas": 0
       },
       "contenido-y-video": {
@@ -2507,15 +2519,15 @@
     "commits_por_semana": [
       154,
       196,
-      255,
-      91,
-      113,
-      88,
+      276,
+      101,
+      114,
+      90,
       139,
       48
     ],
     "actores_60d": {
-      "Claude": 709,
+      "Claude": 743,
       "Emi": 425,
       "GitHub Actions": 64,
       "ChatGPT · Codex": 39

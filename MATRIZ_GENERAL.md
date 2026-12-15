@@ -62,7 +62,7 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Herramientas | 6 | 3 | 2 | 1 | 0 | 0 |
 | Sitios web | 3 | 0 | 0 | 15 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 709, Emi 425, GitHub Actions 64, ChatGPT · Codex 39.
+Quién trabajó en los últimos 60 días (commits): Claude 743, Emi 425, GitHub Actions 64, ChatGPT · Codex 39.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -145,8 +145,7 @@ Acción Política Juvenil Tlalnepantla (PAN): sitio, formatos, eventos y materia
 
 - **ACCION-TLALNEPANTLA-** (público) · https://github.com/lianfixx/ACCION-TLALNEPANTLA- · último cambio 15 dic 2026
   - Sitio público y administración editorial. Portada, agenda, publicaciones, imágenes, opiniones moderadas y seguimiento de solicitudes. Código React/Vinext con Worker, Cloudflare D1 y R2 a través de Sites.
-  - Último: 15 dic 2026 · estado de la skill al 15 de diciembre · Claude (claude-fable-5-2)
-  - Pendiente: llevar a `main` la rama publicada, con autorización de Emi.
+  - Último: 15 dic 2026 · la rama publicada pasa a la principal · Claude (claude-fable-5-2)
 
 ### Skills instaladas en Claude
 
