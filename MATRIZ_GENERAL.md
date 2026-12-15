@@ -56,13 +56,13 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Castorena | 5 | 25 | 127 | 0 | 0 | 0 |
 | MILLA ABOGADOS | 5 | 0 | 0 | 41 | 0 | 0 |
 | Acción Tlalnepantla | 1 | 1 | 0 | 0 | 0 | 0 |
-| Contenido y video | 8 | 4 | 8 | 0 | 0 | 0 |
+| Contenido y video | 8 | 5 | 8 | 0 | 0 | 0 |
 | Estudio | 2 | 0 | 0 | 20 | 0 | 0 |
 | Productos | 2 | 24 | 2 | 0 | 0 | 0 |
 | Herramientas | 6 | 3 | 2 | 1 | 0 | 0 |
 | Sitios web | 3 | 0 | 0 | 15 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 752, Emi 425, GitHub Actions 64, ChatGPT · Codex 39.
+Quién trabajó en los últimos 60 días (commits): Claude 753, Emi 425, GitHub Actions 64, ChatGPT · Codex 39.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -170,7 +170,8 @@ Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio,
   - Último: 25 nov 2026 · Control automático entre IA (registro y secretos) · claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)
 - **REDES** (público) · https://github.com/lianfixx/REDES · último cambio 15 dic 2026 · skills: matriz-redes
   - La capa de decisión por encima de las skills de cada red (X, LinkedIn, TikTok, Instagram) y de video (Vox Studio, Pizarra Studio, Editor Studio, MILLA Video Studio, Historias Studio). Registra las ideas, decide en qué red y formato sale cada una, arma el calendario de todas…
-  - Último: 25 nov 2026 · .gitignore excluye archivos .env · claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)
+  - Último: 15 dic 2026 · Segundo factor obligatorio y sesión de un día · Claude Code (claude-opus-5-5), tarea «Llevar segundo factor y revisión completa a tus otros paneles» del canal indep-castorena
+  - Pendiente: que Emi escanee el código la próxima vez que entre.
 - **Instagram** (público) · https://github.com/lianfixx/Instagram · último cambio 13 nov 2026 · skills: instagram-studio
   - Skill para planear, redactar, revisar, entregar para publicar y medir los Reels, publicaciones del feed y carruseles de la cuenta personal de Emi en Instagram. Pilares: IA + Derecho en México, estilo de vida y gym y opinión política. Sirve en cualquier IA.
   - Último: 13 nov 2026 · instagram-studio 1.0.1: correcciones de la auditoría independiente · Claude Code (sesión en la nube)

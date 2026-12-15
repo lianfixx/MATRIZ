@@ -59,7 +59,8 @@ La capa de decisión por encima de las skills de cada red (X, LinkedIn, TikTok, 
 
 Skills: `matriz-redes`
 
-Último registro: 25 nov 2026 · .gitignore excluye archivos .env · Agente: claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)
+Último registro: 15 dic 2026 · Segundo factor obligatorio y sesión de un día · Agente: Claude Code (claude-opus-5-5), tarea «Llevar segundo factor y revisión completa a tus otros paneles» del canal indep-castorena
+Pendiente: que Emi escanee el código la próxima vez que entre.
 
 ### Instagram (público)
 

@@ -4,8 +4,9 @@ cerebro: "Contenido y video"
 visibilidad: "público"
 ultimo_cambio: 2026-12-15
 skills: 1
-commits_8_semanas: 95
-ultimo_agente: "claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)"
+commits_8_semanas: 96
+ultimo_agente: "Claude Code (claude-opus-5-5), tarea «Llevar segundo factor y revisión completa a tus otros paneles» del canal indep-castorena"
+pendiente: "que Emi escanee el código la próxima vez que entre."
 github: "https://github.com/lianfixx/REDES"
 tags:
   - "repo"
@@ -27,8 +28,12 @@ La capa de decisión por encima de las skills de cada red (X, LinkedIn, TikTok, 
 
 ## Últimos registros
 
+- 15 dic 2026 · Segundo factor obligatorio y sesión de un día · Agente: Claude Code (claude-opus-5-5), tarea «Llevar segundo factor y revisión completa a tus otros paneles» del canal indep-castorena
 - 25 nov 2026 · .gitignore excluye archivos .env · Agente: claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)
 - 19 nov 2026 · X: responder a un post ya publicado · Agente: Claude Code (sesión en la nube)
 - 19 nov 2026 · Hilo de X: respuestas propias bajo la misma aprobación · Agente: Claude Code (sesión en la nube)
 - 19 nov 2026 · TikTok: DOF 2 (perdón de multas) el martes 24 · Agente: Claude Code (sesión en la nube)
-- 18 nov 2026 · Videos de The Economist: sábado 21 y domingo 22 · Agente: Claude Code (sesión en la nube)
+
+## Pendiente más reciente
+
+que Emi escanee el código la próxima vez que entre.

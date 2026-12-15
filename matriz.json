@@ -872,6 +872,12 @@
           "protocolo": "1.1.0",
           "registro": [
             {
+              "fecha": "2026-12-15",
+              "titulo": "Segundo factor obligatorio y sesión de un día",
+              "agente": "Claude Code (claude-opus-5-5), tarea «Llevar segundo factor y revisión completa a tus otros paneles» del canal indep-castorena",
+              "pendiente": "que Emi escanee el código la próxima vez que entre."
+            },
+            {
               "fecha": "2026-11-25",
               "titulo": ".gitignore excluye archivos .env",
               "agente": "claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)",
@@ -912,12 +918,6 @@
               "titulo": "Claude puede retirar sus propios borradores sin aprobar",
               "agente": "Claude Code (sesión en la nube)",
               "pendiente": "nada."
-            },
-            {
-              "fecha": "2026-11-18",
-              "titulo": "TikTok: cuenta @emiliano_milla_ activa",
-              "agente": "Claude Code (sesión en la nube)",
-              "pendiente": "aprobación de la descripción del DOF; cuenta de Instagram."
             }
           ],
           "actividad": {
@@ -939,11 +939,11 @@
               8,
               6,
               5,
-              2
+              3
             ],
             "actores_60d": {
+              "Claude": 50,
               "GitHub Actions": 45,
-              "Claude": 49,
               "Emi": 1
             }
           }
@@ -2419,14 +2419,14 @@
           18,
           7,
           8,
-          4
+          5
         ],
-        "esta_semana": 4,
+        "esta_semana": 5,
         "semana_pasada": 8,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
-        "pendientes_de_repos": 4,
+        "pendientes_de_repos": 5,
         "tareas_falladas": 2
       },
       "estudio": {
@@ -2524,10 +2524,10 @@
       114,
       90,
       139,
-      57
+      58
     ],
     "actores_60d": {
-      "Claude": 752,
+      "Claude": 753,
       "Emi": 425,
       "GitHub Actions": 64,
       "ChatGPT · Codex": 39
