@@ -2716,12 +2716,12 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-14T13:20:50-0600",
+    "revisado": "2026-12-14T19:51:59-0600",
     "resumen": {
       "ok": 23,
       "pendiente": 1,
-      "atencion": 0,
-      "falla": 1
+      "atencion": 1,
+      "falla": 0
     },
     "chequeos": [
       {
@@ -2895,9 +2895,9 @@
       {
         "area": "Claude",
         "nombre": "Rutinas de Claude (suscripción)",
-        "estado": "falla",
-        "detalle": "El relevo de Claude no ha dejado ninguna señal y su turno de las 07:50 de hoy ya pasó; puede que su sesión no alcance los repositorios o la lista de rutinas.",
-        "quien": "emi"
+        "estado": "atencion",
+        "detalle": "4 de 26 rutinas fallaron o no corrieron en su último turno («Box · aviso de renovación de la conexión con Claude», «Revisión semanal de la Matriz», «Rutina reservada», «Rutina reservada»).",
+        "quien": "relevo"
       }
     ]
   }
