@@ -482,9 +482,9 @@ $("#f-segundo").addEventListener("submit", async (e) => {
   const v = S.vistaSegundo, clave = $("#s-clave")?.value, codigo = $("#s-codigo")?.value;
   try {
     if (v === "inicio" || v === "cambiar") vistaSegundo("escanear", await api("/api/segundo-factor/iniciar", { clave, codigo }));
-    else if (v === "escanear") { const r = await api("/api/segundo-factor/confirmar", { codigo }); S.segundo = r.segundo; S.codigo = true; vistaSegundo("codigos", r); }
-    else if (v === "renovar") { const r = await api("/api/segundo-factor/codigos", { codigo }); S.segundo = r.segundo; vistaSegundo("codigos", r); }
-    else if (v === "codigos") { S.codigosSegundo = null; $("#d-segundo").close(); avisar("Listo, tu segundo factor quedó activo."); }
+    else if (v === "escanear") { const r = await api("/api/segundo-factor/confirmar", { codigo }); S.segundo = r.segundo; S.codigo = true; S.codigosNuevos = false; vistaSegundo("codigos", r); }
+    else if (v === "renovar") { const r = await api("/api/segundo-factor/codigos", { codigo }); S.segundo = r.segundo; S.codigosNuevos = true; vistaSegundo("codigos", r); }
+    else if (v === "codigos") { S.codigosSegundo = null; $("#d-segundo").close(); avisar(S.codigosNuevos ? "Listo, ya tienes códigos nuevos." : "Listo, tu segundo factor quedó activo."); }
   } catch (err) {
     if (err.status === 401 && !err.datos?.error?.match(/código|Código|Contraseña/)) { $("#d-segundo").close(); S.editor = false; pintarSesion(); }
     $("#e-segundo").textContent = err.message;

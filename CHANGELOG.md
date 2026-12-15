@@ -1,12 +1,20 @@
 # Cambios
 
+## 2026-12-15 · Segundo factor: recorrido en navegador y aviso de códigos nuevos
+
+- Agente: Claude Code (claude-opus-5-5)
+- Solicitud: la misma del segundo factor; Emi pidió probar con datos ficticios antes de publicar.
+- Cambios: tras crear códigos de recuperación nuevos el aviso dice «Listo, ya tienes códigos nuevos.» en lugar de que el segundo factor quedó activo.
+- Archivos: panel/app.js, CHANGELOG.md.
+- Verificación: recorrido en navegador con datos ficticios en un servidor local, 29 pasos aprobados (activar, contraseña y código equivocados, entrar con código, código de recuperación de un solo uso, códigos nuevos, cambio de teléfono y vista de teléfono). `node worker/prueba.mjs` → 119 aprobadas.
+
 ## 2026-12-15 · Segundo factor para editar desde el panel
 
 - Agente: Claude Code (claude-opus-5-5)
 - Solicitud: Emi, 15/12/2026, en su canal de Castorena, sobre llevar el segundo factor del Panel de la firma a sus otros paneles: «sí» a la propuesta para la Matriz (código solo para editar; ver sigue público). Indicó probar con datos ficticios y no activarlo en su cuenta real.
 - Cambios: segundo factor con app de autenticación para editar (TOTP de 6 dígitos, 30 segundos, sin reutilizar un código). Mientras Emi no lo active todo sigue igual. Lo activa desde el botón «Segundo factor» del panel con su contraseña y un código QR, y recibe diez códigos de recuperación. Activo, la sesión dura un día, entrar pide contraseña y código y cambiar de teléfono cierra las demás sesiones. Estado en el Durable Object nuevo `SegundoFactor` (migración `v2`). Las sesiones abiertas antes de este cambio piden entrar otra vez.
 - Archivos: worker/index.js, worker/qrcode.js (generador de QR sin dependencias, MIT), worker/prueba.mjs, wrangler.jsonc, panel/index.html, panel/app.js, panel/estilo.css, docs/PANEL.md, CHANGELOG.md.
-- Verificación: `node worker/prueba.mjs` → 119 aprobadas (36 nuevas del segundo factor); `python3 -m unittest discover -s tools -p 'test_*.py'` y `python3 ia/test_guard.py` aprobados. Recorrido en navegador con datos ficticios antes de publicar.
+- Verificación: `node worker/prueba.mjs` → 119 aprobadas (36 nuevas del segundo factor); `python3 -m unittest discover -s tools -p 'test_*.py'` y `python3 ia/test_guard.py` aprobados. Recorrido en navegador con datos ficticios en un servidor local (29 pasos aprobados: activar, código equivocado, entrar con código, código de recuperación de un solo uso, códigos nuevos y cambio de teléfono); el aviso tras crear códigos nuevos ahora dice «Listo, ya tienes códigos nuevos.».
 - Pendiente: que Emi lo active escaneando el código.
 
 ## 2026-12-14 · Seguimiento: el relevo nuevo ya deja su latido
