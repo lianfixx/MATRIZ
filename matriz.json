@@ -873,6 +873,12 @@
           "registro": [
             {
               "fecha": "2026-12-15",
+              "titulo": "Revisión botón por botón y guía del panel",
+              "agente": "Claude Code (claude-opus-5-5), tarea «Llevar segundo factor y revisión completa a tus otros paneles» del canal indep-castorena",
+              "pendiente": "nada."
+            },
+            {
+              "fecha": "2026-12-15",
               "titulo": "Segundo factor obligatorio y sesión de un día",
               "agente": "Claude Code (claude-opus-5-5), tarea «Llevar segundo factor y revisión completa a tus otros paneles» del canal indep-castorena",
               "pendiente": "que Emi escanee el código la próxima vez que entre."
@@ -912,12 +918,6 @@
               "titulo": "Ficha para subir a mano (TikTok e Instagram)",
               "agente": "Claude Code (sesión en la nube)",
               "pendiente": "que tiktok-studio mande `app.ajustes` en sus piezas."
-            },
-            {
-              "fecha": "2026-11-18",
-              "titulo": "Claude puede retirar sus propios borradores sin aprobar",
-              "agente": "Claude Code (sesión en la nube)",
-              "pendiente": "nada."
             }
           ],
           "actividad": {
@@ -939,10 +939,10 @@
               8,
               6,
               5,
-              3
+              5
             ],
             "actores_60d": {
-              "Claude": 50,
+              "Claude": 52,
               "GitHub Actions": 45,
               "Emi": 1
             }
@@ -2419,9 +2419,9 @@
           18,
           7,
           8,
-          5
+          7
         ],
-        "esta_semana": 5,
+        "esta_semana": 7,
         "semana_pasada": 8,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2524,10 +2524,10 @@
       114,
       90,
       139,
-      58
+      60
     ],
     "actores_60d": {
-      "Claude": 753,
+      "Claude": 755,
       "Emi": 425,
       "GitHub Actions": 64,
       "ChatGPT · Codex": 39

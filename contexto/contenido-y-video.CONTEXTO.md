@@ -59,8 +59,8 @@ La capa de decisión por encima de las skills de cada red (X, LinkedIn, TikTok, 
 
 Skills: `matriz-redes`
 
-Último registro: 15 dic 2026 · Segundo factor obligatorio y sesión de un día · Agente: Claude Code (claude-opus-5-5), tarea «Llevar segundo factor y revisión completa a tus otros paneles» del canal indep-castorena
-Pendiente: que Emi escanee el código la próxima vez que entre.
+Último registro: 15 dic 2026 · Revisión botón por botón y guía del panel · Agente: Claude Code (claude-opus-5-5), tarea «Llevar segundo factor y revisión completa a tus otros paneles» del canal indep-castorena
+Pendiente: nada.
 
 ### Instagram (público)
 
