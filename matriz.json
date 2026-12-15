@@ -42,10 +42,10 @@
               14,
               13,
               27,
-              3
+              4
             ],
             "actores_60d": {
-              "Claude": 89,
+              "Claude": 90,
               "Emi": 6,
               "ChatGPT · Codex": 1
             }
@@ -2362,9 +2362,9 @@
           78,
           68,
           127,
-          24
+          25
         ],
-        "esta_semana": 24,
+        "esta_semana": 25,
         "semana_pasada": 127,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2524,10 +2524,10 @@
       114,
       90,
       139,
-      54
+      55
     ],
     "actores_60d": {
-      "Claude": 749,
+      "Claude": 750,
       "Emi": 425,
       "GitHub Actions": 64,
       "ChatGPT · Codex": 39
@@ -2739,7 +2739,7 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-15T12:50:55-0600",
+    "revisado": "2026-12-15T13:03:08-0600",
     "resumen": {
       "ok": 23,
       "pendiente": 1,
@@ -2870,7 +2870,7 @@
         "area": "Cerebro",
         "nombre": "Cierre diario del Cerebro",
         "estado": "ok",
-        "detalle": "Último cierre ayer.",
+        "detalle": "Último cierre hoy.",
         "quien": ""
       },
       {
