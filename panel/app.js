@@ -38,7 +38,7 @@ async function api(ruta, cuerpo) {
     method: "POST", credentials: "same-origin", headers: { "Content-Type": "application/json" }, body: JSON.stringify(cuerpo),
   });
   const j = await r.json().catch(() => ({}));
-  if (!r.ok) throw Object.assign(new Error(j.error || "No se pudo completar."), { status: r.status });
+  if (!r.ok) throw Object.assign(new Error(j.error || "No se pudo completar."), { status: r.status, datos: j });
   return j;
 }
 function chispa(valores, alto = 44, tope = 0) {
@@ -322,11 +322,12 @@ function pintarSesion() {
   b.textContent = S.editor ? "Salir" : "Entrar";
   b.classList.toggle("acento", S.editor);
   b.title = S.editor ? "Estás editando. Toca para cerrar la sesión en este equipo." : "Entra con tu contraseña para editar";
+  $("#b-segundo").hidden = !S.editor;
   vistaHoy();
   if (S.cerebro) vistaCerebro(S.cerebro);
 }
 async function sesion() {
-  try { const s = await api("/api/sesion"); S.editor = !!s.editor; S.configurado = !!s.configurado; } catch { S.editor = false; }
+  try { const s = await api("/api/sesion"); S.editor = !!s.editor; S.configurado = !!s.configurado; S.codigo = !!s.codigo; S.segundo = s.segundo || null; } catch { S.editor = false; }
   pintarSesion();
 }
 
@@ -397,8 +398,16 @@ document.addEventListener("submit", async (e) => {
 function abrirEntrar() {
   if (!S.configurado) return avisar("La edición se activa cuando Emi guarde su contraseña y el token de escritura.");
   $("#e-entrar").textContent = "";
+  mostrarCodigo(S.codigo);
   $("#d-entrar").showModal();
   $("#clave").focus();
+}
+function mostrarCodigo(si) {
+  $("#l-codigo").hidden = $("#codigo").hidden = !si;
+  $("#codigo").required = si;
+  $("#t-entrar").textContent = si
+    ? "Ver la Matriz no pide nada. Para cambiar pendientes, notas o proyectos, escribe tu contraseña y el código de tu app. La sesión dura un día en este equipo."
+    : "Ver la Matriz no pide nada. Para cambiar pendientes, notas o proyectos, escribe tu contraseña. La sesión dura 30 días en este equipo.";
 }
 $("#b-sesion").addEventListener("click", async () => {
   if (!S.editor) return abrirEntrar();
@@ -410,12 +419,76 @@ $("#b-sesion").addEventListener("click", async () => {
 $("#f-entrar").addEventListener("submit", async (e) => {
   e.preventDefault();
   try {
-    await api("/api/entrar", { clave: $("#clave").value });
-    $("#clave").value = "";
+    const r = await api("/api/entrar", { clave: $("#clave").value, codigo: $("#codigo").value });
+    $("#clave").value = $("#codigo").value = "";
     $("#d-entrar").close();
-    S.editor = true; pintarSesion(); avisar("Listo, ya puedes editar.");
+    await sesion();
+    avisar(r.restantes === undefined ? "Listo, ya puedes editar." : `Entraste con un código de recuperación. Te quedan ${r.restantes}.`);
     if (S.cerebro) refrescarTablero(S.cerebro);
-  } catch (err) { $("#e-entrar").textContent = err.message; }
+  } catch (err) {
+    if (err.datos?.pideCodigo) { S.codigo = true; mostrarCodigo(true); $("#codigo").value = ""; $("#codigo").focus(); }
+    $("#e-entrar").textContent = err.message;
+  }
+});
+
+// ---------------------------------------------------------------- segundo factor
+
+const CANCELAR = `<button type="button" class="boton suave" data-cerrar>Cerrar</button>`;
+const campoCodigo = `<label for="s-codigo">Código de tu app</label><input id="s-codigo" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="40" required>`;
+const campoClave = `<label for="s-clave">Contraseña</label><input id="s-clave" type="password" autocomplete="current-password" required>`;
+function vistaSegundo(vista, datos = {}) {
+  S.vistaSegundo = vista;
+  const c = $("#s-cuerpo"), a = $("#s-acciones"), sg = S.segundo || {};
+  $("#e-segundo").textContent = "";
+  if (vista === "inicio") {
+    c.innerHTML = `<p class="tenue">Con el segundo factor, para editar se piden tu contraseña y un código de seis dígitos de una app de autenticación (Google Authenticator, 1Password o Contraseñas del iPhone). Ver la Matriz sigue sin pedir nada. La sesión dura un día.</p>${campoClave}`;
+    a.innerHTML = `${CANCELAR}<button class="boton fuerte">Empezar</button>`;
+  } else if (vista === "activo") {
+    c.innerHTML = `<p>Está activo desde el ${f(new Date(sg.desde).toISOString())}. Te quedan ${sg.restantes} códigos de recuperación.</p>`;
+    a.innerHTML = `${CANCELAR}<button type="button" class="boton suave" data-s="renovar">Códigos nuevos</button><button type="button" class="boton suave" data-s="cambiar">Cambiar de teléfono</button>`;
+  } else if (vista === "cambiar") {
+    c.innerHTML = `<p class="tenue">Escribe tu contraseña y el código que hoy muestra tu app. Después escaneas el código nuevo con el otro teléfono.</p>${campoClave}${campoCodigo}`;
+    a.innerHTML = `${CANCELAR}<button class="boton fuerte">Seguir</button>`;
+  } else if (vista === "renovar") {
+    c.innerHTML = `<p class="tenue">Los códigos de recuperación anteriores dejarán de servir.</p>${campoCodigo}`;
+    a.innerHTML = `${CANCELAR}<button class="boton fuerte">Crear códigos nuevos</button>`;
+  } else if (vista === "escanear") {
+    c.innerHTML = `<p class="tenue">Abre tu app de autenticación, agrega una cuenta y escanea este código. Tienes ${datos.minutos} minutos.</p>
+      <div class="qr">${datos.qr}</div>
+      <p class="tenue">Si no puedes escanearlo, escribe esta clave en la app.</p><p class="clave-manual">${esc(datos.clave)}</p>${campoCodigo}`;
+    a.innerHTML = `${CANCELAR}<button class="boton fuerte">Activar</button>`;
+  } else if (vista === "codigos") {
+    c.innerHTML = `<p>Guarda estos códigos de recuperación. Cada uno sirve una vez si no tienes el teléfono. No se vuelven a mostrar.</p>
+      <ol class="codigos">${datos.codigos.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>
+      <label class="casilla"><input type="checkbox" id="s-guardados"> Ya los guardé en un lugar seguro</label>`;
+    a.innerHTML = `<button type="button" class="boton suave" data-s="copiar">Copiar</button><button class="boton fuerte" id="s-listo" disabled>Listo</button>`;
+    S.codigosSegundo = datos.codigos;
+  }
+  ($("#s-clave") || $("#s-codigo"))?.focus();
+}
+$("#b-segundo").addEventListener("click", () => {
+  vistaSegundo(S.segundo?.activo ? "activo" : "inicio");
+  $("#d-segundo").showModal();
+});
+$("#f-segundo").addEventListener("change", (e) => { if (e.target.id === "s-guardados") $("#s-listo").disabled = !e.target.checked; });
+$("#f-segundo").addEventListener("click", (e) => {
+  const b = e.target.closest("[data-s]");
+  if (!b) return;
+  if (b.dataset.s === "copiar") return copiar(S.codigosSegundo.join("\n"), "Códigos copiados.");
+  vistaSegundo(b.dataset.s);
+});
+$("#f-segundo").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const v = S.vistaSegundo, clave = $("#s-clave")?.value, codigo = $("#s-codigo")?.value;
+  try {
+    if (v === "inicio" || v === "cambiar") vistaSegundo("escanear", await api("/api/segundo-factor/iniciar", { clave, codigo }));
+    else if (v === "escanear") { const r = await api("/api/segundo-factor/confirmar", { codigo }); S.segundo = r.segundo; S.codigo = true; vistaSegundo("codigos", r); }
+    else if (v === "renovar") { const r = await api("/api/segundo-factor/codigos", { codigo }); S.segundo = r.segundo; vistaSegundo("codigos", r); }
+    else if (v === "codigos") { S.codigosSegundo = null; $("#d-segundo").close(); avisar("Listo, tu segundo factor quedó activo."); }
+  } catch (err) {
+    if (err.status === 401 && !err.datos?.error?.match(/código|Código|Contraseña/)) { $("#d-segundo").close(); S.editor = false; pintarSesion(); }
+    $("#e-segundo").textContent = err.message;
+  }
 });
 function abrirProyecto() {
   $("#p-cerebro").innerHTML = S.D.cerebros.map((c) => `<option value="${esc(c.id)}" ${S.cerebro?.id === c.id ? "selected" : ""}>${esc(c.nombre)}</option>`).join("");

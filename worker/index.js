@@ -6,8 +6,10 @@
 // Secretos del Worker: PANEL_CLAVE (contraseña), MATRIZ_ESCRITURA (token de GitHub con escritura solo
 // en MATRIZ), MATRIZ_RESERVADOS (nombres de clientes que nunca se publican) y GANCHO_SECRETO (firma de los
 // avisos de GitHub en /gancho). Sin ellos, todo es solo lectura.
+// Segundo factor (opcional hasta que Emi lo activa desde el panel): Durable Object «SegundoFactor».
 
 import PRIVACIDAD from "../tools/privacidad.json" with { type: "json" };
+import { qrSvg } from "./qrcode.js";
 
 const VERSION = "2.1.0";
 const REPO = "lianfixx/MATRIZ";
@@ -330,19 +332,24 @@ async function iguales(a, b) {
   return d === 0;
 }
 const SESION = "matriz_sesion";
-const DIAS = 30;
+const DIAS = 30; // sin segundo factor
+const DIAS_CON_CODIGO = 1; // con segundo factor la sesión dura un día
 // La firma usa la contraseña y el token de escritura: una cookie filtrada no sirve para adivinar la contraseña,
-// y cambiar cualquiera de los dos cierra todas las sesiones.
+// y cambiar cualquiera de los dos cierra todas las sesiones. La «época» del segundo factor entra en la firma:
+// 0 mientras no está activo; al activarlo o cambiar de teléfono sube y cierra las demás sesiones.
 const llaveSesion = (env) => `${env.PANEL_CLAVE}·${env.MATRIZ_ESCRITURA || ""}·sesión`;
-async function crearSesion(env) {
-  const vence = Date.now() + DIAS * 864e5;
-  return `${vence}.${await hmac(llaveSesion(env), String(vence))}`;
+const duracion = (epoca) => (epoca ? DIAS_CON_CODIGO : DIAS) * 86400;
+async function crearSesion(env, epoca = 0) {
+  const v = `${Date.now() + duracion(epoca) * 1000}.${epoca}`;
+  return `${v}.${await hmac(llaveSesion(env), v)}`;
 }
 async function sesionValida(request, env) {
   if (!env.PANEL_CLAVE) return false;
-  const m = (request.headers.get("Cookie") || "").match(new RegExp(`(?:^|;\\s*)${SESION}=([0-9]+)\\.([0-9a-f]{64})`));
+  const m = (request.headers.get("Cookie") || "").match(new RegExp(`(?:^|;\\s*)${SESION}=([0-9]+)\\.([0-9]+)\\.([0-9a-f]{64})`));
   if (!m || +m[1] < Date.now()) return false;
-  return iguales(m[2], await hmac(llaveSesion(env), m[1]));
+  if (!(await iguales(m[3], await hmac(llaveSesion(env), `${m[1]}.${m[2]}`)))) return false;
+  const e = await segundo(env, "estado");
+  return +m[2] === (e.activo ? e.epoca : 0);
 }
 const cookie = (valor, edad) => `${SESION}=${valor}; Path=/api; HttpOnly; Secure; SameSite=Strict; Max-Age=${edad}`;
 
@@ -375,6 +382,123 @@ async function intentos(request, env, accion) {
   if (fallosLocales.size > 5000) fallosLocales.clear();
   return v.filter((t) => ahora - t < 60e3).length < LIMITE_MIN && v.length < LIMITE_HORA;
 }
+
+// ---------------------------------------------------------------- segundo factor
+// Código de 6 dígitos de una app de autenticación (TOTP, RFC 6238: SHA-1, 30 s, ±1 paso; un código no se usa
+// dos veces). Lo guarda el Durable Object «SegundoFactor», una sola instancia para Emi: la semilla, el último
+// paso usado, las huellas SHA-256 de diez códigos de recuperación y la época de las sesiones. Ver la Matriz
+// nunca lo pide; editar lo pide solo después de que Emi lo activa desde el panel. No hay forma de apagarlo
+// desde el panel: si se pierden el teléfono y los códigos, se borra con una migración del Worker.
+const B32 = "ABCDEFGHIJKLMNOPQRSTUVWXYZ234567";
+const PENDIENTE_MIN = 10;
+function base32(bytes) {
+  let bits = 0, valor = 0, out = "";
+  for (const b of bytes) { valor = (valor << 8) | b; bits += 8; while (bits >= 5) { out += B32[(valor >>> (bits - 5)) & 31]; bits -= 5; } }
+  if (bits > 0) out += B32[(valor << (5 - bits)) & 31];
+  return out;
+}
+function debase32(texto) {
+  const limpio = texto.toUpperCase().replace(/[^A-Z2-7]/g, ""), out = [];
+  let bits = 0, valor = 0;
+  for (const c of limpio) { valor = (valor << 5) | B32.indexOf(c); bits += 5; if (bits >= 8) { out.push((valor >>> (bits - 8)) & 255); bits -= 8; } }
+  return new Uint8Array(out);
+}
+async function totp(secreto, paso) {
+  const k = await crypto.subtle.importKey("raw", debase32(secreto), { name: "HMAC", hash: "SHA-1" }, false, ["sign"]);
+  const c = new Uint8Array(8); let n = paso;
+  for (let i = 7; i >= 0; i--) { c[i] = n & 255; n = Math.floor(n / 256); }
+  const mac = new Uint8Array(await crypto.subtle.sign("HMAC", k, c));
+  const o = mac[19] & 15;
+  return String((((mac[o] & 127) << 24) | (mac[o + 1] << 16) | (mac[o + 2] << 8) | mac[o + 3]) % 1e6).padStart(6, "0");
+}
+const mismo = (a, b) => { let d = a.length ^ b.length; for (let i = 0; i < Math.max(a.length, b.length); i++) d |= (a.charCodeAt(i) || 0) ^ (b.charCodeAt(i) || 0); return d === 0; };
+async function pasoDe(secreto, codigo) {
+  const v = String(codigo ?? "").replace(/\s/g, "");
+  if (!/^\d{6}$/.test(v)) return null;
+  const ahora = Math.floor(Date.now() / 30e3);
+  for (const p of [ahora - 1, ahora, ahora + 1]) if (mismo(await totp(secreto, p), v)) return p;
+  return null;
+}
+const huella = async (t) => hex(await crypto.subtle.digest("SHA-256", enc.encode(t)));
+// Acepta mayúsculas, espacios y guiones, y 0, 1 u 8 en lugar de o, l o b.
+const normalizarRecuperacion = (c) => String(c).toLowerCase().replace(/0/g, "o").replace(/1/g, "l").replace(/8/g, "b").replace(/[^a-z2-7]/g, "");
+async function codigosNuevos() {
+  const codigos = Array.from({ length: 10 }, () => base32(crypto.getRandomValues(new Uint8Array(7))).slice(0, 10).toLowerCase()).map((c) => `${c.slice(0, 5)}-${c.slice(5)}`);
+  return { codigos, huellas: await Promise.all(codigos.map((c) => huella(normalizarRecuperacion(c)))) };
+}
+// Comprueba el código de la app o uno de recuperación y lo gasta. Cambia «s»; quien llama lo guarda.
+async function gastar(s, codigo) {
+  const c = String(codigo ?? "");
+  if (!s.activo || c.length > 40) return null;
+  if (/^\s*\d{3}\s?\d{3}\s*$/.test(c)) {
+    const p = await pasoDe(s.secreto, c);
+    if (p === null || p <= (s.paso ?? -1)) return null;
+    s.paso = p;
+    return { tipo: "app" };
+  }
+  const n = normalizarRecuperacion(c);
+  if (n.length !== 10) return null;
+  const h = await huella(n);
+  if (!s.recuperacion.includes(h)) return null;
+  s.recuperacion = s.recuperacion.filter((x) => x !== h);
+  return { tipo: "recuperacion", restantes: s.recuperacion.length };
+}
+// Toda la lógica que toca el estado vive aquí; el Durable Object la ejecuta de una en una.
+async function operarSegundo(almacen, accion, datos = {}) {
+  const s = (await almacen.get("s")) || { activo: false, epoca: 0, recuperacion: [] };
+  const guardar = () => almacen.put("s", s);
+  const estado = () => ({ activo: !!s.activo, epoca: s.epoca || 0, restantes: s.recuperacion.length, desde: s.desde || null });
+  if (accion === "estado") return estado();
+  if (accion === "iniciar") {
+    if (s.activo && !(await gastar(s, datos.codigo))) return { error: "codigo" };
+    s.pendiente = base32(crypto.getRandomValues(new Uint8Array(20)));
+    s.pendiente_hasta = Date.now() + PENDIENTE_MIN * 60e3;
+    await guardar();
+    return { secreto: s.pendiente };
+  }
+  if (accion === "confirmar") {
+    if (!s.pendiente || Date.now() > s.pendiente_hasta) return { error: "vencido" };
+    const p = await pasoDe(s.pendiente, datos.codigo);
+    if (p === null) return { error: "codigo" };
+    const { codigos, huellas } = await codigosNuevos();
+    Object.assign(s, { activo: true, secreto: s.pendiente, paso: p, recuperacion: huellas, desde: Date.now(), epoca: (s.epoca || 0) + 1 });
+    delete s.pendiente; delete s.pendiente_hasta;
+    await guardar();
+    return { codigos, ...estado() };
+  }
+  if (accion === "verificar") {
+    const r = await gastar(s, datos.codigo);
+    if (!r) return { ok: false };
+    await guardar();
+    return { ok: true, ...r, epoca: s.epoca };
+  }
+  if (accion === "codigos") {
+    if (!(await gastar(s, datos.codigo))) return { error: "codigo" };
+    const { codigos, huellas } = await codigosNuevos();
+    s.recuperacion = huellas;
+    await guardar();
+    return { codigos, ...estado() };
+  }
+  return { error: "accion" };
+}
+export class SegundoFactor {
+  constructor(state) { this.state = state; }
+  async fetch(request) {
+    const accion = new URL(request.url).pathname.slice(1);
+    let datos = {};
+    try { datos = await request.json(); } catch {}
+    return Response.json(await operarSegundo(this.state.storage, accion, datos));
+  }
+}
+const memoriaLocal = new Map(); // sin el binding (pruebas locales)
+const almacenLocal = { get: async (k) => structuredClone(memoriaLocal.get(k)), put: async (k, v) => { memoriaLocal.set(k, structuredClone(v)); } };
+async function segundo(env, accion, datos = {}) {
+  if (!env.SEGUNDO) return operarSegundo(almacenLocal, accion, datos);
+  const r = await env.SEGUNDO.get(env.SEGUNDO.idFromName("emi")).fetch(`https://segundo/${accion}`, { method: "POST", body: JSON.stringify(datos) });
+  return r.json();
+}
+const uriApp = (secreto) => `otpauth://totp/Matriz:Emi?secret=${secreto}&issuer=Matriz&algorithm=SHA1&digits=6&period=30`;
+const agrupar = (secreto) => secreto.match(/.{1,4}/g).join(" ");
 
 // ---------------------------------------------------------------- GitHub (escritura del tablero)
 
@@ -520,20 +644,58 @@ async function api(request, env, url) {
     if (!esObjeto(cuerpo)) return json({ error: "JSON inválido." }, 400);
   }
 
-  if (ruta === "/api/sesion" && request.method === "GET") return json({ editor: await sesionValida(request, env), configurado });
+  const fallo = async (mensaje, extra = {}) => {
+    await intentos(request, env, "fallo");
+    await new Promise((r) => setTimeout(r, 800)); // frena a quien intente adivinar
+    return json({ error: mensaje, ...extra }, 401);
+  };
+  const bloqueado = async () => !(await intentos(request, env, "estado"));
+  const MUCHOS = () => json({ error: "Demasiados intentos fallidos. Espera un rato." }, 429, { "Retry-After": "60" });
+
+  if (ruta === "/api/sesion" && request.method === "GET") {
+    const editor = await sesionValida(request, env);
+    const e = configurado ? await segundo(env, "estado") : { activo: false, restantes: 0 };
+    return json({ editor, configurado, codigo: e.activo, ...(editor ? { segundo: { activo: e.activo, restantes: e.restantes, desde: e.desde } } : {}) });
+  }
   if (ruta === "/api/entrar" && request.method === "POST") {
     if (!configurado) return json({ error: "La edición todavía no está activada: faltan la contraseña o el token de escritura." }, 503);
-    if (!(await intentos(request, env, "estado"))) return json({ error: "Demasiados intentos fallidos. Espera un rato." }, 429, { "Retry-After": "60" });
-    if (!(await iguales(String(cuerpo.clave ?? ""), env.PANEL_CLAVE))) {
-      await intentos(request, env, "fallo");
-      await new Promise((r) => setTimeout(r, 800)); // frena a quien intente adivinar
-      return json({ error: "Contraseña incorrecta." }, 401);
-    }
-    return json({ editor: true }, 200, { "Set-Cookie": cookie(await crearSesion(env), DIAS * 86400) });
+    if (await bloqueado()) return MUCHOS();
+    if (!(await iguales(String(cuerpo.clave ?? ""), env.PANEL_CLAVE))) return fallo("Contraseña incorrecta.");
+    const e = await segundo(env, "estado");
+    if (!e.activo) return json({ editor: true }, 200, { "Set-Cookie": cookie(await crearSesion(env, 0), duracion(0)) });
+    if (!String(cuerpo.codigo ?? "").trim()) return json({ error: "Escribe el código de tu app.", pideCodigo: true }, 401);
+    const v = await segundo(env, "verificar", { codigo: String(cuerpo.codigo) });
+    if (!v.ok) return fallo("Código incorrecto o ya usado. Espera el siguiente.", { pideCodigo: true });
+    return json({ editor: true, ...(v.tipo === "recuperacion" ? { restantes: v.restantes } : {}) }, 200, { "Set-Cookie": cookie(await crearSesion(env, v.epoca), duracion(v.epoca)) });
   }
   if (ruta === "/api/salir" && request.method === "POST") return json({ editor: false }, 200, { "Set-Cookie": cookie("", 0) });
 
   if (!(await sesionValida(request, env))) return json({ error: "Entra con tu contraseña para editar." }, 401);
+
+  // Segundo factor: activar, cambiar de teléfono y códigos de recuperación nuevos (con la sesión abierta).
+  if (ruta.startsWith("/api/segundo-factor/") && request.method === "POST") {
+    if (await bloqueado()) return MUCHOS();
+    const paso = ruta.slice("/api/segundo-factor/".length);
+    if (paso === "iniciar") {
+      if (!(await iguales(String(cuerpo.clave ?? ""), env.PANEL_CLAVE))) return fallo("Contraseña incorrecta.");
+      const r = await segundo(env, "iniciar", { codigo: String(cuerpo.codigo ?? "") });
+      if (r.error) return fallo("El código de tu app actual no es correcto.");
+      return json({ qr: qrSvg(uriApp(r.secreto)), clave: agrupar(r.secreto), minutos: PENDIENTE_MIN });
+    }
+    if (paso === "confirmar") {
+      const r = await segundo(env, "confirmar", { codigo: String(cuerpo.codigo ?? "") });
+      if (r.error === "vencido") return json({ error: "Pasaron más de diez minutos. Empieza de nuevo." }, 410);
+      if (r.error) return fallo("Ese código no coincide. Revisa la hora del teléfono y escribe el que se ve ahora.");
+      return json({ codigos: r.codigos, segundo: { activo: true, restantes: r.restantes, desde: r.desde } }, 200, { "Set-Cookie": cookie(await crearSesion(env, r.epoca), duracion(r.epoca)) });
+    }
+    if (paso === "codigos") {
+      const r = await segundo(env, "codigos", { codigo: String(cuerpo.codigo ?? "") });
+      if (r.error) return fallo("Código incorrecto o ya usado.");
+      return json({ codigos: r.codigos, segundo: { activo: true, restantes: r.restantes, desde: r.desde } });
+    }
+    return json({ error: "No encontrado." }, 404);
+  }
+
   const D = await datos(env, url);
 
   const mt = ruta.match(/^\/api\/tablero\/([a-z0-9-]+)$/);
@@ -638,4 +800,4 @@ export default {
   },
 };
 
-export { atender, HERRAMIENTAS, parsearTablero, serializarTablero, aplicar, pareceDatoDeCliente };
+export { atender, HERRAMIENTAS, parsearTablero, serializarTablero, aplicar, pareceDatoDeCliente, operarSegundo, totp };

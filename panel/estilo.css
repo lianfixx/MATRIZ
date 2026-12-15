@@ -205,3 +205,12 @@ button.fila:hover .nombre { text-decoration: underline; text-decoration-color: v
 .chequeo p { margin: 8px 0 0; font-size: 13px; color: var(--tenue); line-height: 1.5; }
 .chequeo p b { color: var(--tinta); font-weight: 600; }
 @media (prefers-reduced-motion: reduce) { .escudo.late .anillo { animation: none; } }
+
+/* Segundo factor */
+.segundo { display: flex; flex-direction: column; gap: 8px; }
+.segundo .qr { width: min(100%, 220px); align-self: center; background: #fff; border-radius: 12px; padding: 6px; }
+.segundo .qr svg { display: block; width: 100%; height: auto; }
+.clave-manual { font: 600 15px ui-monospace, SFMono-Regular, Menlo, monospace; letter-spacing: .06em; user-select: all; word-break: break-all; }
+.codigos { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 16px; margin: 4px 0 8px; padding-left: 22px; font: 500 14px ui-monospace, SFMono-Regular, Menlo, monospace; }
+.casilla { display: flex; gap: 8px; align-items: center; color: var(--tinta) !important; font-size: 13.5px !important; }
+.casilla input { width: auto !important; }

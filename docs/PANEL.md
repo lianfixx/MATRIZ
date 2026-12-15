@@ -47,6 +47,7 @@ La Matriz es pública: el panel rechaza textos que parecen datos de cliente (nom
 ## Seguridad
 
 - Contraseña propia (`PANEL_CLAVE`). La sesión dura 30 días en ese equipo: cookie `HttpOnly`, `Secure`, `SameSite=Strict`, firmada. Un intento fallido espera 800 ms. «Salir» la cierra.
+- Segundo factor (desde el 15/12/2026, lo activa Emi). Con la sesión abierta, «Segundo factor» pide la contraseña, muestra un código QR y una clave manual para la app de autenticación y, con el primer código correcto, lo deja activo y entrega diez códigos de recuperación de un solo uso. Desde entonces editar pide contraseña y código de seis dígitos, la sesión dura un día y cualquier sesión abierta antes se cierra. En el mismo botón se cambia de teléfono (contraseña y código actual) o se piden códigos de recuperación nuevos. Un código no se usa dos veces. La semilla, el último código usado y las huellas de los códigos de recuperación viven en el Durable Object `SegundoFactor` del Worker, nunca en el repositorio. Ver la Matriz y el conector MCP no lo piden. Si se pierden el teléfono y los códigos, se borra con una migración del Worker que elimine esa clase.
 - El Worker escribe con un token de GitHub que solo puede tocar `lianfixx/MATRIZ` (`MATRIZ_ESCRITURA`) y solo los archivos `tablero/` y `proyectos/`. Revisa el origen de cada petición.
 - Encabezados: CSP estricta (solo código del propio panel), sin marcos, sin cámara, micrófono ni ubicación, no indexar.
 - three.js se sirve desde el propio panel; no se carga nada de terceros.

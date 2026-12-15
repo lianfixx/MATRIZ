@@ -172,6 +172,64 @@ ok(bloqueado, "límite de intentos de contraseña (contador local)");
   ok(pedidos === 1, "sin token, el reloj no hace nada");
   globalThis.fetch = fv;
 }
+// Segundo factor (Durable Object simulado; cada petición desde otra IP para no tocar el límite de intentos)
+{
+  const mem = new Map(); const obj = new mod.SegundoFactor({ storage: { get: async (k) => structuredClone(mem.get(k)), put: async (k, v) => mem.set(k, structuredClone(v)) } });
+  const envS = { ...env, SEGUNDO: { idFromName: (x) => x, get: () => ({ fetch: (u, o) => obj.fetch(new Request(u, o)) }) } };
+  let ipN = 0;
+  const p2 = async (ruta, metodo = "GET", cuerpo, galleta = "") => {
+    const h = { "Content-Type": "application/json", Origin: "https://matriz.test", "CF-Connecting-IP": `198.51.100.${++ipN}` };
+    if (galleta) h.Cookie = galleta;
+    const res = await mod.default.fetch(new Request("https://matriz.test" + ruta, { method: metodo, headers: h, body: cuerpo ? JSON.stringify(cuerpo) : undefined }), envS);
+    return [res.status, await res.json(), res.headers.get("Set-Cookie")];
+  };
+  const paso = () => Math.floor(Date.now() / 30e3);
+  let [a, b, c] = await p2("/api/entrar", "POST", { clave: "clave-de-prueba" });
+  ok(a === 200 && /Max-Age=2592000/.test(c), "sin segundo factor la sesión sigue igual (30 días)");
+  const g0 = c.split(";")[0];
+  [a, b] = await p2("/api/sesion", "GET", null, g0); ok(b.editor && b.segundo.activo === false && b.codigo === false, "estado inactivo");
+  [a] = await p2("/api/segundo-factor/iniciar", "POST", { clave: "mala" }, g0); ok(a === 401, "activar pide la contraseña");
+  [a] = await p2("/api/segundo-factor/iniciar", "POST", { clave: "clave-de-prueba" }); ok(a === 401, "activar pide sesión");
+  [a, b] = await p2("/api/segundo-factor/iniciar", "POST", { clave: "clave-de-prueba" }, g0);
+  ok(a === 200 && b.qr.startsWith("<svg") && /^[A-Z2-7 ]{32,}$/.test(b.clave) && b.minutos === 10, "QR y clave manual");
+  let secreto = b.clave.replace(/ /g, "");
+  const bueno = await mod.totp(secreto, paso());
+  [a] = await p2("/api/segundo-factor/confirmar", "POST", { codigo: bueno === "000000" ? "111111" : "000000" }, g0); ok(a === 401, "código equivocado no activa");
+  [a, b, c] = await p2("/api/segundo-factor/confirmar", "POST", { codigo: bueno }, g0);
+  ok(a === 200 && b.codigos.length === 10 && new Set(b.codigos).size === 10 && /Max-Age=86400/.test(c), "activa, diez códigos y sesión de un día");
+  const recuperacion = b.codigos; const g1 = c.split(";")[0];
+  [a] = await p2("/api/tablero/castorena", "GET", null, g0); ok(a === 401, "activarlo cierra las sesiones anteriores");
+  [a] = await p2("/api/tablero/castorena", "GET", null, g1); ok(a === 200, "la sesión nueva edita");
+  [a, b] = await p2("/api/sesion"); ok(b.codigo === true && b.editor === false && !b.segundo, "el panel sabe que pide código, sin más datos");
+  [a, b] = await p2("/api/entrar", "POST", { clave: "clave-de-prueba" }); ok(a === 401 && b.pideCodigo, "sin código no entra");
+  [a, b] = await p2("/api/entrar", "POST", { clave: "mala", codigo: await mod.totp(secreto, paso() + 1) }); ok(a === 401 && !b.pideCodigo, "contraseña mala con código no entra");
+  [a] = await p2("/api/entrar", "POST", { clave: "clave-de-prueba", codigo: bueno }); ok(a === 401, "el código del alta no se reutiliza");
+  const siguiente = await mod.totp(secreto, paso() + 1);
+  [a, b, c] = await p2("/api/entrar", "POST", { clave: "clave-de-prueba", codigo: siguiente.slice(0, 3) + " " + siguiente.slice(3) });
+  ok(a === 200 && /Max-Age=86400/.test(c), "entra con contraseña y código");
+  [a] = await p2("/api/entrar", "POST", { clave: "clave-de-prueba", codigo: siguiente }); ok(a === 401, "un código no sirve dos veces");
+  [a] = await p2("/api/entrar", "POST", { clave: "clave-de-prueba", codigo: await mod.totp(secreto, paso() - 1) }); ok(a === 401, "un código anterior al último usado no sirve");
+  [a, b] = await p2("/api/entrar", "POST", { clave: "clave-de-prueba", codigo: recuperacion[0].toUpperCase().replace("-", " ") });
+  ok(a === 200 && b.restantes === 9, "código de recuperación sirve y avisa cuántos quedan");
+  [a] = await p2("/api/entrar", "POST", { clave: "clave-de-prueba", codigo: recuperacion[0] }); ok(a === 401, "código de recuperación de un solo uso");
+  [a, b] = await p2("/api/segundo-factor/codigos", "POST", { codigo: recuperacion[1] }, g1);
+  ok(a === 200 && b.codigos.length === 10 && b.segundo.restantes === 10, "códigos nuevos");
+  const nuevos = b.codigos;
+  [a] = await p2("/api/entrar", "POST", { clave: "clave-de-prueba", codigo: recuperacion[2] }); ok(a === 401, "los códigos anteriores dejan de servir");
+  [a] = await p2("/api/segundo-factor/iniciar", "POST", { clave: "clave-de-prueba", codigo: "123456" }, g1); ok(a === 401, "cambiar de teléfono pide el código actual");
+  [a, b] = await p2("/api/segundo-factor/iniciar", "POST", { clave: "clave-de-prueba", codigo: nuevos[0] }, g1); ok(a === 200, "cambiar de teléfono con código de recuperación");
+  const secreto2 = b.clave.replace(/ /g, "");
+  ok(secreto2 !== secreto, "semilla nueva");
+  [a, b, c] = await p2("/api/segundo-factor/confirmar", "POST", { codigo: await mod.totp(secreto2, paso()) }, g1);
+  ok(a === 200 && b.codigos.length === 10, "teléfono nuevo activo");
+  const g2 = c.split(";")[0];
+  [a] = await p2("/api/tablero/castorena", "GET", null, g1); ok(a === 401, "cambiar de teléfono cierra las otras sesiones");
+  [a] = await p2("/api/tablero/castorena", "GET", null, g2); ok(a === 200, "y deja abierta la de este equipo");
+  [a] = await p2("/api/entrar", "POST", { clave: "clave-de-prueba", codigo: await mod.totp(secreto, paso() + 1) }); ok(a === 401, "la app vieja ya no sirve");
+  [a] = await p2("/api/tablero/castorena", "GET", null, "matriz_sesion=99999999999999." + "a".repeat(64)); ok(a === 401, "una cookie con el formato anterior no sirve");
+  [a] = await p2("/api/segundo-factor/confirmar", "POST", { codigo: "123456" }, g2); ok(a === 410, "sin alta pendiente, confirmar no hace nada");
+  ok(!JSON.stringify([...mem.values()]).includes(recuperacion[3]), "los códigos de recuperación se guardan solo como huella");
+}
 const sinConf = await mod.default.fetch(new Request("https://matriz.test/api/entrar", { method: "POST", headers: { "Content-Type": "application/json" }, body: "{}" }), { ASSETS });
 ok(sinConf.status === 503, "sin secretos la edición está apagada");
 

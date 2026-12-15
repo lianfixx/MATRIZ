@@ -25,6 +25,7 @@
     <button class="boton suave redondo" id="b-ayuda" type="button" aria-label="Cómo funciona" title="Cómo funciona">?</button>
     <button class="boton suave" id="b-buscar" type="button" aria-keyshortcuts="Meta+K">Buscar<kbd>⌘K</kbd></button>
     <button class="boton suave" id="b-copiar" type="button" title="Copia la Matriz General completa para pegarla en cualquier IA">Copiar para una IA</button>
+    <button class="boton suave" id="b-segundo" type="button" hidden>Segundo factor</button>
     <button class="boton" id="b-sesion" type="button">Entrar</button>
   </div>
 </header>
@@ -42,11 +43,22 @@
 <dialog id="d-entrar" class="dialogo">
   <form id="f-entrar" class="formulario">
     <h2>Entrar para editar</h2>
-    <p class="tenue">Ver la Matriz no pide nada. Para cambiar pendientes, notas o proyectos, escribe tu contraseña. La sesión dura 30 días en este equipo.</p>
+    <p class="tenue" id="t-entrar">Ver la Matriz no pide nada. Para cambiar pendientes, notas o proyectos, escribe tu contraseña. La sesión dura 30 días en este equipo.</p>
     <label for="clave">Contraseña</label>
     <input id="clave" type="password" autocomplete="current-password" required>
+    <label for="codigo" id="l-codigo" hidden>Código de tu app</label>
+    <input id="codigo" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="40" hidden>
     <p class="error" id="e-entrar" role="alert"></p>
     <div class="acciones"><button type="button" class="boton suave" data-cerrar>Cancelar</button><button class="boton fuerte">Entrar</button></div>
+  </form>
+</dialog>
+
+<dialog id="d-segundo" class="dialogo">
+  <form id="f-segundo" class="formulario">
+    <h2>Segundo factor</h2>
+    <div id="s-cuerpo" class="segundo"></div>
+    <p class="error" id="e-segundo" role="alert"></p>
+    <div class="acciones" id="s-acciones"></div>
   </form>
 </dialog>
 

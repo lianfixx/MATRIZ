@@ -7,8 +7,9 @@
   // Límite exacto de intentos fallidos de contraseña del panel (Durable Object «Intentos», plan gratis).
   // Reloj de respaldo: cada 10 minutos pide la actualización de la Matriz (además de los avisos de GitHub).
   "triggers": { "crons": ["*/10 * * * *"] },
-  "durable_objects": { "bindings": [{ "name": "INTENTOS", "class_name": "Intentos" }] },
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Intentos"] }],
+  // Segundo factor de Emi para editar (una sola instancia, «SegundoFactor»).
+  "durable_objects": { "bindings": [{ "name": "INTENTOS", "class_name": "Intentos" }, { "name": "SEGUNDO", "class_name": "SegundoFactor" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Intentos"] }, { "tag": "v2", "new_sqlite_classes": ["SegundoFactor"] }],
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
