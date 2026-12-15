@@ -1351,7 +1351,7 @@
           "url": "https://github.com/lianfixx/PANEL-FIRMA-",
           "visibilidad": "privado",
           "leido": true,
-          "ultimo_cambio": "2026-12-14",
+          "ultimo_cambio": "2026-12-15",
           "resumen": "",
           "skills": [],
           "protocolo": "",
@@ -1375,10 +1375,10 @@
               0,
               5,
               2,
-              15
+              16
             ],
             "actores_60d": {
-              "Claude": 26,
+              "Claude": 27,
               "GitHub Actions": 1,
               "ChatGPT · Codex": 3
             }
@@ -1504,10 +1504,10 @@
               2,
               0,
               0,
-              2
+              3
             ],
             "actores_60d": {
-              "Claude": 9,
+              "Claude": 10,
               "Emi": 6,
               "ChatGPT · Codex": 1
             }
@@ -2430,11 +2430,11 @@
           1,
           5,
           2,
-          15
+          16
         ],
-        "esta_semana": 15,
+        "esta_semana": 16,
         "semana_pasada": 2,
-        "dias_sin_movimiento": 0,
+        "dias_sin_movimiento": -1,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2449,9 +2449,9 @@
           12,
           2,
           2,
-          2
+          3
         ],
-        "esta_semana": 2,
+        "esta_semana": 3,
         "semana_pasada": 2,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2497,10 +2497,10 @@
       113,
       88,
       139,
-      28
+      30
     ],
     "actores_60d": {
-      "Claude": 694,
+      "Claude": 696,
       "Emi": 432,
       "GitHub Actions": 59,
       "ChatGPT · Codex": 39
