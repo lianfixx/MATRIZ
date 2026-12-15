@@ -2,9 +2,9 @@
 tipo: "repo"
 cerebro: "Castorena"
 visibilidad: "público"
-ultimo_cambio: 2026-12-10
+ultimo_cambio: 2026-12-15
 skills: 1
-commits_8_semanas: 44
+commits_8_semanas: 45
 github: "https://github.com/lianfixx/dof-juridico-monitor"
 tags:
   - "repo"
@@ -14,7 +14,7 @@ generado: "tools/generar.py · no editar a mano: se reescribe cada día"
 
 # dof-juridico-monitor
 
-Cerebro: [[Castorena]] · público · último cambio: 10 dic 2026
+Cerebro: [[Castorena]] · público · último cambio: 15 dic 2026
 
 [Abrir en GitHub](https://github.com/lianfixx/dof-juridico-monitor)
 

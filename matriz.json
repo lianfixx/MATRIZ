@@ -139,7 +139,7 @@
           "url": "https://github.com/lianfixx/dof-juridico-monitor",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-12-10",
+          "ultimo_cambio": "2026-12-15",
           "resumen": "",
           "skills": [
             {
@@ -168,10 +168,10 @@
               24,
               6,
               1,
-              0
+              1
             ],
             "actores_60d": {
-              "Claude": 43,
+              "Claude": 44,
               "ChatGPT · Codex": 1,
               "Emi": 47
             }
@@ -2344,9 +2344,9 @@
           78,
           68,
           127,
-          16
+          17
         ],
-        "esta_semana": 16,
+        "esta_semana": 17,
         "semana_pasada": 127,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2506,10 +2506,10 @@
       113,
       88,
       139,
-      39
+      40
     ],
     "actores_60d": {
-      "Claude": 701,
+      "Claude": 702,
       "Emi": 427,
       "GitHub Actions": 63,
       "ChatGPT · Codex": 39
