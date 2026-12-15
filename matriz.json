@@ -1,5 +1,5 @@
 {
-  "actualizada": "2026-12-14",
+  "actualizada": "2026-12-15",
   "propietario": "lianfixx",
   "panel": "https://matriz.milla-abogados.workers.dev",
   "cerebros": [
@@ -2348,7 +2348,7 @@
         ],
         "esta_semana": 14,
         "semana_pasada": 127,
-        "dias_sin_movimiento": -1,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2367,7 +2367,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 0,
-        "dias_sin_movimiento": 40,
+        "dias_sin_movimiento": 41,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2386,7 +2386,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 0,
-        "dias_sin_movimiento": 40,
+        "dias_sin_movimiento": 41,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2405,7 +2405,7 @@
         ],
         "esta_semana": 2,
         "semana_pasada": 8,
-        "dias_sin_movimiento": -1,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 4,
@@ -2424,7 +2424,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 0,
-        "dias_sin_movimiento": 19,
+        "dias_sin_movimiento": 20,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2443,7 +2443,7 @@
         ],
         "esta_semana": 17,
         "semana_pasada": 2,
-        "dias_sin_movimiento": -1,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2462,7 +2462,7 @@
         ],
         "esta_semana": 3,
         "semana_pasada": 2,
-        "dias_sin_movimiento": 0,
+        "dias_sin_movimiento": 1,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 1,
@@ -2481,7 +2481,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 0,
-        "dias_sin_movimiento": 14,
+        "dias_sin_movimiento": 15,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 1,
@@ -2519,36 +2519,36 @@
         "nombre": "Renovación de la conexión Claude–box",
         "fecha": "2027-01-07",
         "nota": "Intento automático mensual; si Google pide verificación, Emi la aprueba en el iPhone.",
-        "dias": 24
+        "dias": 23
       },
       {
         "nombre": "Token de GitHub «MATRIZ lectura»",
         "fecha": "2027-02-09",
         "nota": "Regenerarlo y guardarlo en el secreto MATRIZ_TOKEN.",
-        "dias": 57
+        "dias": 56
       },
       {
         "nombre": "Token de GitHub «MATRIZ escritura» (edición desde el panel)",
         "fecha": "2027-11-12",
         "nota": "Solo lianfixx/MATRIZ, Contents lectura y escritura. Regenerarlo y guardarlo en el secreto MATRIZ_ESCRITURA; si vence, el panel se ve pero no edita.",
-        "dias": 333
+        "dias": 332
       },
       {
         "nombre": "Llave de GitHub «Matriz administración (Claude)»",
         "fecha": "2027-11-12",
         "nota": "En la computadora virtual (~/.config/matriz/github-admin). Secretos, variables y workflows de los repositorios de Emi; no lee código. Regenerarla en GitHub con los mismos permisos.",
-        "dias": 333
+        "dias": 332
       },
       {
         "nombre": "Llave de Cloudflare «Matriz administración (Claude)»",
         "fecha": "2027-11-12",
         "nota": "En la computadora virtual (~/.config/matriz/cloudflare-admin). Solo «Tokens de API: Editar». Regenerarla con la plantilla «Crear tokens adicionales».",
-        "dias": 333
+        "dias": 332
       }
     ]
   },
   "guardian": {
-    "fecha": "2026-12-14",
+    "fecha": "2026-12-15",
     "puntaje": 46,
     "veredicto": "En riesgo",
     "chequeos": {
@@ -2609,9 +2609,9 @@
         "nombre": "Datos de clientes y personales expuestos",
         "estado": "En riesgo",
         "conteo": {
-          "critico": 97,
-          "alto": 178,
-          "bajo": 37
+          "critico": 99,
+          "alto": 181,
+          "bajo": 38
         },
         "por_que": "Expedientes, CURP, RFC, teléfonos o nombres de clientes en un repositorio público violan el secreto profesional y la protección de datos personales, aunque sea en un archivo viejo.",
         "como": "Saca el dato del archivo (o vuelve privado el repositorio) y agrega el nombre del cliente al secreto MATRIZ_RESERVADOS. Si estuvo en el historial de un repositorio público, considéralo visto."
@@ -2713,11 +2713,15 @@
       {
         "fecha": "2026-12-14",
         "puntaje": 46
+      },
+      {
+        "fecha": "2026-12-15",
+        "puntaje": 46
       }
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-14T21:20:52-0600",
+    "revisado": "2026-12-15T00:02:26-0600",
     "resumen": {
       "ok": 23,
       "pendiente": 1,
@@ -2736,28 +2740,28 @@
         "area": "DOF",
         "nombre": "Lector del DOF por API",
         "estado": "ok",
-        "detalle": "En su turno de hoy la API no corrió bien, pero el trabajo sí quedó hecho.",
+        "detalle": "En su turno de ayer la API no corrió bien, pero el trabajo sí quedó hecho.",
         "quien": ""
       },
       {
         "area": "INDEP",
         "nombre": "Seguimiento INDEP por API",
         "estado": "ok",
-        "detalle": "Su turno de hoy corrió bien.",
+        "detalle": "Su turno de ayer corrió bien.",
         "quien": ""
       },
       {
         "area": "INDEP",
         "nombre": "Boletín TFCA por API",
         "estado": "ok",
-        "detalle": "Su turno de hoy corrió bien.",
+        "detalle": "Su turno de ayer corrió bien.",
         "quien": ""
       },
       {
         "area": "Matriz",
         "nombre": "Inteligencia semanal (API)",
         "estado": "ok",
-        "detalle": "Su turno de ayer corrió bien.",
+        "detalle": "Su turno del domingo 13/12 corrió bien.",
         "quien": ""
       },
       {
@@ -2806,7 +2810,7 @@
         "area": "INDEP",
         "nombre": "Lectura del boletín de la Junta (INDEP)",
         "estado": "ok",
-        "detalle": "Leyó hoy («sin_novedades»).",
+        "detalle": "Hoy todavía no toca; su última lectura fue ayer («sin_novedades»).",
         "quien": ""
       },
       {
@@ -2820,7 +2824,7 @@
         "area": "INDEP",
         "nombre": "Lectura del boletín del TFCA",
         "estado": "ok",
-        "detalle": "Leyó hoy («ok»).",
+        "detalle": "Hoy todavía no toca; su última lectura fue ayer («ok»).",
         "quien": ""
       },
       {
@@ -2834,21 +2838,21 @@
         "area": "INDEP",
         "nombre": "Correo diario de INDEP",
         "estado": "ok",
-        "detalle": "El correo de la entrega de hoy consta como enviado y verificado.",
+        "detalle": "El correo de la entrega de ayer consta como enviado y verificado.",
         "quien": ""
       },
       {
         "area": "INDEP",
         "nombre": "Reporte de expedientes INDEP",
         "estado": "ok",
-        "detalle": "Regenerado hoy.",
+        "detalle": "Hoy todavía no toca; se regeneró ayer.",
         "quien": ""
       },
       {
         "area": "Cerebro",
         "nombre": "Cierre diario del Cerebro",
         "estado": "ok",
-        "detalle": "Último cierre hoy.",
+        "detalle": "Último cierre ayer.",
         "quien": ""
       },
       {
@@ -2883,7 +2887,7 @@
         "area": "Paneles",
         "nombre": "Panel de la firma (carga de datos)",
         "estado": "ok",
-        "detalle": "Datos cargados hoy.",
+        "detalle": "Datos cargados ayer.",
         "quien": ""
       },
       {
