@@ -2739,12 +2739,12 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-15T12:40:47-0600",
+    "revisado": "2026-12-15T12:41:31-0600",
     "resumen": {
-      "ok": 22,
+      "ok": 23,
       "pendiente": 1,
       "atencion": 1,
-      "falla": 1
+      "falla": 0
     },
     "chequeos": [
       {
@@ -2785,9 +2785,9 @@
       {
         "area": "Matriz",
         "nombre": "Publicación del panel de la Matriz",
-        "estado": "falla",
-        "detalle": "Su última corrida falló hoy. La relancé ahora.",
-        "quien": "vigilante"
+        "estado": "ok",
+        "detalle": "Su última corrida terminó bien.",
+        "quien": ""
       },
       {
         "area": "Matriz",
