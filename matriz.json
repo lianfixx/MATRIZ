@@ -491,11 +491,17 @@
           "url": "https://github.com/lianfixx/ACCION-TLALNEPANTLA-",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-11-04",
+          "ultimo_cambio": "2026-12-15",
           "resumen": "Sitio público y administración editorial. Portada, agenda, publicaciones, imágenes, opiniones moderadas y seguimiento de solicitudes. Código React/Vinext con Worker, Cloudflare D1 y R2 a través de Sites.",
           "skills": [],
           "protocolo": "1.1.0",
           "registro": [
+            {
+              "fecha": "2026-12-15",
+              "titulo": "estado de la skill al 15 de diciembre",
+              "agente": "Claude (claude-fable-5-2)",
+              "pendiente": "llevar a `main` la rama publicada, con autorización de Emi."
+            },
             {
               "fecha": "2026-11-04",
               "titulo": "corrección: puentes de skill con YAML válido",
@@ -546,10 +552,10 @@
               0,
               0,
               0,
-              0
+              1
             ],
             "actores_60d": {
-              "Claude": 7,
+              "Claude": 8,
               "ChatGPT · Codex": 1,
               "Emi": 2
             }
@@ -2382,14 +2388,14 @@
           0,
           0,
           0,
-          0
+          1
         ],
-        "esta_semana": 0,
+        "esta_semana": 1,
         "semana_pasada": 0,
-        "dias_sin_movimiento": 41,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
-        "pendientes_de_repos": 0,
+        "pendientes_de_repos": 1,
         "tareas_falladas": 0
       },
       "contenido-y-video": {
@@ -2506,10 +2512,10 @@
       113,
       88,
       139,
-      46
+      47
     ],
     "actores_60d": {
-      "Claude": 707,
+      "Claude": 708,
       "Emi": 425,
       "GitHub Actions": 64,
       "ChatGPT · Codex": 39

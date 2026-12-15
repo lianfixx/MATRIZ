@@ -1,7 +1,7 @@
 ---
 tipo: "cerebro"
 repos: 1
-ultimo_cambio: 2026-11-04
+ultimo_cambio: 2026-12-15
 tags:
   - "cerebro"
 generado: "tools/generar.py · no editar a mano: se reescribe cada día"
@@ -15,7 +15,7 @@ Parte de la [[MATRIZ]].
 
 ## Repositorios
 
-- [[ACCION-TLALNEPANTLA|ACCION-TLALNEPANTLA-]] · público · 4 nov 2026
+- [[ACCION-TLALNEPANTLA|ACCION-TLALNEPANTLA-]] · público · 15 dic 2026
 
 ## Skills instaladas en Claude
 

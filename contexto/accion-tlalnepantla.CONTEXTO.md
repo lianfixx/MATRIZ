@@ -21,11 +21,12 @@ Soy Emi (Yohualli Emiliano García Milla). Este es el cerebro «Acción Tlalnepa
 
 ### ACCION-TLALNEPANTLA- (público)
 
-https://github.com/lianfixx/ACCION-TLALNEPANTLA- · último cambio: 4 nov 2026
+https://github.com/lianfixx/ACCION-TLALNEPANTLA- · último cambio: 15 dic 2026
 
 Sitio público y administración editorial. Portada, agenda, publicaciones, imágenes, opiniones moderadas y seguimiento de solicitudes. Código React/Vinext con Worker, Cloudflare D1 y R2 a través de Sites.
 
-Último registro: 4 nov 2026 · corrección: puentes de skill con YAML válido · Agente: Claude Code (sesión en la nube)
+Último registro: 15 dic 2026 · estado de la skill al 15 de diciembre · Agente: Claude (claude-fable-5-2)
+Pendiente: llevar a `main` la rama publicada, con autorización de Emi.
 
 ## Skills instaladas en Claude
 
