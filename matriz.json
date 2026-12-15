@@ -674,7 +674,7 @@
           "url": "https://github.com/lianfixx/X",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-12-11",
+          "ultimo_cambio": "2026-12-15",
           "resumen": "Skill para planear, redactar, revisar, publicar con aprobación (API oficial de X) y medir las publicaciones de @emilianomilla en X, apoyada en el código público del algoritmo de X (xai-org/x-algorithm).",
           "skills": [
             {
@@ -684,6 +684,12 @@
           ],
           "protocolo": "1.1.0",
           "registro": [
+            {
+              "fecha": "2026-12-15",
+              "titulo": "Algoritmo de X por la API: X cambió y falta la llave de la API; le toca a la suscripción",
+              "agente": "GitHub Actions (workflow «algoritmo-api.yml», corrida [teléfono]), sin modelo",
+              "pendiente": "la tarea de la suscripción hace la revisión completa como antes."
+            },
             {
               "fecha": "2026-12-10",
               "titulo": "Algoritmo de X por la API: X cambió y falta la llave de la API; le toca a la suscripción",
@@ -725,12 +731,6 @@
               "titulo": "Textos para los dos videos de The Economist",
               "agente": "Claude Code (sesión en la nube)",
               "pendiente": "ids de los videos, propuesta de archivos y aprobación de Emi."
-            },
-            {
-              "fecha": "2026-11-18",
-              "titulo": "Seguimiento del miércoles: métricas del DOF a las 48 horas",
-              "agente": "Claude Code (sesión en la nube)",
-              "pendiente": "aprobaciones de Emi; material de estilo de vida; métricas del lanzamiento a las 48 horas."
             }
           ],
           "actividad": {
@@ -752,10 +752,10 @@
               1,
               0,
               2,
-              0
+              1
             ],
             "actores_60d": {
-              "GitHub Actions": 1,
+              "GitHub Actions": 2,
               "Claude": 30
             }
           }
@@ -2401,9 +2401,9 @@
           18,
           7,
           8,
-          3
+          4
         ],
-        "esta_semana": 3,
+        "esta_semana": 4,
         "semana_pasada": 8,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2506,12 +2506,12 @@
       113,
       88,
       139,
-      40
+      41
     ],
     "actores_60d": {
       "Claude": 702,
       "Emi": 427,
-      "GitHub Actions": 63,
+      "GitHub Actions": 64,
       "ChatGPT · Codex": 39
     },
     "vencimientos": [
