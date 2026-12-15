@@ -1,6 +1,6 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-15T13:19:10-0600",
+ "revisado": "2026-12-15T14:25:57-0600",
  "resumen": {
   "ok": 23,
   "pendiente": 1,
@@ -22,7 +22,7 @@
    "area": "DOF",
    "nombre": "Lector del DOF por API",
    "estado": "ok",
-   "detalle": "En su turno de ayer la API no corrió bien, pero el trabajo sí quedó hecho.",
+   "detalle": "Su turno de ayer corrió bien.",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
@@ -211,7 +211,7 @@
    "area": "Paneles",
    "nombre": "Panel de la firma (carga de datos)",
    "estado": "ok",
-   "detalle": "Datos cargados ayer.",
+   "detalle": "Datos cargados hoy.",
    "quien": "",
    "desde": "2026-12-14T07:42"
   },

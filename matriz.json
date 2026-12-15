@@ -1393,11 +1393,11 @@
               0,
               5,
               2,
-              24
+              25
             ],
             "actores_60d": {
+              "GitHub Actions": 2,
               "Claude": 35,
-              "GitHub Actions": 1,
               "ChatGPT · Codex": 3
             }
           }
@@ -2457,9 +2457,9 @@
           1,
           5,
           2,
-          24
+          25
         ],
-        "esta_semana": 24,
+        "esta_semana": 25,
         "semana_pasada": 2,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2524,12 +2524,12 @@
       114,
       90,
       139,
-      60
+      61
     ],
     "actores_60d": {
       "Claude": 755,
       "Emi": 425,
-      "GitHub Actions": 64,
+      "GitHub Actions": 65,
       "ChatGPT · Codex": 39
     },
     "vencimientos": [
@@ -2739,7 +2739,7 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-15T13:19:10-0600",
+    "revisado": "2026-12-15T14:25:57-0600",
     "resumen": {
       "ok": 23,
       "pendiente": 1,
@@ -2758,7 +2758,7 @@
         "area": "DOF",
         "nombre": "Lector del DOF por API",
         "estado": "ok",
-        "detalle": "En su turno de ayer la API no corrió bien, pero el trabajo sí quedó hecho.",
+        "detalle": "Su turno de ayer corrió bien.",
         "quien": ""
       },
       {
@@ -2905,7 +2905,7 @@
         "area": "Paneles",
         "nombre": "Panel de la firma (carga de datos)",
         "estado": "ok",
-        "detalle": "Datos cargados ayer.",
+        "detalle": "Datos cargados hoy.",
         "quien": ""
       },
       {
