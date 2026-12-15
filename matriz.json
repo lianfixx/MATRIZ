@@ -2739,12 +2739,12 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-15T14:25:57-0600",
+    "revisado": "2026-12-15T14:30:46-0600",
     "resumen": {
-      "ok": 23,
+      "ok": 22,
       "pendiente": 1,
       "atencion": 1,
-      "falla": 0
+      "falla": 1
     },
     "chequeos": [
       {
@@ -2862,9 +2862,9 @@
       {
         "area": "INDEP",
         "nombre": "Reporte de expedientes INDEP",
-        "estado": "ok",
-        "detalle": "Hoy todavía no toca; se regeneró ayer.",
-        "quien": ""
+        "estado": "falla",
+        "detalle": "Hoy no se ha regenerado; el último es de ayer.",
+        "quien": "relevo"
       },
       {
         "area": "Cerebro",
