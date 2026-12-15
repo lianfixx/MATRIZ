@@ -16,7 +16,7 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 
 | Cerebro | Repos | Esta semana | Sin movimiento | Pendientes | Qué es |
 |---|---|---|---|---|---|
-| [[Castorena]] | 5 | 13 commits | -1 días | 0 | Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP, escritos y monitor del DOF. |
+| [[Castorena]] | 5 | 14 commits | -1 días | 0 | Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP, escritos y monitor del DOF. |
 | [[MILLA ABOGADOS]] | 5 | 0 commits | 40 días | 0 | El despacho de Emi: sitio, asesorías, monitoreo de expedientes, captación e Impulso Libre. |
 | [[Acción Tlalnepantla]] | 1 | 0 commits | 40 días | 0 | Acción Política Juvenil Tlalnepantla (PAN): sitio, formatos, eventos y materiales. |
 | [[Contenido y video]] | 8 | 2 commits | -1 días | 0 | Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio, X, Instagram, TikTok, LinkedIn, la matriz de redes (REDES) e historias de Instagram. |
@@ -60,6 +60,9 @@ Fallaron en su última corrida:
 
 - Vigilante · relevo (anterior, reemplazada el 14/12) · Diario 07:50 y 19:50 · pausada (la reemplaza la nueva) · última: 14 dic 2026, falló: corría sin alcanzar los repositorios y nunca dejó su latido
 - DOF Castorena · SJF viernes · Viernes 15:37 · última: 11 dic 2026, falló: límite de uso de la suscripción (el lector nocturno del lunes recoge el Semanario)
+- Radar semanal de tendencias de video · Domingos 21:23 · última: 14 dic 2026, falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio: su texto depende de add_repo, que no existe en una ejecución programada
+- Matriz de Redes · paquete semanal (y revisión mensual el primer domingo) · Domingos 19:47 · última: 14 dic 2026, falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio: su texto depende de add_repo, que no existe en una ejecución programada
+- Actualizar entorno Cloudflare · Domingos 11:58 · última: 14 dic 2026, falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio: su texto depende de add_repo, que no existe en una ejecución programada
 
 Skills instaladas sin repositorio: `correo-castorena`, `paginas-de-venta`.
 
