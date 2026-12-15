@@ -1,6 +1,6 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-15T09:41:55-0600",
+ "revisado": "2026-12-15T12:12:14-0600",
  "resumen": {
   "ok": 23,
   "pendiente": 1,
@@ -130,7 +130,7 @@
    "area": "INDEP",
    "nombre": "Lectura del boletín del TFCA",
    "estado": "ok",
-   "detalle": "Hoy todavía no toca; su última lectura fue hoy («sin_boletin»).",
+   "detalle": "Hoy todavía no toca; su última lectura fue hoy («ok»).",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
