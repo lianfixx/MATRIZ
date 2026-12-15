@@ -1393,10 +1393,10 @@
               0,
               5,
               2,
-              19
+              20
             ],
             "actores_60d": {
-              "Claude": 30,
+              "Claude": 31,
               "GitHub Actions": 1,
               "ChatGPT · Codex": 3
             }
@@ -2457,9 +2457,9 @@
           1,
           5,
           2,
-          19
+          20
         ],
-        "esta_semana": 19,
+        "esta_semana": 20,
         "semana_pasada": 2,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2524,10 +2524,10 @@
       114,
       90,
       139,
-      51
+      52
     ],
     "actores_60d": {
-      "Claude": 746,
+      "Claude": 747,
       "Emi": 425,
       "GitHub Actions": 64,
       "ChatGPT · Codex": 39
@@ -2739,12 +2739,12 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-15T12:41:31-0600",
+    "revisado": "2026-12-15T12:42:17-0600",
     "resumen": {
-      "ok": 23,
+      "ok": 22,
       "pendiente": 1,
       "atencion": 1,
-      "falla": 0
+      "falla": 1
     },
     "chequeos": [
       {
@@ -2785,9 +2785,9 @@
       {
         "area": "Matriz",
         "nombre": "Publicación del panel de la Matriz",
-        "estado": "ok",
-        "detalle": "Su última corrida terminó bien.",
-        "quien": ""
+        "estado": "falla",
+        "detalle": "Su última corrida falló hoy. La relancé ahora.",
+        "quien": "vigilante"
       },
       {
         "area": "Matriz",

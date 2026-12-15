@@ -1,11 +1,11 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-15T12:41:31-0600",
+ "revisado": "2026-12-15T12:42:17-0600",
  "resumen": {
-  "ok": 23,
+  "ok": 22,
   "pendiente": 1,
   "atencion": 1,
-  "falla": 0
+  "falla": 1
  },
  "chequeos": [
   {
@@ -57,10 +57,10 @@
    "id": "panel-publicar",
    "area": "Matriz",
    "nombre": "Publicación del panel de la Matriz",
-   "estado": "ok",
-   "detalle": "Su última corrida terminó bien.",
-   "quien": "",
-   "desde": "2026-12-15T12:41"
+   "estado": "falla",
+   "detalle": "Su última corrida falló hoy. La relancé ahora.",
+   "quien": "vigilante",
+   "desde": "2026-12-15T12:42"
   },
   {
    "id": "integrar-matriz",
@@ -236,8 +236,8 @@
  ],
  "reparaciones": {
   "panel-publicar": {
-   "clave": "2026-12-15T18:31:27Z",
-   "cuando": "2026-12-15T12:40",
+   "clave": "2026-12-15T18:41:28Z",
+   "cuando": "2026-12-15T12:42",
    "ok": true
   }
  },
