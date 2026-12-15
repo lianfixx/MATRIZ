@@ -1,6 +1,6 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-15T09:00:47-0600",
+ "revisado": "2026-12-15T09:09:18-0600",
  "resumen": {
   "ok": 22,
   "pendiente": 1,
@@ -139,7 +139,7 @@
    "area": "INDEP",
    "nombre": "Tablas de INDEP",
    "estado": "ok",
-   "detalle": "Entrega 82 completa y sincronizada.",
+   "detalle": "Entrega 83 completa y sincronizada.",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
@@ -148,7 +148,7 @@
    "area": "INDEP",
    "nombre": "Correo diario de INDEP",
    "estado": "ok",
-   "detalle": "El correo de la entrega de ayer consta como enviado y verificado.",
+   "detalle": "El correo de la entrega de hoy consta como enviado y verificado.",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
