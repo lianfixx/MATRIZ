@@ -4,7 +4,7 @@ Este es el archivo único de la Matriz General: el mapa de todo el trabajo de Em
 
 - Fuente de verdad: https://github.com/lianfixx/MATRIZ (se regenera solo cada día).
 - Panel: https://matriz.milla-abogados.workers.dev · Conector MCP de solo lectura: https://matriz.milla-abogados.workers.dev/mcp
-- 32 repositorios en 8 cerebros, 27 tareas programadas, 20 skills instaladas.
+- 32 repositorios en 8 cerebros, 28 tareas programadas, 20 skills instaladas.
 
 ## Cómo trabajar con Emi (cualquier IA)
 
@@ -56,17 +56,17 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Castorena | 5 | 10 | 127 | 0 | 0 | 0 |
 | MILLA ABOGADOS | 5 | 0 | 0 | 40 | 0 | 0 |
 | Acción Tlalnepantla | 1 | 0 | 0 | 40 | 0 | 0 |
-| Contenido y video | 8 | 1 | 8 | 0 | 0 | 0 |
+| Contenido y video | 8 | 2 | 8 | -1 | 0 | 0 |
 | Estudio | 2 | 0 | 0 | 19 | 0 | 0 |
 | Productos | 2 | 16 | 2 | -1 | 0 | 0 |
 | Herramientas | 6 | 3 | 2 | 0 | 0 | 0 |
 | Sitios web | 3 | 0 | 0 | 14 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 696, Emi 432, GitHub Actions 59, ChatGPT · Codex 39.
+Quién trabajó en los últimos 60 días (commits): Claude 697, Emi 432, GitHub Actions 59, ChatGPT · Codex 39.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
-Avisos: falló «Vigilante · relevo» (falló: corre, pero su latido no llega a la Matriz desde el 10/12); falló «DOF Castorena · SJF viernes» (falló: límite de uso de la suscripción (el lector nocturno del lunes recoge el Semanario)); falló «Radar semanal de tendencias de video» (falló: límite de uso de la suscripción); falló «Matriz de Redes · paquete semanal (y revisión mensual el primer domingo)» (falló: límite de uso de la suscripción); falló «Selector de modelos · aprendizaje semanal» (falló: límite de uso de la suscripción); falló «Actualizar entorno Cloudflare» (falló: límite de uso de la suscripción); repositorio nuevo sin cerebro: 1 repositorio privado (nombre reservado).
+Avisos: falló «Vigilante · relevo (anterior, reemplazada el 14/12)» (falló: corría sin alcanzar los repositorios y nunca dejó su latido); falló «DOF Castorena · SJF viernes» (falló: límite de uso de la suscripción (el lector nocturno del lunes recoge el Semanario)); repositorio nuevo sin cerebro: 1 repositorio privado (nombre reservado).
 
 ## Guardián (seguridad y privacidad)
 
@@ -178,10 +178,10 @@ Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio,
 - **TikTok** (público) · https://github.com/lianfixx/TikTok · último cambio 6 dic 2026 · skills: tiktok-studio
   - Skill de la cuenta personal de Emi en TikTok: decide qué video hacer, para quién y cómo engancha en los primeros segundos; prepara la descripción, los hashtags, la portada y el calendario; entrega el paquete aprobado para que Emi lo publique, y mide.
   - Último: 6 dic 2026 · Fuentes de TikTok verificadas · GitHub Actions (workflow fuentes.yml)
-- **LinkedIn** (público) · https://github.com/lianfixx/LinkedIn · último cambio 20 nov 2026 · skills: linkedin-pro
+- **LinkedIn** (público) · https://github.com/lianfixx/LinkedIn · último cambio 15 dic 2026 · skills: linkedin-pro
   - Skill para planear, redactar, revisar, entregar para publicar y medir lo que Emi publica en su perfil personal de LinkedIn (linkedin.com/in/emiliano-milla). Sirve en cualquier IA.
-  - Último: 19 nov 2026 · Posts del mapa y de The Economist salieron; métricas del video · Claude Code (sesión en la nube)
-  - Pendiente: enlaces de los dos posts; anotarlos con el texto tal como salió.
+  - Último: 14 dic 2026 · Post del cierre como Enlace Universitario Banxico publicado · Claude Code (sesión en la nube)
+  - Pendiente: métricas a los 7 días (21/12); enlaces de los posts del mapa (18/11) y de The Economist (19/11).
 - **video-vox** (público) · https://github.com/lianfixx/video-vox · último cambio 14 jul 2026 · skills: video-vox
   - Crea shorts verticales animados estilo Vox / documental educativo sobre cualquier tema, de punta a punta, con Claude Code + Remotion.
 
@@ -189,8 +189,8 @@ Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio,
 
 - Revisión semanal del algoritmo de X (x-viral) · Lunes 12:47 · última: 14 dic 2026, bien · repo `X`
 - Revisión semanal del nicho de historias · Domingos 18:47 · última: 13 dic 2026, bien · repo `HISTORIAS-`
-- Radar semanal de tendencias de video · Domingos 21:23 · última: 13 dic 2026, falló: límite de uso de la suscripción · repo `VIDEOS-IA-SKILL-MILLA`
-- Matriz de Redes · paquete semanal (y revisión mensual el primer domingo) · Domingos 19:47 · última: 13 dic 2026, falló: límite de uso de la suscripción · repo `REDES`
+- Radar semanal de tendencias de video · Domingos 21:23 · última: 14 dic 2026, relanzada a mano el 14/12 (el domingo se detuvo por el límite de uso); resultado pendiente · repo `VIDEOS-IA-SKILL-MILLA`
+- Matriz de Redes · paquete semanal (y revisión mensual el primer domingo) · Domingos 19:47 · última: 14 dic 2026, relanzada a mano el 14/12 (el domingo se detuvo por el límite de uso); resultado pendiente · repo `REDES`
 - Redes: analizar inspiración del panel · Diario 13:17 y 21:17 · última: 14 dic 2026, bien · repo `REDES`
 - LinkedIn · revisión semanal de fuentes · Lunes 13:19 · última: 14 dic 2026, bien · repo `LinkedIn`
 
@@ -250,8 +250,8 @@ Piezas que sirven a todos los cerebros: estilo de Emi, selector de modelo, entor
 
 ### Tareas programadas
 
-- Selector de modelos · aprendizaje semanal · Domingos 18:23 · última: 13 dic 2026, falló: límite de uso de la suscripción · repo `selector-modelos`
-- Actualizar entorno Cloudflare · Domingos 11:58 · última: 13 dic 2026, falló: límite de uso de la suscripción · repo `cloudfare`
+- Selector de modelos · aprendizaje semanal · Domingos 18:23 · última: 14 dic 2026, relanzada a mano el 14/12 (el domingo se detuvo por el límite de uso); resultado pendiente · repo `selector-modelos`
+- Actualizar entorno Cloudflare · Domingos 11:58 · última: 14 dic 2026, relanzada a mano el 14/12 (el domingo se detuvo por el límite de uso); resultado pendiente · repo `cloudfare`
 - Box · aviso de renovación de la conexión con Claude · Días 5 y 8 de cada mes, 12:37 · última: 8 dic 2026, recuperada: el 8/12 se detuvo por el límite de uso; el box sí responde (comprobado el 14/12) · repo `box-simular`
 
 ### Skills instaladas en Claude
@@ -288,7 +288,8 @@ Sitios web de Emi ya publicados que se recuperan y mantienen: su página persona
 - Actualizar la Matriz (GitHub Actions) · Diario 06:17 y cada 10 minutos (vigilante)
 - Publicar panel y conector MCP (GitHub Actions → Cloudflare) · Después de cada actualización
 - Revisión semanal de la Matriz · Domingos 20:13 · última: 14 dic 2026, recuperada: el domingo 13/12 se detuvo por el límite de uso y terminó el lunes 14/12
-- Vigilante · relevo · Diario 07:50 y 19:50 · última: 14 dic 2026, falló: corre, pero su latido no llega a la Matriz desde el 10/12
+- Vigilante · relevo · Diario 07:50 y 19:50
+- Vigilante · relevo (anterior, reemplazada el 14/12) · Diario 07:50 y 19:50 · pausada (la reemplaza la nueva) · última: 14 dic 2026, falló: corría sin alcanzar los repositorios y nunca dejó su latido
 - Guardián · relevo si falla la API (suscripción) · Diario 12:53 · última: 14 dic 2026, bien
 - Obsidian en la Mac trae los cambios cada 10 minutos; el panel se publica después de cada actualización.
 

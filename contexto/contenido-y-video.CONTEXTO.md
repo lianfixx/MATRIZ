@@ -84,14 +84,14 @@ Skills: `tiktok-studio`
 
 ### LinkedIn (público)
 
-https://github.com/lianfixx/LinkedIn · último cambio: 20 nov 2026
+https://github.com/lianfixx/LinkedIn · último cambio: 15 dic 2026
 
 Skill para planear, redactar, revisar, entregar para publicar y medir lo que Emi publica en su perfil personal de LinkedIn (linkedin.com/in/emiliano-milla). Sirve en cualquier IA.
 
 Skills: `linkedin-pro`
 
-Último registro: 19 nov 2026 · Posts del mapa y de The Economist salieron; métricas del video · Agente: Claude Code (sesión en la nube)
-Pendiente: enlaces de los dos posts; anotarlos con el texto tal como salió.
+Último registro: 14 dic 2026 · Post del cierre como Enlace Universitario Banxico publicado · Agente: Claude Code (sesión en la nube)
+Pendiente: métricas a los 7 días (21/12); enlaces de los posts del mapa (18/11) y de The Economist (19/11).
 
 ### video-vox (público)
 
@@ -105,8 +105,8 @@ Skills: `video-vox`
 
 - Revisión semanal del algoritmo de X (x-viral) · Lunes 12:47 · última: 14 dic 2026, bien · repo `X`
 - Revisión semanal del nicho de historias · Domingos 18:47 · última: 13 dic 2026, bien · repo `HISTORIAS-`
-- Radar semanal de tendencias de video · Domingos 21:23 · última: 13 dic 2026, falló: límite de uso de la suscripción · repo `VIDEOS-IA-SKILL-MILLA`
-- Matriz de Redes · paquete semanal (y revisión mensual el primer domingo) · Domingos 19:47 · última: 13 dic 2026, falló: límite de uso de la suscripción · repo `REDES`
+- Radar semanal de tendencias de video · Domingos 21:23 · última: 14 dic 2026, relanzada a mano el 14/12 (el domingo se detuvo por el límite de uso); resultado pendiente · repo `VIDEOS-IA-SKILL-MILLA`
+- Matriz de Redes · paquete semanal (y revisión mensual el primer domingo) · Domingos 19:47 · última: 14 dic 2026, relanzada a mano el 14/12 (el domingo se detuvo por el límite de uso); resultado pendiente · repo `REDES`
 - Redes: analizar inspiración del panel · Diario 13:17 y 21:17 · última: 14 dic 2026, bien · repo `REDES`
 - LinkedIn · revisión semanal de fuentes · Lunes 13:19 · última: 14 dic 2026, bien · repo `LinkedIn`
 
