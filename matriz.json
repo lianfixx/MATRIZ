@@ -1393,10 +1393,10 @@
               0,
               5,
               2,
-              18
+              19
             ],
             "actores_60d": {
-              "Claude": 29,
+              "Claude": 30,
               "GitHub Actions": 1,
               "ChatGPT · Codex": 3
             }
@@ -2457,9 +2457,9 @@
           1,
           5,
           2,
-          18
+          19
         ],
-        "esta_semana": 18,
+        "esta_semana": 19,
         "semana_pasada": 2,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2524,10 +2524,10 @@
       114,
       90,
       139,
-      50
+      51
     ],
     "actores_60d": {
-      "Claude": 745,
+      "Claude": 746,
       "Emi": 425,
       "GitHub Actions": 64,
       "ChatGPT · Codex": 39
@@ -2739,7 +2739,7 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-15T12:30:44-0600",
+    "revisado": "2026-12-15T12:40:47-0600",
     "resumen": {
       "ok": 22,
       "pendiente": 1,
