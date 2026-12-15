@@ -31,7 +31,8 @@
       "repo": "MATRIZ",
       "horario": "Diario 07:50 y 19:50",
       "estado": "activa",
-      "resultado": "rehecha el 14/12 (la anterior nunca dejó su latido); primer turno 14/12 19:50"
+      "resultado": "bien: su primer latido llegó el 14/12 a las 19:51",
+      "ultima_corrida": "2026-12-14"
     },
     {
       "nombre": "Vigilante · relevo (anterior, reemplazada el 14/12)",
@@ -193,7 +194,7 @@
       "horario": "Domingos 21:23",
       "estado": "activa",
       "ultima_corrida": "2026-12-14",
-      "resultado": "relanzada a mano el 14/12 (el domingo se detuvo por el límite de uso); resultado pendiente"
+      "resultado": "falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio: su texto depende de add_repo, que no existe en una ejecución programada"
     },
     {
       "nombre": "Matriz de Redes · paquete semanal (y revisión mensual el primer domingo)",
@@ -202,7 +203,7 @@
       "horario": "Domingos 19:47",
       "estado": "activa",
       "ultima_corrida": "2026-12-14",
-      "resultado": "relanzada a mano el 14/12 (el domingo se detuvo por el límite de uso); resultado pendiente"
+      "resultado": "falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio: su texto depende de add_repo, que no existe en una ejecución programada"
     },
     {
       "nombre": "Redes: analizar inspiración del panel",
@@ -229,7 +230,7 @@
       "horario": "Domingos 18:23",
       "estado": "activa",
       "ultima_corrida": "2026-12-14",
-      "resultado": "relanzada a mano el 14/12 (el domingo se detuvo por el límite de uso); resultado pendiente"
+      "resultado": "corrió a mano el 14/12 y terminó; no se pudo comprobar si escribió en su repositorio (privado)"
     },
     {
       "nombre": "Actualizar entorno Cloudflare",
@@ -238,7 +239,7 @@
       "horario": "Domingos 11:58",
       "estado": "activa",
       "ultima_corrida": "2026-12-14",
-      "resultado": "relanzada a mano el 14/12 (el domingo se detuvo por el límite de uso); resultado pendiente"
+      "resultado": "falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio: su texto depende de add_repo, que no existe en una ejecución programada"
     },
     {
       "nombre": "Box · aviso de renovación de la conexión con Claude",

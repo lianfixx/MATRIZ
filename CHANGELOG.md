@@ -1,5 +1,14 @@
 # Cambios
 
+## 2026-12-14 · Seguimiento: el relevo nuevo ya deja su latido
+
+- Agente: Claude Code (seguimiento programado de la sesión de la revisión semanal)
+- Solicitud: Emi, 14/12/2026: rehacer «Vigilante · relevo» y relanzar las tareas del domingo; este es el chequeo de las 20:25 que quedó programado.
+- Cambios: `inventario.json` registra que el relevo nuevo corrió a las 19:50 y su latido llegó (despacho de las 19:51, `automatizaciones/rutinas.json` con 26 rutinas; el renglón «Rutinas de Claude» pasó de «Falla» a «Atención» por fallas viejas ya conocidas). Las tareas de Cloudflare, paquete de Redes y radar de video terminaron sin dejar cambios en su repositorio: sus textos dependen de add_repo, igual que el relevo viejo. El selector de modelos terminó; su repositorio es privado y no se pudo comprobar.
+- Archivos: inventario.json, CHANGELOG.md.
+- Verificación: corridas de «Actualizar la Matriz» posteriores a las 19:50; `automatizaciones/rutinas.json` en main; actividad de los repositorios por la llave de administración del box; `generar.validar` sin errores.
+- Pendiente: rehacer las tareas de Cloudflare, paquete de Redes y radar de video como el relevo (con su repositorio entre los de la tarea); el latido nombra la versión pausada del relevo como «segunda copia activa» (sin efecto en el semáforo).
+
 ## 2026-12-14 · «Vigilante · relevo» rehecho con el box y tareas del domingo relanzadas
 
 - Agente: Claude Code (sesión de la revisión semanal, a pedido de Emi)
