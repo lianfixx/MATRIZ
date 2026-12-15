@@ -1,11 +1,12 @@
 # Vigilante de las automatizaciones
 
-Última novedad registrada el 15/12/2026 a las 12:12 (hora de México). 23 en orden, 1 en espera, 1 con atención y 0 con falla.
+Última novedad registrada el 15/12/2026 a las 12:20 (hora de México). 22 en orden, 1 en espera, 1 con atención y 1 con falla.
 
 Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cómo funciona: `docs/VIGILANTE.md`.
 
 ## Qué necesita atención
 
+- **Publicación del panel de la Matriz** · Falla (lo reintento yo). Su última corrida falló hoy. La relancé ahora. Desde 15/12 a las 12:20.
 - **Rutinas de Claude (suscripción)** · Atención (lo toma el relevo de Claude). 3 de 26 rutinas fallaron o no corrieron en su último turno («Box · aviso de renovación de la conexión con Claude», «Revisión semanal de la Matriz», «Rutina reservada»). Desde 14/12 a las 19:51.
 
 ## Todo lo que se vigila
@@ -31,9 +32,13 @@ Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cóm
 | Matriz | Guardián (revisión diaria de seguridad) | En orden | Revisó hoy. |
 | Matriz | Integración de tareas programadas (Matriz) | En espera | Sin corridas todavía. |
 | Matriz | Inteligencia semanal (API) | En orden | Su turno del domingo 13/12 corrió bien. |
-| Matriz | Publicación del panel de la Matriz | En orden | Su última corrida terminó bien. |
+| Matriz | Publicación del panel de la Matriz | Falla | Su última corrida falló hoy. La relancé ahora. |
 | Paneles | Panel de Redes | En orden | Responde. |
 | Paneles | Panel de la Matriz | En orden | Responde. |
 | Paneles | Panel de la firma (carga de datos) | En orden | Datos cargados ayer. |
 | Redes | Redes · inspiración por API | En orden | Al día («sin_novedades»). |
 | Vencimientos | Llaves y conexiones | En orden | Nada vence en los próximos 10 días. |
+
+## Reparaciones automáticas
+
+- panel-publicar: relanzada el 15/12 a las 12:20 (salió el lanzamiento).
