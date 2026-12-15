@@ -87,6 +87,8 @@ La rutina «Vigilante · relevo» lista las rutinas de Claude y manda su resulta
 
 La rutina existe desde el 10/12/2026 y corre a las 07:50 y a las 19:50 (hora de México). El vigilante espera su latido una hora después de cada turno. Si el relevo se salta un turno, el renglón pasa a «Atención» y entra al aviso si sigue así 12 horas. Si nunca ha dejado latido, o el último tiene más de 30 horas, pasa a «Falla» y entra al aviso de inmediato. Si cambia el horario de la rutina, se cambia `RELEVO_TURNOS` en `tools/vigilante.py`.
 
+La rutina se rehízo el 14/12/2026 (pedido de Emi). La primera versión estaba atada a una sesión que no alcanzaba los repositorios y se apoyaba en `add_repo`, que no existe en una ejecución programada; nunca mandó su latido (el último despacho con latido fue del 10/12 a las 23:49 UTC, de la prueba manual). La nueva trae MATRIZ y Cerebro-Castorena- entre sus repositorios y alcanza INDEP y dof-trabajo por la computadora virtual (box «main»), con la llave «Matriz administración (Claude)», que ve y lanza workflows en todos los repositorios pero no lee archivos. Si el despacho del latido falla desde su sesión, lo repite por el box, y después comprueba que `automatizaciones/rutinas.json` se actualizó. La versión anterior quedó pausada con el nombre «Vigilante · relevo (anterior, reemplazada el 14/12)».
+
 ## Probarlo
 
 ```

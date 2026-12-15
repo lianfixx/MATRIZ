@@ -1,5 +1,14 @@
 # Cambios
 
+## 2026-12-14 · «Vigilante · relevo» rehecho con el box y tareas del domingo relanzadas
+
+- Agente: Claude Code (sesión de la revisión semanal, a pedido de Emi)
+- Solicitud: Emi, 14/12/2026: «Hazlo tú todo de manera perfecta con Box o Duet» (rehacer el relevo) y «Hazlo» (relanzar las tareas del domingo); los repositorios del cerebro Castorena no cambian de visibilidad («Que no»).
+- Cambios: la tarea programada «Vigilante · relevo» se volvió a crear: trae MATRIZ y Cerebro-Castorena- y alcanza INDEP y dof-trabajo por la computadora virtual con la llave «Matriz administración (Claude)» (ve y lanza workflows, no lee archivos); si el latido no sale desde su sesión, lo manda por el box y comprueba que llegó. La anterior quedó pausada como «Vigilante · relevo (anterior, reemplazada el 14/12)». Se relanzaron a mano Cloudflare, selector de modelos, paquete de Redes y radar de video. `inventario.json`, `docs/VIGILANTE.md` y `revisiones/2026-12-14.md` lo registran.
+- Archivos: inventario.json, docs/VIGILANTE.md, revisiones/2026-12-14.md, CHANGELOG.md.
+- Verificación: la llave del box lee corridas de INDEP, dof-trabajo, MATRIZ y Cerebro-Castorena- y lanzó «Actualizar la Matriz» (prueba del 14/12); `python3 -m unittest discover -s tools -p 'test_*.py'` → aprobado. No comprobado todavía: el primer latido de la rutina nueva (turno del 14/12 a las 19:50); una corrida de prueba inmediata no se pudo lanzar desde esta sesión.
+- Pendiente: confirmar el latido de las 19:50 y el resultado de las cuatro tareas relanzadas.
+
 ## 2026-12-14 · Vigilante: relevo de respaldo por API
 
 - Agente: Claude Code (sesión con Emi en Claude Duet)

@@ -31,8 +31,16 @@
       "repo": "MATRIZ",
       "horario": "Diario 07:50 y 19:50",
       "estado": "activa",
+      "resultado": "rehecha el 14/12 (la anterior nunca dejó su latido); primer turno 14/12 19:50"
+    },
+    {
+      "nombre": "Vigilante · relevo (anterior, reemplazada el 14/12)",
+      "cerebro": "matriz",
+      "repo": "MATRIZ",
+      "horario": "Diario 07:50 y 19:50",
+      "estado": "pausada (la reemplaza la nueva)",
       "ultima_corrida": "2026-12-14",
-      "resultado": "falló: corre, pero su latido no llega a la Matriz desde el 10/12"
+      "resultado": "falló: corría sin alcanzar los repositorios y nunca dejó su latido"
     },
     {
       "nombre": "Guardián · relevo si falla la API (suscripción)",
@@ -184,8 +192,8 @@
       "repo": "VIDEOS-IA-SKILL-MILLA",
       "horario": "Domingos 21:23",
       "estado": "activa",
-      "ultima_corrida": "2026-12-13",
-      "resultado": "falló: límite de uso de la suscripción"
+      "ultima_corrida": "2026-12-14",
+      "resultado": "relanzada a mano el 14/12 (el domingo se detuvo por el límite de uso); resultado pendiente"
     },
     {
       "nombre": "Matriz de Redes · paquete semanal (y revisión mensual el primer domingo)",
@@ -193,8 +201,8 @@
       "repo": "REDES",
       "horario": "Domingos 19:47",
       "estado": "activa",
-      "ultima_corrida": "2026-12-13",
-      "resultado": "falló: límite de uso de la suscripción"
+      "ultima_corrida": "2026-12-14",
+      "resultado": "relanzada a mano el 14/12 (el domingo se detuvo por el límite de uso); resultado pendiente"
     },
     {
       "nombre": "Redes: analizar inspiración del panel",
@@ -220,8 +228,8 @@
       "repo": "selector-modelos",
       "horario": "Domingos 18:23",
       "estado": "activa",
-      "ultima_corrida": "2026-12-13",
-      "resultado": "falló: límite de uso de la suscripción"
+      "ultima_corrida": "2026-12-14",
+      "resultado": "relanzada a mano el 14/12 (el domingo se detuvo por el límite de uso); resultado pendiente"
     },
     {
       "nombre": "Actualizar entorno Cloudflare",
@@ -229,8 +237,8 @@
       "repo": "cloudfare",
       "horario": "Domingos 11:58",
       "estado": "activa",
-      "ultima_corrida": "2026-12-13",
-      "resultado": "falló: límite de uso de la suscripción"
+      "ultima_corrida": "2026-12-14",
+      "resultado": "relanzada a mano el 14/12 (el domingo se detuvo por el límite de uso); resultado pendiente"
     },
     {
       "nombre": "Box · aviso de renovación de la conexión con Claude",
