@@ -2743,9 +2743,9 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-16T13:20:45-0600",
+    "revisado": "2026-12-16T17:33:15-0600",
     "resumen": {
-      "ok": 23,
+      "ok": 26,
       "pendiente": 1,
       "atencion": 1,
       "falla": 0
@@ -2901,6 +2901,27 @@
       {
         "area": "Paneles",
         "nombre": "Panel de Redes",
+        "estado": "ok",
+        "detalle": "Responde.",
+        "quien": ""
+      },
+      {
+        "area": "Paneles",
+        "nombre": "Panel de la firma",
+        "estado": "ok",
+        "detalle": "Responde.",
+        "quien": ""
+      },
+      {
+        "area": "Paneles",
+        "nombre": "Sitio de la Asociación (vista previa)",
+        "estado": "ok",
+        "detalle": "Responde.",
+        "quien": ""
+      },
+      {
+        "area": "Paneles",
+        "nombre": "Sitio de Acción Política Juvenil",
         "estado": "ok",
         "detalle": "Responde.",
         "quien": ""

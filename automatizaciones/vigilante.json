@@ -1,8 +1,8 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-16T13:20:45-0600",
+ "revisado": "2026-12-16T17:33:15-0600",
  "resumen": {
-  "ok": 23,
+  "ok": 26,
   "pendiente": 1,
   "atencion": 1,
   "falla": 0
@@ -205,6 +205,33 @@
    "detalle": "Responde.",
    "quien": "",
    "desde": "2026-12-10T17:34"
+  },
+  {
+   "id": "panel-extra-0",
+   "area": "Paneles",
+   "nombre": "Panel de la firma",
+   "estado": "ok",
+   "detalle": "Responde.",
+   "quien": "",
+   "desde": "2026-12-16T17:33"
+  },
+  {
+   "id": "panel-extra-1",
+   "area": "Paneles",
+   "nombre": "Sitio de la Asociación (vista previa)",
+   "estado": "ok",
+   "detalle": "Responde.",
+   "quien": "",
+   "desde": "2026-12-16T17:33"
+  },
+  {
+   "id": "panel-extra-2",
+   "area": "Paneles",
+   "nombre": "Sitio de Acción Política Juvenil",
+   "estado": "ok",
+   "detalle": "Responde.",
+   "quien": "",
+   "desde": "2026-12-16T17:33"
   },
   {
    "id": "panel-firma",
