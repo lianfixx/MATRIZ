@@ -1,12 +1,11 @@
 # Vigilante de las automatizaciones
 
-Última novedad registrada el 15/12/2026 a las 19:52 (hora de México). 22 en orden, 1 en espera, 1 con atención y 1 con falla.
+Última novedad registrada el 15/12/2026 a las 20:05 (hora de México). 23 en orden, 1 en espera, 1 con atención y 0 con falla.
 
 Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cómo funciona: `docs/VIGILANTE.md`.
 
 ## Qué necesita atención
 
-- **Reporte de expedientes INDEP** · Falla (lo toma el relevo de Claude). Hoy no se ha regenerado; el último es de ayer. Desde 15/12 a las 14:30.
 - **Rutinas de Claude (suscripción)** · Atención (lo toma el relevo de Claude). 3 de 26 rutinas fallaron o no corrieron en su último turno («Box · aviso de renovación de la conexión con Claude», «Revisión semanal de la Matriz», «Rutina reservada»). Desde 14/12 a las 19:51.
 
 ## Todo lo que se vigila
@@ -25,7 +24,7 @@ Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cóm
 | INDEP | Lectura del boletín de la Junta (INDEP) | En orden | Leyó hoy («sin_novedades»). |
 | INDEP | Lectura del boletín del TFCA | En orden | Leyó hoy («ok»). |
 | INDEP | Pre-cotejo de boletines | En orden | Su última corrida terminó bien. |
-| INDEP | Reporte de expedientes INDEP | Falla | Hoy no se ha regenerado; el último es de ayer. |
+| INDEP | Reporte de expedientes INDEP | En orden | Regenerado hoy. |
 | INDEP | Seguimiento INDEP por API | En orden | Su turno de hoy corrió bien. |
 | INDEP | Tablas de INDEP | En orden | Entrega 83 completa y sincronizada. |
 | Matriz | Bucle de la Matriz (cada 10 minutos) | En orden | Corre sin huecos. |

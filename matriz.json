@@ -57,7 +57,7 @@
           "url": "https://github.com/lianfixx/INDEP",
           "visibilidad": "privado",
           "leido": true,
-          "ultimo_cambio": "2026-12-15",
+          "ultimo_cambio": "2026-12-16",
           "resumen": "",
           "skills": [],
           "protocolo": "",
@@ -81,10 +81,10 @@
               22,
               45,
               92,
-              16
+              17
             ],
             "actores_60d": {
-              "Claude": 218,
+              "Claude": 219,
               "Emi": 261,
               "ChatGPT · Codex": 30
             }
@@ -2362,9 +2362,9 @@
           78,
           68,
           127,
-          26
+          27
         ],
-        "esta_semana": 26,
+        "esta_semana": 27,
         "semana_pasada": 127,
         "dias_sin_movimiento": -1,
         "pendientes_abiertos": 0,
@@ -2524,10 +2524,10 @@
       114,
       90,
       139,
-      77
+      78
     ],
     "actores_60d": {
-      "Claude": 771,
+      "Claude": 772,
       "Emi": 425,
       "GitHub Actions": 65,
       "ChatGPT · Codex": 39
@@ -2739,12 +2739,12 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-15T19:52:04-0600",
+    "revisado": "2026-12-15T20:05:42-0600",
     "resumen": {
-      "ok": 22,
+      "ok": 23,
       "pendiente": 1,
       "atencion": 1,
-      "falla": 1
+      "falla": 0
     },
     "chequeos": [
       {
@@ -2862,9 +2862,9 @@
       {
         "area": "INDEP",
         "nombre": "Reporte de expedientes INDEP",
-        "estado": "falla",
-        "detalle": "Hoy no se ha regenerado; el último es de ayer.",
-        "quien": "relevo"
+        "estado": "ok",
+        "detalle": "Regenerado hoy.",
+        "quien": ""
       },
       {
         "area": "Cerebro",

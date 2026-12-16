@@ -1,11 +1,11 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-15T19:52:04-0600",
+ "revisado": "2026-12-15T20:05:42-0600",
  "resumen": {
-  "ok": 22,
+  "ok": 23,
   "pendiente": 1,
   "atencion": 1,
-  "falla": 1
+  "falla": 0
  },
  "chequeos": [
   {
@@ -156,10 +156,10 @@
    "id": "indep-reporte",
    "area": "INDEP",
    "nombre": "Reporte de expedientes INDEP",
-   "estado": "falla",
-   "detalle": "Hoy no se ha regenerado; el último es de ayer.",
-   "quien": "relevo",
-   "desde": "2026-12-15T14:30"
+   "estado": "ok",
+   "detalle": "Regenerado hoy.",
+   "quien": "",
+   "desde": "2026-12-15T20:05"
   },
   {
    "id": "cerebro-cierre",
@@ -244,9 +244,8 @@
  "aviso": {
   "numero": 11,
   "ids": [
-   "indep-reporte",
    "rutinas"
   ],
-  "huella": "bdafee8cac008caa"
+  "huella": "d88e9d5df39c2bd3"
  }
 }
