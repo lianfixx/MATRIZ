@@ -25,7 +25,7 @@ https://github.com/lianfixx/ACCION-TLALNEPANTLA- · último cambio: 16 dic 2026
 
 Sitio público y administración editorial. Portada, agenda, publicaciones, imágenes, opiniones moderadas y seguimiento de solicitudes. Código React/Vinext con Worker, Cloudflare D1 y R2 a través de Sites.
 
-Último registro: 16 dic 2026 · publicado el aviso que dice a dónde pasa la convocatoria · Agente: Claude (claude-fable-5-2)
+Último registro: 16 dic 2026 · corte de estado del 16 de diciembre · Agente: Claude (claude-fable-5-2)
 
 ## Skills instaladas en Claude
 

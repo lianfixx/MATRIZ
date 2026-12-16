@@ -498,6 +498,12 @@
           "registro": [
             {
               "fecha": "2026-12-16",
+              "titulo": "corte de estado del 16 de diciembre",
+              "agente": "Claude (claude-fable-5-2)",
+              "pendiente": ""
+            },
+            {
+              "fecha": "2026-12-16",
               "titulo": "publicado el aviso que dice a dónde pasa la convocatoria",
               "agente": "Claude (claude-fable-5-2)",
               "pendiente": ""
@@ -537,12 +543,6 @@
               "titulo": "la rama publicada pasa a la principal",
               "agente": "Claude (claude-fable-5-2)",
               "pendiente": ""
-            },
-            {
-              "fecha": "2026-12-15",
-              "titulo": "estado de la skill al 15 de diciembre",
-              "agente": "Claude (claude-fable-5-2)",
-              "pendiente": "llevar a `main` la rama publicada, con autorización de Emi."
             }
           ],
           "actividad": {
@@ -564,10 +564,10 @@
               1,
               2,
               0,
-              7
+              8
             ],
             "actores_60d": {
-              "Claude": 48,
+              "Claude": 49,
               "ChatGPT · Codex": 1,
               "Emi": 2
             }
@@ -2400,9 +2400,9 @@
           1,
           2,
           0,
-          7
+          8
         ],
-        "esta_semana": 7,
+        "esta_semana": 8,
         "semana_pasada": 0,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2524,10 +2524,10 @@
       114,
       90,
       139,
-      97
+      98
     ],
     "actores_60d": {
-      "Claude": 789,
+      "Claude": 790,
       "Emi": 425,
       "GitHub Actions": 67,
       "ChatGPT · Codex": 39
