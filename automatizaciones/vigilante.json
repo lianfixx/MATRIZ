@@ -1,6 +1,6 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-16T00:02:59-0600",
+ "revisado": "2026-12-16T01:25:28-0600",
  "resumen": {
   "ok": 23,
   "pendiente": 1,
@@ -112,7 +112,7 @@
    "area": "INDEP",
    "nombre": "Lectura del boletín de la Junta (INDEP)",
    "estado": "ok",
-   "detalle": "Hoy todavía no toca; su última lectura fue ayer («sin_novedades»).",
+   "detalle": "Hoy todavía no toca; su última lectura fue hoy («sin_novedades»).",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
