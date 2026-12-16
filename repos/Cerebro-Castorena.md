@@ -2,9 +2,9 @@
 tipo: "repo"
 cerebro: "Castorena"
 visibilidad: "público"
-ultimo_cambio: 2026-12-15
+ultimo_cambio: 2026-12-16
 skills: 1
-commits_8_semanas: 97
+commits_8_semanas: 98
 github: "https://github.com/lianfixx/Cerebro-Castorena-"
 tags:
   - "repo"
@@ -14,7 +14,7 @@ generado: "tools/generar.py · no editar a mano: se reescribe cada día"
 
 # Cerebro-Castorena-
 
-Cerebro: [[Castorena]] · público · último cambio: 15 dic 2026
+Cerebro: [[Castorena]] · público · último cambio: 16 dic 2026
 
 [Abrir en GitHub](https://github.com/lianfixx/Cerebro-Castorena-)
 
