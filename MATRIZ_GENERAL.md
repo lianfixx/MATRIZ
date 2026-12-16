@@ -55,14 +55,14 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 |---|---|---|---|---|---|---|
 | Castorena | 5 | 36 | 127 | 0 | 0 | 0 |
 | MILLA ABOGADOS | 5 | 0 | 0 | 42 | 0 | 0 |
-| Acción Tlalnepantla | 1 | 6 | 0 | 0 | 0 | 0 |
+| Acción Tlalnepantla | 1 | 7 | 0 | 0 | 0 | 0 |
 | Contenido y video | 8 | 8 | 8 | 0 | 0 | 0 |
 | Estudio | 2 | 0 | 0 | 21 | 0 | 0 |
 | Productos | 2 | 43 | 2 | 0 | 0 | 0 |
 | Herramientas | 6 | 3 | 2 | 2 | 0 | 0 |
 | Sitios web | 3 | 0 | 0 | 16 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 788, Emi 425, GitHub Actions 67, ChatGPT · Codex 39.
+Quién trabajó en los últimos 60 días (commits): Claude 789, Emi 425, GitHub Actions 67, ChatGPT · Codex 39.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -145,8 +145,7 @@ Acción Política Juvenil Tlalnepantla (PAN): sitio, formatos, eventos y materia
 
 - **ACCION-TLALNEPANTLA-** (público) · https://github.com/lianfixx/ACCION-TLALNEPANTLA- · último cambio 16 dic 2026
   - Sitio público y administración editorial. Portada, agenda, publicaciones, imágenes, opiniones moderadas y seguimiento de solicitudes. Código React/Vinext con Worker, Cloudflare D1 y R2 a través de Sites.
-  - Último: 16 dic 2026 · el aviso de pausa dice a dónde pasa la convocatoria · Claude (claude-fable-5-2)
-  - Pendiente: el aviso conserva «Las postulaciones recibidas se conservan». Pasar esas postulaciones a otra persona moral es una transferencia de datos personales y necesita decisión de Emi antes de hacerse.
+  - Último: 16 dic 2026 · publicado el aviso que dice a dónde pasa la convocatoria · Claude (claude-fable-5-2)
 
 ### Skills instaladas en Claude
 

@@ -25,8 +25,7 @@ https://github.com/lianfixx/ACCION-TLALNEPANTLA- · último cambio: 16 dic 2026
 
 Sitio público y administración editorial. Portada, agenda, publicaciones, imágenes, opiniones moderadas y seguimiento de solicitudes. Código React/Vinext con Worker, Cloudflare D1 y R2 a través de Sites.
 
-Último registro: 16 dic 2026 · el aviso de pausa dice a dónde pasa la convocatoria · Agente: Claude (claude-fable-5-2)
-Pendiente: el aviso conserva «Las postulaciones recibidas se conservan». Pasar esas postulaciones a otra persona moral es una transferencia de datos personales y necesita decisión de Emi antes de hacerse.
+Último registro: 16 dic 2026 · publicado el aviso que dice a dónde pasa la convocatoria · Agente: Claude (claude-fable-5-2)
 
 ## Skills instaladas en Claude
 
