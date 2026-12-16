@@ -498,6 +498,12 @@
           "registro": [
             {
               "fecha": "2026-12-16",
+              "titulo": "aviso de pausa publicado y «Un día en el Cabildo» reprogramado",
+              "agente": "Claude (claude-fable-5-2)",
+              "pendiente": ""
+            },
+            {
+              "fecha": "2026-12-16",
               "titulo": "el aviso de pausa de Enlaces aclara que las fechas quedaron sin efecto",
               "agente": "Claude (claude-fable-5-2)",
               "pendiente": ""
@@ -537,12 +543,6 @@
               "titulo": "Apertura de Enlaces APJ 2027 comprobada",
               "agente": "Claude Code (sesión en la nube, tarea programada)",
               "pendiente": "ninguna prueba con una cuenta real todavía; la primera postulación lo acreditará."
-            },
-            {
-              "fecha": "2026-11-17",
-              "titulo": "Decisiones de Emi sobre cuentas, retiros y evidencias",
-              "agente": "Claude Code (sesión en la nube)",
-              "pendiente": ""
             }
           ],
           "actividad": {
@@ -564,10 +564,10 @@
               1,
               2,
               0,
-              4
+              5
             ],
             "actores_60d": {
-              "Claude": 45,
+              "Claude": 46,
               "ChatGPT · Codex": 1,
               "Emi": 2
             }
@@ -1393,10 +1393,10 @@
               0,
               5,
               2,
-              40
+              41
             ],
             "actores_60d": {
-              "Claude": 49,
+              "Claude": 50,
               "GitHub Actions": 3,
               "ChatGPT · Codex": 3
             }
@@ -2400,9 +2400,9 @@
           1,
           2,
           0,
-          4
+          5
         ],
-        "esta_semana": 4,
+        "esta_semana": 5,
         "semana_pasada": 0,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2457,9 +2457,9 @@
           1,
           5,
           2,
-          40
+          41
         ],
-        "esta_semana": 40,
+        "esta_semana": 41,
         "semana_pasada": 2,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2524,10 +2524,10 @@
       114,
       90,
       139,
-      89
+      91
     ],
     "actores_60d": {
-      "Claude": 781,
+      "Claude": 783,
       "Emi": 425,
       "GitHub Actions": 67,
       "ChatGPT · Codex": 39

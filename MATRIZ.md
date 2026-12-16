@@ -18,18 +18,18 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 |---|---|---|---|---|---|
 | [[Castorena]] | 5 | 34 commits | 0 días | 0 | Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP, escritos y monitor del DOF. |
 | [[MILLA ABOGADOS]] | 5 | 0 commits | 42 días | 0 | El despacho de Emi: sitio, asesorías, monitoreo de expedientes, captación e Impulso Libre. |
-| [[Acción Tlalnepantla]] | 1 | 4 commits | 0 días | 0 | Acción Política Juvenil Tlalnepantla (PAN): sitio, formatos, eventos y materiales. |
+| [[Acción Tlalnepantla]] | 1 | 5 commits | 0 días | 0 | Acción Política Juvenil Tlalnepantla (PAN): sitio, formatos, eventos y materiales. |
 | [[Contenido y video]] | 8 | 8 commits | 0 días | 0 | Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio, X, Instagram, TikTok, LinkedIn, la matriz de redes (REDES) e historias de Instagram. |
 | [[Estudio]] | 2 | 0 commits | 21 días | 0 | Maestría en Alta Dirección y pizarras de estudio. |
-| [[Productos]] | 2 | 40 commits | 0 días | 0 | Productos propios de Emi: PANEL FIRMA (gestión jurídica) y Mes (finanzas personales). |
+| [[Productos]] | 2 | 41 commits | 0 días | 0 | Productos propios de Emi: PANEL FIRMA (gestión jurídica) y Mes (finanzas personales). |
 | [[Herramientas]] | 6 | 3 commits | 2 días | 0 | Piezas que sirven a todos los cerebros: estilo de Emi, selector de modelo, entorno de Cloudflare, computadora virtual (Simular Box), ingeniería inversa y biblioteca de templates web de Imperio (PRIVADO-IMPERIO). |
 | [[Sitios web]] | 3 | 0 commits | 16 días | 0 | Sitios web de Emi ya publicados que se recuperan y mantienen: su página personal (emilianomilla.site), Sistemas Digitales y Vicente Diablo (música en vivo). |
 
 ## Lo último que se hizo
 
+- 16 dic 2026 · **ACCION-TLALNEPANTLA-** · aviso de pausa publicado y «Un día en el Cabildo» reprogramado · Agente: Claude (claude-fable-5-2)
 - 16 dic 2026 · **ACCION-TLALNEPANTLA-** · el aviso de pausa de Enlaces aclara que las fechas quedaron sin efecto · Agente: Claude (claude-fable-5-2)
 - 15 dic 2026 · **ACCION-TLALNEPANTLA-** · segundo factor publicado · Agente: Claude Code (claude-opus-5-5)
-- 15 dic 2026 · **ACCION-TLALNEPANTLA-** · segundo factor para el panel · Agente: Claude Code (claude-opus-5-5)
 - 15 dic 2026 · **X** · Algoritmo de X por la API: X cambió y falta la llave de la API; le toca a la suscripción · Agente: GitHub Actions (workflow «algoritmo-api.yml», corrida [teléfono]), sin modelo
 - 15 dic 2026 · **REDES** · Revisión botón por botón y guía del panel · Agente: Claude Code (claude-opus-5-5), tarea «Llevar segundo factor y revisión completa a tus otros paneles» del canal indep-castorena
 - 15 dic 2026 · **REDES** · Segundo factor obligatorio y sesión de un día · Agente: Claude Code (claude-opus-5-5), tarea «Llevar segundo factor y revisión completa a tus otros paneles» del canal indep-castorena
