@@ -4,8 +4,9 @@ cerebro: "Acción Tlalnepantla"
 visibilidad: "público"
 ultimo_cambio: 2026-12-16
 skills: 0
-commits_8_semanas: 48
+commits_8_semanas: 49
 ultimo_agente: "Claude (claude-fable-5-2)"
+pendiente: "el aviso conserva «Las postulaciones recibidas se conservan». Pasar esas postulaciones a otra persona moral es una transferencia de datos personales y necesita decisión de Emi antes de hacerse."
 github: "https://github.com/lianfixx/ACCION-TLALNEPANTLA-"
 tags:
   - "repo"
@@ -23,8 +24,12 @@ Sitio público y administración editorial. Portada, agenda, publicaciones, imá
 
 ## Últimos registros
 
+- 16 dic 2026 · el aviso de pausa dice a dónde pasa la convocatoria · Agente: Claude (claude-fable-5-2)
 - 16 dic 2026 · aviso de pausa publicado y «Un día en el Cabildo» reprogramado · Agente: Claude (claude-fable-5-2)
 - 16 dic 2026 · el aviso de pausa de Enlaces aclara que las fechas quedaron sin efecto · Agente: Claude (claude-fable-5-2)
 - 15 dic 2026 · segundo factor publicado · Agente: Claude Code (claude-opus-5-5)
 - 15 dic 2026 · segundo factor para el panel · Agente: Claude Code (claude-opus-5-5)
-- 15 dic 2026 · la rama publicada pasa a la principal · Agente: Claude (claude-fable-5-2)
+
+## Pendiente más reciente
+
+el aviso conserva «Las postulaciones recibidas se conservan». Pasar esas postulaciones a otra persona moral es una transferencia de datos personales y necesita decisión de Emi antes de hacerse.

@@ -498,6 +498,12 @@
           "registro": [
             {
               "fecha": "2026-12-16",
+              "titulo": "el aviso de pausa dice a dónde pasa la convocatoria",
+              "agente": "Claude (claude-fable-5-2)",
+              "pendiente": "el aviso conserva «Las postulaciones recibidas se conservan». Pasar esas postulaciones a otra persona moral es una transferencia de datos personales y necesita decisión de Emi antes de hacerse."
+            },
+            {
+              "fecha": "2026-12-16",
               "titulo": "aviso de pausa publicado y «Un día en el Cabildo» reprogramado",
               "agente": "Claude (claude-fable-5-2)",
               "pendiente": ""
@@ -537,12 +543,6 @@
               "titulo": "Pausa de Enlaces APJ 2027 y del registro a comisiones",
               "agente": "Claude Code (sesión en la nube)",
               "pendiente": ""
-            },
-            {
-              "fecha": "2026-11-23",
-              "titulo": "Apertura de Enlaces APJ 2027 comprobada",
-              "agente": "Claude Code (sesión en la nube, tarea programada)",
-              "pendiente": "ninguna prueba con una cuenta real todavía; la primera postulación lo acreditará."
             }
           ],
           "actividad": {
@@ -564,10 +564,10 @@
               1,
               2,
               0,
-              5
+              6
             ],
             "actores_60d": {
-              "Claude": 46,
+              "Claude": 47,
               "ChatGPT · Codex": 1,
               "Emi": 2
             }
@@ -2400,14 +2400,14 @@
           1,
           2,
           0,
-          5
+          6
         ],
-        "esta_semana": 5,
+        "esta_semana": 6,
         "semana_pasada": 0,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
-        "pendientes_de_repos": 0,
+        "pendientes_de_repos": 1,
         "tareas_falladas": 0
       },
       "contenido-y-video": {
@@ -2524,10 +2524,10 @@
       114,
       90,
       139,
-      95
+      96
     ],
     "actores_60d": {
-      "Claude": 787,
+      "Claude": 788,
       "Emi": 425,
       "GitHub Actions": 67,
       "ChatGPT · Codex": 39
