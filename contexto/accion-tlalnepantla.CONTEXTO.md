@@ -21,12 +21,11 @@ Soy Emi (Yohualli Emiliano García Milla). Este es el cerebro «Acción Tlalnepa
 
 ### ACCION-TLALNEPANTLA- (público)
 
-https://github.com/lianfixx/ACCION-TLALNEPANTLA- · último cambio: 15 dic 2026
+https://github.com/lianfixx/ACCION-TLALNEPANTLA- · último cambio: 16 dic 2026
 
 Sitio público y administración editorial. Portada, agenda, publicaciones, imágenes, opiniones moderadas y seguimiento de solicitudes. Código React/Vinext con Worker, Cloudflare D1 y R2 a través de Sites.
 
-Último registro: 15 dic 2026 · segundo factor publicado · Agente: Claude Code (claude-opus-5-5)
-Pendiente: Emi y quien tenga permiso del panel activan su segundo factor la próxima vez que entren.
+Último registro: 16 dic 2026 · el aviso de pausa de Enlaces aclara que las fechas quedaron sin efecto · Agente: Claude (claude-fable-5-2)
 
 ## Skills instaladas en Claude
 

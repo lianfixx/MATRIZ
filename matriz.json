@@ -491,11 +491,17 @@
           "url": "https://github.com/lianfixx/ACCION-TLALNEPANTLA-",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-12-15",
+          "ultimo_cambio": "2026-12-16",
           "resumen": "Sitio público y administración editorial. Portada, agenda, publicaciones, imágenes, opiniones moderadas y seguimiento de solicitudes. Código React/Vinext con Worker, Cloudflare D1 y R2 a través de Sites.",
           "skills": [],
           "protocolo": "1.1.0",
           "registro": [
+            {
+              "fecha": "2026-12-16",
+              "titulo": "el aviso de pausa de Enlaces aclara que las fechas quedaron sin efecto",
+              "agente": "Claude (claude-fable-5-2)",
+              "pendiente": ""
+            },
             {
               "fecha": "2026-12-15",
               "titulo": "segundo factor publicado",
@@ -537,12 +543,6 @@
               "titulo": "Decisiones de Emi sobre cuentas, retiros y evidencias",
               "agente": "Claude Code (sesión en la nube)",
               "pendiente": ""
-            },
-            {
-              "fecha": "2026-11-16",
-              "titulo": "Panel más rápido y auditoría de interfaz y funcionamiento",
-              "agente": "Claude Code (sesión en la nube)",
-              "pendiente": ""
             }
           ],
           "actividad": {
@@ -564,10 +564,10 @@
               1,
               2,
               0,
-              3
+              4
             ],
             "actores_60d": {
-              "Claude": 44,
+              "Claude": 45,
               "ChatGPT · Codex": 1,
               "Emi": 2
             }
@@ -2400,14 +2400,14 @@
           1,
           2,
           0,
-          3
+          4
         ],
-        "esta_semana": 3,
+        "esta_semana": 4,
         "semana_pasada": 0,
-        "dias_sin_movimiento": 1,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
-        "pendientes_de_repos": 1,
+        "pendientes_de_repos": 0,
         "tareas_falladas": 0
       },
       "contenido-y-video": {
@@ -2524,10 +2524,10 @@
       114,
       90,
       139,
-      87
+      88
     ],
     "actores_60d": {
-      "Claude": 779,
+      "Claude": 780,
       "Emi": 425,
       "GitHub Actions": 67,
       "ChatGPT · Codex": 39
