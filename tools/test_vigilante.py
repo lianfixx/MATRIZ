@@ -227,6 +227,8 @@ class OtrasPiezas(unittest.TestCase):
         self.assertEqual(primera["estado"], v.ATEN)
         segunda = v.ch_panel("p", "Panel", 503, primera)
         self.assertEqual((segunda["estado"], segunda["quien"]), (v.FALLA, "emi"))
+        self.assertEqual(v.ch_panel("p", "Panel", 404, None)["estado"], v.ATEN)  # dirección que ya no lleva a nada
+        self.assertEqual(v.ch_panel("p", "Panel", 410, primera)["estado"], v.FALLA)
 
     def test_vencimientos(self):
         inv = {"vencimientos": [{"nombre": "Token A", "fecha": "2026-12-20"}, {"nombre": "Token B", "fecha": "2027-03-01"},

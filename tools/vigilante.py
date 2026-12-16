@@ -528,7 +528,8 @@ def ch_redes(estado: dict | None, ahora: datetime) -> dict:
 
 def ch_panel(id_: str, nombre: str, codigo: int | None, previo: dict | None) -> dict:
     base = (id_, "Paneles", nombre)
-    if codigo is not None and codigo < 500:
+    # 404 y 410 cuentan como caído: la dirección ya no lleva a nada (Worker sin workers.dev, página borrada).
+    if codigo is not None and codigo < 500 and codigo not in (404, 410):
         return res(*base, OK, "Responde.")
     if previo and previo.get("estado") in (ATEN, FALLA):
         return res(*base, FALLA, "No responde desde hace dos revisiones o más.", "emi", 30)

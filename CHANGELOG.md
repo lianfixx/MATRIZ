@@ -1,5 +1,13 @@
 # Cambios
 
+## 2026-12-16 · El vigilante revisa que respondan el Panel de la firma, la Asociación y APJ
+
+- Agente: Claude (hilo de Claude Duet, auditoría técnica del canal de Castorena)
+- Solicitud: Emi, 16/12/2026, sobre los pendientes de la auditoría: «haz un plan y haz paso por paso bien auditado por favor, actualizado, conectado y perfecto».
+- Cambios: el secreto `VIGILANTE_PANELES` ya lleva tres sitios (Panel de la firma, vista previa de la Asociación y sitio de APJ); sus direcciones viven solo en el secreto. Un panel que responde 404 o 410 ya no cuenta como «Responde»: la primera vez queda en atención y la segunda en falla, como cuando no contesta.
+- Archivos: tools/vigilante.py, tools/test_vigilante.py, CHANGELOG.md.
+- Verificación: `python3 -m unittest discover -s tools -p 'test_*.py'` → 151 aprobadas; `python3 ia/test_guard.py` aprobado; las tres direcciones respondieron 200 desde el box con el mismo agente del vigilante.
+
 ## 2026-12-15 · Segundo factor: recorrido en navegador y aviso de códigos nuevos
 
 - Agente: Claude Code (claude-opus-5-5)
