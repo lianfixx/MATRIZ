@@ -81,10 +81,10 @@
               22,
               45,
               92,
-              31
+              32
             ],
             "actores_60d": {
-              "Claude": 233,
+              "Claude": 234,
               "Emi": 261,
               "ChatGPT · Codex": 30
             }
@@ -2362,9 +2362,9 @@
           78,
           68,
           127,
-          46
+          47
         ],
-        "esta_semana": 46,
+        "esta_semana": 47,
         "semana_pasada": 127,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2524,10 +2524,10 @@
       114,
       90,
       139,
-      110
+      111
     ],
     "actores_60d": {
-      "Claude": 798,
+      "Claude": 799,
       "Emi": 425,
       "GitHub Actions": 71,
       "ChatGPT · Codex": 39
@@ -2747,7 +2747,7 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-17T12:28:54-0600",
+    "revisado": "2026-12-17T12:50:50-0600",
     "resumen": {
       "ok": 26,
       "pendiente": 1,
@@ -2780,7 +2780,7 @@
         "area": "INDEP",
         "nombre": "Boletín TFCA por API",
         "estado": "ok",
-        "detalle": "Su turno de ayer corrió bien.",
+        "detalle": "Su turno de hoy corrió bien.",
         "quien": ""
       },
       {
