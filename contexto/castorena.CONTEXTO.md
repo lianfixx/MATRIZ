@@ -39,7 +39,7 @@ Skills: `escritos-juridicos-castorena`
 
 ### dof-juridico-monitor (público)
 
-https://github.com/lianfixx/dof-juridico-monitor · último cambio: 15 dic 2026
+https://github.com/lianfixx/dof-juridico-monitor · último cambio: 17 dic 2026
 
 Skills: `dof-castorena`
 
