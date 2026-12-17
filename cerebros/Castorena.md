@@ -19,7 +19,7 @@ Parte de la [[MATRIZ]].
 - [[INDEP|INDEP]] · privado · 17 dic 2026
 - [[Escritos-juridicos-CASTORENA|Escritos-juridicos-CASTORENA]] · público · 4 nov 2026 · 1 skill(s)
 - [[dof-juridico-monitor|dof-juridico-monitor]] · público · 15 dic 2026 · 1 skill(s)
-- [[dof-trabajo|dof-trabajo]] · privado · 15 dic 2026
+- [[dof-trabajo|dof-trabajo]] · privado · 16 dic 2026
 
 ## Tareas programadas
 
