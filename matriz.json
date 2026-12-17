@@ -2747,7 +2747,7 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-17T13:08:50-0600",
+    "revisado": "2026-12-17T13:20:45-0600",
     "resumen": {
       "ok": 26,
       "pendiente": 1,
@@ -2850,7 +2850,7 @@
         "area": "INDEP",
         "nombre": "Lectura del boletín del TFCA",
         "estado": "ok",
-        "detalle": "Hoy todavía no toca; su última lectura fue hoy («sin_boletin»).",
+        "detalle": "Leyó hoy («sin_boletin»).",
         "quien": ""
       },
       {
