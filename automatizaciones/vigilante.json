@@ -1,11 +1,11 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-16T18:46:11-0600",
+ "revisado": "2026-12-16T18:50:30-0600",
  "resumen": {
-  "ok": 26,
+  "ok": 25,
   "pendiente": 1,
   "atencion": 1,
-  "falla": 0
+  "falla": 1
  },
  "chequeos": [
   {
@@ -102,10 +102,10 @@
    "id": "hashes-cerebro",
    "area": "Cerebro",
    "nombre": "Auditoría de hashes del Cerebro",
-   "estado": "ok",
-   "detalle": "Su última corrida terminó bien.",
-   "quien": "",
-   "desde": "2026-12-10T17:34"
+   "estado": "falla",
+   "detalle": "Su última corrida falló hoy.",
+   "quien": "relevo",
+   "desde": "2026-12-16T18:50"
   },
   {
    "id": "indep-estado",

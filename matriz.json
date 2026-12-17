@@ -81,10 +81,10 @@
               22,
               45,
               92,
-              27
+              28
             ],
             "actores_60d": {
-              "Claude": 229,
+              "Claude": 230,
               "Emi": 261,
               "ChatGPT · Codex": 30
             }
@@ -2362,9 +2362,9 @@
           78,
           68,
           127,
-          38
+          39
         ],
-        "esta_semana": 38,
+        "esta_semana": 39,
         "semana_pasada": 127,
         "dias_sin_movimiento": -1,
         "pendientes_abiertos": 0,
@@ -2524,10 +2524,10 @@
       114,
       90,
       139,
-      100
+      101
     ],
     "actores_60d": {
-      "Claude": 792,
+      "Claude": 793,
       "Emi": 425,
       "GitHub Actions": 67,
       "ChatGPT · Codex": 39
@@ -2743,12 +2743,12 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-16T18:46:11-0600",
+    "revisado": "2026-12-16T18:50:30-0600",
     "resumen": {
-      "ok": 26,
+      "ok": 25,
       "pendiente": 1,
       "atencion": 1,
-      "falla": 0
+      "falla": 1
     },
     "chequeos": [
       {
@@ -2824,9 +2824,9 @@
       {
         "area": "Cerebro",
         "nombre": "Auditoría de hashes del Cerebro",
-        "estado": "ok",
-        "detalle": "Su última corrida terminó bien.",
-        "quien": ""
+        "estado": "falla",
+        "detalle": "Su última corrida falló hoy.",
+        "quien": "relevo"
       },
       {
         "area": "INDEP",

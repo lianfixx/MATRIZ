@@ -1,18 +1,19 @@
 # Vigilante de las automatizaciones
 
-Última novedad registrada el 16/12/2026 a las 18:46 (hora de México). 26 en orden, 1 en espera, 1 con atención y 0 con falla.
+Última novedad registrada el 16/12/2026 a las 18:50 (hora de México). 25 en orden, 1 en espera, 1 con atención y 1 con falla.
 
 Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cómo funciona: `docs/VIGILANTE.md`.
 
 ## Qué necesita atención
 
+- **Auditoría de hashes del Cerebro** · Falla (lo toma el relevo de Claude). Su última corrida falló hoy. Desde 16/12 a las 18:50.
 - **Rutinas de Claude (suscripción)** · Atención (lo toma el relevo de Claude). 3 de 26 rutinas fallaron o no corrieron en su último turno («Box · aviso de renovación de la conexión con Claude», «Revisión semanal de la Matriz», «Rutina reservada»). Desde 14/12 a las 19:51.
 
 ## Todo lo que se vigila
 
 | Área | Qué | Estado | Detalle |
 | --- | --- | --- | --- |
-| Cerebro | Auditoría de hashes del Cerebro | En orden | Su última corrida terminó bien. |
+| Cerebro | Auditoría de hashes del Cerebro | Falla | Su última corrida falló hoy. |
 | Cerebro | Cierre diario del Cerebro | En orden | Último cierre hoy. |
 | Cerebro | Integración de tareas programadas (Cerebro) | En orden | Su última corrida terminó bien. |
 | Claude | Rutinas de Claude (suscripción) | Atención | 3 de 26 rutinas fallaron o no corrieron en su último turno («Box · aviso de renovación de la conexión con Claude», «Revisión semanal de la Matriz», «Rutina reservada»). |
