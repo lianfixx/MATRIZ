@@ -1,4 +1,4 @@
-# Matriz General de Emi · 16 dic 2026
+# Matriz General de Emi · 17 dic 2026
 
 Este es el archivo único de la Matriz General: el mapa de todo el trabajo de Emi. Si te lo adjuntaron, con esto basta para entender quién es, dónde trabaja, qué hay en cada cerebro, qué se hizo último, qué está pendiente y cómo continuar. Todo nace y se registra desde aquí.
 
@@ -53,14 +53,14 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 
 | Cerebro | Repos | Commits esta semana | Semana pasada | Días sin movimiento | Pendientes | Vencidos |
 |---|---|---|---|---|---|---|
-| Castorena | 5 | 43 | 127 | -1 | 0 | 0 |
-| MILLA ABOGADOS | 5 | 0 | 0 | 42 | 0 | 0 |
-| Acción Tlalnepantla | 1 | 8 | 0 | 0 | 0 | 0 |
-| Contenido y video | 8 | 8 | 8 | 0 | 0 | 0 |
-| Estudio | 2 | 0 | 0 | 21 | 0 | 0 |
-| Productos | 2 | 43 | 2 | 0 | 0 | 0 |
-| Herramientas | 6 | 3 | 2 | 2 | 0 | 0 |
-| Sitios web | 3 | 0 | 0 | 16 | 0 | 0 |
+| Castorena | 5 | 43 | 127 | 0 | 0 | 0 |
+| MILLA ABOGADOS | 5 | 0 | 0 | 43 | 0 | 0 |
+| Acción Tlalnepantla | 1 | 8 | 0 | 1 | 0 | 0 |
+| Contenido y video | 8 | 8 | 8 | 1 | 0 | 0 |
+| Estudio | 2 | 0 | 0 | 22 | 0 | 0 |
+| Productos | 2 | 43 | 2 | 1 | 0 | 0 |
+| Herramientas | 6 | 3 | 2 | 3 | 0 | 0 |
+| Sitios web | 3 | 0 | 0 | 17 | 0 | 0 |
 
 Quién trabajó en los últimos 60 días (commits): Claude 795, Emi 425, GitHub Actions 69, ChatGPT · Codex 39.
 
@@ -70,7 +70,7 @@ Avisos: falló «Vigilante · relevo (anterior, reemplazada el 14/12)» (falló:
 
 ## Guardián (seguridad y privacidad)
 
-**46/100 · En riesgo** · revisión del 16 dic 2026. Audita todos los repositorios: llaves, historial de Git, credenciales, accesos, qué sale, datos de clientes, memoria para IA y origen de las skills. Aquí solo hay conteos; el detalle es privado (ver `docs/GUARDIAN.md`).
+**46/100 · En riesgo** · revisión del 17 dic 2026. Audita todos los repositorios: llaves, historial de Git, credenciales, accesos, qué sale, datos de clientes, memoria para IA y origen de las skills. Aquí solo hay conteos; el detalle es privado (ver `docs/GUARDIAN.md`).
 
 - 🔑 Llaves a la vista: Bien (3 bajo, 2 aviso)
 - 🕵️ Secretos en el historial de Git: Bien (2 aviso)
