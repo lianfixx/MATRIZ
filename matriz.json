@@ -81,10 +81,10 @@
               22,
               45,
               92,
-              29
+              30
             ],
             "actores_60d": {
-              "Claude": 231,
+              "Claude": 232,
               "Emi": 261,
               "ChatGPT · Codex": 30
             }
@@ -2362,9 +2362,9 @@
           78,
           68,
           127,
-          43
+          44
         ],
-        "esta_semana": 43,
+        "esta_semana": 44,
         "semana_pasada": 127,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2524,10 +2524,10 @@
       114,
       90,
       139,
-      105
+      106
     ],
     "actores_60d": {
-      "Claude": 795,
+      "Claude": 796,
       "Emi": 425,
       "GitHub Actions": 69,
       "ChatGPT · Codex": 39
@@ -2747,7 +2747,7 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-17T00:02:42-0600",
+    "revisado": "2026-12-17T08:41:34-0600",
     "resumen": {
       "ok": 26,
       "pendiente": 1,
@@ -2836,7 +2836,7 @@
         "area": "INDEP",
         "nombre": "Lectura del boletín de la Junta (INDEP)",
         "estado": "ok",
-        "detalle": "Hoy todavía no toca; su última lectura fue ayer («sin_novedades»).",
+        "detalle": "Hoy todavía no toca; su última lectura fue hoy («sin_novedades»).",
         "quien": ""
       },
       {
