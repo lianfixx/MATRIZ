@@ -13,7 +13,7 @@
           "url": "https://github.com/lianfixx/Cerebro-Castorena-",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-12-17",
+          "ultimo_cambio": "2026-12-16",
           "resumen": "",
           "skills": [
             {
@@ -42,10 +42,10 @@
               14,
               13,
               27,
-              6
+              7
             ],
             "actores_60d": {
-              "Claude": 92,
+              "Claude": 93,
               "Emi": 6,
               "ChatGPT · Codex": 1
             }
@@ -2362,9 +2362,9 @@
           78,
           68,
           127,
-          40
+          41
         ],
-        "esta_semana": 40,
+        "esta_semana": 41,
         "semana_pasada": 127,
         "dias_sin_movimiento": -1,
         "pendientes_abiertos": 0,
@@ -2524,10 +2524,10 @@
       114,
       90,
       139,
-      102
+      103
     ],
     "actores_60d": {
-      "Claude": 793,
+      "Claude": 794,
       "Emi": 425,
       "GitHub Actions": 68,
       "ChatGPT · Codex": 39
@@ -2743,12 +2743,12 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-16T18:50:30-0600",
+    "revisado": "2026-12-16T19:54:14-0600",
     "resumen": {
-      "ok": 25,
+      "ok": 26,
       "pendiente": 1,
       "atencion": 1,
-      "falla": 1
+      "falla": 0
     },
     "chequeos": [
       {
@@ -2824,9 +2824,9 @@
       {
         "area": "Cerebro",
         "nombre": "Auditoría de hashes del Cerebro",
-        "estado": "falla",
-        "detalle": "Su última corrida falló hoy.",
-        "quien": "relevo"
+        "estado": "ok",
+        "detalle": "Su última corrida terminó bien.",
+        "quien": ""
       },
       {
         "area": "INDEP",
