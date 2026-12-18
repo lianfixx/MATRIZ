@@ -389,7 +389,7 @@
             ],
             "commits": [
               0,
-              1,
+              5,
               0,
               0,
               0,
@@ -398,7 +398,7 @@
               0
             ],
             "actores_60d": {
-              "Claude": 1
+              "Claude": 5
             }
           }
         },
@@ -558,16 +558,18 @@
             ],
             "commits": [
               0,
+              9,
+              21,
+              10,
+              1,
+              2,
               0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1
+              8
             ],
             "actores_60d": {
-              "Claude": 1
+              "Claude": 49,
+              "ChatGPT · Codex": 1,
+              "Emi": 2
             }
           }
         }
@@ -2373,7 +2375,7 @@
       "milla-abogados": {
         "semanas": [
           0,
-          27,
+          31,
           0,
           0,
           0,
@@ -2392,15 +2394,15 @@
       "accion-tlalnepantla": {
         "semanas": [
           0,
+          9,
+          21,
+          10,
+          1,
+          2,
           0,
-          0,
-          0,
-          0,
-          0,
-          0,
-          1
+          8
         ],
-        "esta_semana": 1,
+        "esta_semana": 8,
         "semana_pasada": 0,
         "dias_sin_movimiento": 2,
         "pendientes_abiertos": 0,
@@ -2516,19 +2518,19 @@
     ],
     "commits_por_semana": [
       154,
-      183,
-      255,
-      91,
-      113,
-      88,
+      196,
+      276,
+      101,
+      114,
+      90,
       139,
-      118
+      125
     ],
     "actores_60d": {
-      "Claude": 759,
-      "Emi": 415,
+      "Claude": 811,
+      "Emi": 417,
       "GitHub Actions": 73,
-      "ChatGPT · Codex": 38
+      "ChatGPT · Codex": 39
     },
     "vencimientos": [
       {
