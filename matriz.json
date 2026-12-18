@@ -765,16 +765,15 @@
             "commits": [
               0,
               0,
-              16,
-              12,
-              1,
               0,
-              2,
+              0,
+              0,
+              0,
+              0,
               1
             ],
             "actores_60d": {
-              "GitHub Actions": 2,
-              "Claude": 30
+              "GitHub Actions": 1
             }
           }
         },
@@ -2414,15 +2413,15 @@
         "semanas": [
           0,
           9,
-          128,
-          64,
-          18,
+          112,
+          52,
+          17,
           7,
-          8,
+          6,
           10
         ],
         "esta_semana": 10,
-        "semana_pasada": 8,
+        "semana_pasada": 6,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
@@ -2519,17 +2518,17 @@
     "commits_por_semana": [
       154,
       196,
-      276,
-      101,
-      114,
+      260,
+      89,
+      113,
       90,
-      139,
+      137,
       123
     ],
     "actores_60d": {
-      "Claude": 809,
+      "Claude": 779,
       "Emi": 417,
-      "GitHub Actions": 73,
+      "GitHub Actions": 72,
       "ChatGPT · Codex": 39
     },
     "vencimientos": [
