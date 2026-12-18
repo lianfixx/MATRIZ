@@ -4,7 +4,7 @@ cerebro: "Contenido y video"
 visibilidad: "público"
 ultimo_cambio: 2026-12-15
 skills: 1
-commits_8_semanas: 1
+commits_8_semanas: 32
 ultimo_agente: "GitHub Actions (workflow «algoritmo-api.yml», corrida [teléfono]), sin modelo"
 pendiente: "la tarea de la suscripción hace la revisión completa como antes."
 github: "https://github.com/lianfixx/X"
