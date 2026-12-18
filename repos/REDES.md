@@ -2,9 +2,9 @@
 tipo: "repo"
 cerebro: "Contenido y video"
 visibilidad: "público"
-ultimo_cambio: 2026-12-17
+ultimo_cambio: 2026-12-18
 skills: 1
-commits_8_semanas: 100
+commits_8_semanas: 101
 ultimo_agente: "Claude Code (claude-opus-5-5), tarea «Llevar segundo factor y revisión completa a tus otros paneles» del canal indep-castorena"
 pendiente: "nada."
 github: "https://github.com/lianfixx/REDES"
@@ -16,7 +16,7 @@ generado: "tools/generar.py · no editar a mano: se reescribe cada día"
 
 # REDES
 
-Cerebro: [[Contenido y video]] · público · último cambio: 17 dic 2026
+Cerebro: [[Contenido y video]] · público · último cambio: 18 dic 2026
 
 [Abrir en GitHub](https://github.com/lianfixx/REDES)
 
