@@ -15,7 +15,7 @@ Parte de la [[MATRIZ]].
 
 ## Repositorios
 
-- [[Cerebro-Castorena|Cerebro-Castorena-]] · público · 16 dic 2026 · 1 skill(s)
+- [[Cerebro-Castorena|Cerebro-Castorena-]] · público · 18 dic 2026 · 1 skill(s)
 - [[INDEP|INDEP]] · privado · 18 dic 2026
 - [[Escritos-juridicos-CASTORENA|Escritos-juridicos-CASTORENA]] · público · 4 nov 2026 · 1 skill(s)
 - [[dof-juridico-monitor|dof-juridico-monitor]] · público · 17 dic 2026 · 1 skill(s)
