@@ -85,7 +85,7 @@
             ],
             "actores_60d": {
               "Claude": 240,
-              "Emi": 255,
+              "Emi": 253,
               "ChatGPT · Codex": 30
             }
           }
@@ -2528,7 +2528,7 @@
     ],
     "actores_60d": {
       "Claude": 807,
-      "Emi": 419,
+      "Emi": 417,
       "GitHub Actions": 71,
       "ChatGPT · Codex": 39
     },
@@ -2751,7 +2751,7 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-18T08:41:58-0600",
+    "revisado": "2026-12-18T09:00:47-0600",
     "resumen": {
       "ok": 26,
       "pendiente": 1,
@@ -2777,7 +2777,7 @@
         "area": "INDEP",
         "nombre": "Seguimiento INDEP por API",
         "estado": "ok",
-        "detalle": "Su turno de ayer corrió bien.",
+        "detalle": "Su turno de hoy corrió bien.",
         "quien": ""
       },
       {
