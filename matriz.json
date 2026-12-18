@@ -352,7 +352,7 @@
             ],
             "commits": [
               0,
-              8,
+              1,
               0,
               0,
               0,
@@ -361,8 +361,7 @@
               0
             ],
             "actores_60d": {
-              "Claude": 7,
-              "Emi": 1
+              "Claude": 1
             }
           }
         },
@@ -2375,7 +2374,7 @@
       "milla-abogados": {
         "semanas": [
           0,
-          31,
+          24,
           0,
           0,
           0,
@@ -2518,7 +2517,7 @@
     ],
     "commits_por_semana": [
       154,
-      196,
+      189,
       276,
       101,
       114,
@@ -2527,8 +2526,8 @@
       123
     ],
     "actores_60d": {
-      "Claude": 809,
-      "Emi": 417,
+      "Claude": 803,
+      "Emi": 416,
       "GitHub Actions": 73,
       "ChatGPT · Codex": 39
     },
