@@ -81,10 +81,10 @@
               22,
               45,
               92,
-              38
+              39
             ],
             "actores_60d": {
-              "Claude": 240,
+              "Claude": 241,
               "Emi": 253,
               "ChatGPT · Codex": 30
             }
@@ -2362,9 +2362,9 @@
           78,
           68,
           127,
-          55
+          56
         ],
-        "esta_semana": 55,
+        "esta_semana": 56,
         "semana_pasada": 127,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2524,10 +2524,10 @@
       114,
       90,
       139,
-      121
+      122
     ],
     "actores_60d": {
-      "Claude": 807,
+      "Claude": 808,
       "Emi": 417,
       "GitHub Actions": 73,
       "ChatGPT · Codex": 39
@@ -2751,7 +2751,7 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-18T12:10:31-0600",
+    "revisado": "2026-12-18T12:11:21-0600",
     "resumen": {
       "ok": 26,
       "pendiente": 1,
@@ -2854,7 +2854,7 @@
         "area": "INDEP",
         "nombre": "Lectura del boletín del TFCA",
         "estado": "ok",
-        "detalle": "Hoy todavía no toca; su última lectura fue ayer («sin_boletin»).",
+        "detalle": "Hoy todavía no toca; su última lectura fue hoy («sin_boletin»).",
         "quien": ""
       },
       {
