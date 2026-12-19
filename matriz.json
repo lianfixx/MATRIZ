@@ -2751,7 +2751,7 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-18T18:46:49-0600",
+    "revisado": "2026-12-18T19:51:51-0600",
     "resumen": {
       "ok": 25,
       "pendiente": 1,
@@ -2952,7 +2952,7 @@
         "area": "Claude",
         "nombre": "Rutinas de Claude (suscripción)",
         "estado": "atencion",
-        "detalle": "3 de 26 rutinas fallaron o no corrieron en su último turno («Box · aviso de renovación de la conexión con Claude», «Revisión semanal de la Matriz», «Rutina reservada»).",
+        "detalle": "2 de 26 rutinas fallaron o no corrieron en su último turno («Box · aviso de renovación de la conexión con Claude», «Revisión semanal de la Matriz»).",
         "quien": "relevo"
       }
     ]

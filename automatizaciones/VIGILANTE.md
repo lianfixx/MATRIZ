@@ -1,13 +1,13 @@
 # Vigilante de las automatizaciones
 
-Última novedad registrada el 18/12/2026 a las 18:46 (hora de México). 25 en orden, 1 en espera, 1 con atención y 1 con falla.
+Última novedad registrada el 18/12/2026 a las 19:51 (hora de México). 25 en orden, 1 en espera, 1 con atención y 1 con falla.
 
 Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cómo funciona: `docs/VIGILANTE.md`.
 
 ## Qué necesita atención
 
 - **Reporte de expedientes INDEP** · Falla (lo toma el relevo de Claude). Hoy no se ha regenerado; el último es de ayer. Desde 18/12 a las 14:30.
-- **Rutinas de Claude (suscripción)** · Atención (lo toma el relevo de Claude). 3 de 26 rutinas fallaron o no corrieron en su último turno («Box · aviso de renovación de la conexión con Claude», «Revisión semanal de la Matriz», «Rutina reservada»). Desde 14/12 a las 19:51.
+- **Rutinas de Claude (suscripción)** · Atención (lo toma el relevo de Claude). 2 de 26 rutinas fallaron o no corrieron en su último turno («Box · aviso de renovación de la conexión con Claude», «Revisión semanal de la Matriz»). Desde 14/12 a las 19:51.
 
 ## Todo lo que se vigila
 
@@ -16,7 +16,7 @@ Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cóm
 | Cerebro | Auditoría de hashes del Cerebro | En orden | Su última corrida terminó bien. |
 | Cerebro | Cierre diario del Cerebro | En orden | Último cierre hoy. |
 | Cerebro | Integración de tareas programadas (Cerebro) | En orden | Su última corrida terminó bien. |
-| Claude | Rutinas de Claude (suscripción) | Atención | 3 de 26 rutinas fallaron o no corrieron en su último turno («Box · aviso de renovación de la conexión con Claude», «Revisión semanal de la Matriz», «Rutina reservada»). |
+| Claude | Rutinas de Claude (suscripción) | Atención | 2 de 26 rutinas fallaron o no corrieron en su último turno («Box · aviso de renovación de la conexión con Claude», «Revisión semanal de la Matriz»). |
 | DOF | Lector del DOF por API | En orden | Su turno del miércoles 16/12 corrió bien. |
 | INDEP | Boletín TFCA por API | En orden | Su turno de hoy corrió bien. |
 | INDEP | Boletín de la Junta al corriente | En orden | Cotejado hasta la edición 219. |
