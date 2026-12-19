@@ -3,7 +3,7 @@ tipo: "repo"
 cerebro: "Herramientas"
 visibilidad: "privado"
 ultimo_cambio: 2026-11-28
-commits_8_semanas: 1
+commits_8_semanas: 8
 github: "https://github.com/lianfixx/PRIVADO-IMPERIO"
 tags:
   - "repo"
