@@ -13,7 +13,7 @@
           "url": "https://github.com/lianfixx/Cerebro-Castorena-",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-12-18",
+          "ultimo_cambio": "2026-12-19",
           "resumen": "",
           "skills": [
             {
@@ -42,10 +42,10 @@
               14,
               13,
               27,
-              8
+              9
             ],
             "actores_60d": {
-              "Claude": 94,
+              "Claude": 95,
               "Emi": 6,
               "ChatGPT · Codex": 1
             }
@@ -2362,9 +2362,9 @@
           78,
           68,
           127,
-          61
+          62
         ],
-        "esta_semana": 61,
+        "esta_semana": 62,
         "semana_pasada": 127,
         "dias_sin_movimiento": -1,
         "pendientes_abiertos": 0,
@@ -2524,10 +2524,10 @@
       114,
       90,
       139,
-      127
+      128
     ],
     "actores_60d": {
-      "Claude": 813,
+      "Claude": 814,
       "Emi": 417,
       "GitHub Actions": 73,
       "ChatGPT · Codex": 39
@@ -2751,7 +2751,7 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-18T17:30:47-0600",
+    "revisado": "2026-12-18T18:46:49-0600",
     "resumen": {
       "ok": 25,
       "pendiente": 1,
@@ -2882,7 +2882,7 @@
         "area": "Cerebro",
         "nombre": "Cierre diario del Cerebro",
         "estado": "ok",
-        "detalle": "Último cierre ayer.",
+        "detalle": "Último cierre hoy.",
         "quien": ""
       },
       {
