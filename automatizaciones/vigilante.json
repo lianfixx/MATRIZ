@@ -1,6 +1,6 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-19T18:46:13-0600",
+ "revisado": "2026-12-20T00:03:20-0600",
  "resumen": {
   "ok": 26,
   "pendiente": 1,
@@ -31,7 +31,7 @@
    "area": "INDEP",
    "nombre": "Seguimiento INDEP por API",
    "estado": "ok",
-   "detalle": "Su turno de ayer corrió bien.",
+   "detalle": "Su turno del viernes 18/12 corrió bien.",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
@@ -40,7 +40,7 @@
    "area": "INDEP",
    "nombre": "Boletín TFCA por API",
    "estado": "ok",
-   "detalle": "Su turno de ayer corrió bien.",
+   "detalle": "Su turno del viernes 18/12 corrió bien.",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
@@ -112,7 +112,7 @@
    "area": "INDEP",
    "nombre": "Lectura del boletín de la Junta (INDEP)",
    "estado": "ok",
-   "detalle": "Hoy todavía no toca; su última lectura fue ayer («sin_novedades»).",
+   "detalle": "Hoy todavía no toca; su última lectura fue el viernes 18/12 («sin_novedades»).",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
@@ -130,7 +130,7 @@
    "area": "INDEP",
    "nombre": "Lectura del boletín del TFCA",
    "estado": "ok",
-   "detalle": "Hoy todavía no toca; su última lectura fue ayer («sin_boletin»).",
+   "detalle": "Hoy todavía no toca; su última lectura fue el viernes 18/12 («sin_boletin»).",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
@@ -166,7 +166,7 @@
    "area": "Cerebro",
    "nombre": "Cierre diario del Cerebro",
    "estado": "ok",
-   "detalle": "Último cierre hoy.",
+   "detalle": "Último cierre ayer.",
    "quien": "",
    "desde": "2026-12-14T07:09"
   },
@@ -238,7 +238,7 @@
    "area": "Paneles",
    "nombre": "Panel de la firma (carga de datos)",
    "estado": "ok",
-   "detalle": "Datos cargados ayer.",
+   "detalle": "Datos cargados el viernes 18/12.",
    "quien": "",
    "desde": "2026-12-14T07:42"
   },
