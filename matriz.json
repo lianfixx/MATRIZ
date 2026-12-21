@@ -497,6 +497,12 @@
           "registro": [
             {
               "fecha": "2026-12-21",
+              "titulo": "La ruta reactivada y estado al día",
+              "agente": "Claude (claude-opus-5-6)",
+              "pendiente": ""
+            },
+            {
+              "fecha": "2026-12-21",
               "titulo": "corte de estado del 21 de diciembre",
               "agente": "Claude (claude-fable-5-2)",
               "pendiente": ""
@@ -536,12 +542,6 @@
               "titulo": "segundo factor publicado",
               "agente": "Claude Code (claude-opus-5-5)",
               "pendiente": "Emi y quien tenga permiso del panel activan su segundo factor la próxima vez que entren."
-            },
-            {
-              "fecha": "2026-12-15",
-              "titulo": "segundo factor para el panel",
-              "agente": "Claude Code (claude-opus-5-5)",
-              "pendiente": "con la confirmación de Emi, desplegar y aplicar la migración; luego Emi activa su segundo factor escaneando el código."
             }
           ],
           "actividad": {
@@ -563,10 +563,10 @@
               2,
               0,
               8,
-              1
+              2
             ],
             "actores_60d": {
-              "Claude": 50,
+              "Claude": 51,
               "ChatGPT · Codex": 1,
               "Emi": 2
             }
@@ -2410,9 +2410,9 @@
           2,
           0,
           8,
-          1
+          2
         ],
-        "esta_semana": 1,
+        "esta_semana": 2,
         "semana_pasada": 8,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2534,10 +2534,10 @@
       90,
       139,
       135,
-      25
+      26
     ],
     "actores_60d": {
-      "Claude": 840,
+      "Claude": 841,
       "Emi": 332,
       "GitHub Actions": 79,
       "ChatGPT · Codex": 39
