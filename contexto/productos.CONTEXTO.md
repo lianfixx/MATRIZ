@@ -35,4 +35,5 @@ Alfa de una aplicación de Sistemas Digitales. Mes es un nombre provisional. Int
 
 ## Skills instaladas en Claude
 
+- `panel-firma` · `PANEL-FIRMA-`
 - `mes-continuidad` · `mes.`

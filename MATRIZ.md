@@ -54,15 +54,12 @@ La revisión semanal los asigna a su cerebro; si alguno es dudoso, le pregunta a
 
 ## Automatizaciones y skills
 
-24 tareas programadas activas y 20 skills instaladas en Claude · inventario revisado el 14 dic 2026.
+24 tareas programadas activas y 21 skills instaladas en Claude · inventario revisado el 20 dic 2026.
 
 Fallaron en su última corrida:
 
 - Vigilante · relevo (anterior, reemplazada el 14/12) · Diario 07:50 y 19:50 · pausada (la reemplaza la nueva) · última: 14 dic 2026, falló: corría sin alcanzar los repositorios y nunca dejó su latido
-- DOF Castorena · SJF viernes · Viernes 15:37 · última: 11 dic 2026, falló: límite de uso de la suscripción (el lector nocturno del lunes recoge el Semanario)
-- Radar semanal de tendencias de video · Domingos 21:23 · última: 14 dic 2026, falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio: su texto depende de add_repo, que no existe en una ejecución programada
-- Matriz de Redes · paquete semanal (y revisión mensual el primer domingo) · Domingos 19:47 · última: 14 dic 2026, falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio: su texto depende de add_repo, que no existe en una ejecución programada
-- Actualizar entorno Cloudflare · Domingos 11:58 · última: 14 dic 2026, falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio: su texto depende de add_repo, que no existe en una ejecución programada
+- Radar semanal de tendencias de video · Domingos 21:23 · última: 14 dic 2026, falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio; su turno de hoy es a las 21:23, después de esta revisión
 
 Skills instaladas sin repositorio: `correo-castorena`, `paginas-de-venta`.
 

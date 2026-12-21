@@ -20,6 +20,7 @@ Parte de la [[MATRIZ]].
 
 ## Skills instaladas en Claude
 
+- `panel-firma` · [[PANEL-FIRMA|PANEL-FIRMA-]]
 - `mes-continuidad` · [[mes|mes.]]
 
 Tablero editable: `tablero/productos.md` (o desde el panel). Para otra IA: [[productos.CONTEXTO|archivo de contexto]].

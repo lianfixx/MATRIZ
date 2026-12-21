@@ -1967,7 +1967,7 @@
   ],
   "inventario": {
     "_doc": "Inventario que no vive en los repositorios: tareas programadas y skills instaladas en Claude. Lo actualiza la revisión semanal (docs/REVISION_SEMANAL.md). Solo nombres, horarios y resultados: nunca el texto de las tareas, datos de clientes ni secretos. Horarios en hora del centro de México.",
-    "revisado": "2026-12-14",
+    "revisado": "2026-12-20",
     "tareas": [
       {
         "nombre": "Actualizar la Matriz (GitHub Actions)",
@@ -1989,8 +1989,8 @@
         "repo": "MATRIZ",
         "horario": "Domingos 20:13",
         "estado": "activa",
-        "ultima_corrida": "2026-12-14",
-        "resultado": "recuperada: el domingo 13/12 se detuvo por el límite de uso y terminó el lunes 14/12"
+        "ultima_corrida": "2026-12-20",
+        "resultado": "bien"
       },
       {
         "nombre": "Vigilante · relevo",
@@ -1998,8 +1998,8 @@
         "repo": "MATRIZ",
         "horario": "Diario 07:50 y 19:50",
         "estado": "activa",
-        "resultado": "bien: su primer latido llegó el 14/12 a las 19:51",
-        "ultima_corrida": "2026-12-14"
+        "resultado": "bien: deja su latido dos veces al día desde el 14/12",
+        "ultima_corrida": "2026-12-20"
       },
       {
         "nombre": "Vigilante · relevo (anterior, reemplazada el 14/12)",
@@ -2016,7 +2016,7 @@
         "repo": "MATRIZ",
         "horario": "Diario 12:53",
         "estado": "activa",
-        "ultima_corrida": "2026-12-14",
+        "ultima_corrida": "2026-12-20",
         "resultado": "bien"
       },
       {
@@ -2025,8 +2025,8 @@
         "repo": "Cerebro-Castorena-",
         "horario": "Diario 18:43",
         "estado": "activa",
-        "ultima_corrida": "2026-12-13",
-        "resultado": "recuperada: el 13/12 se detuvo por el límite de uso; no hay cierres del 11 al 13/12 y el del 14/12 (07:00) ya consta"
+        "ultima_corrida": "2026-12-20",
+        "resultado": "bien"
       },
       {
         "nombre": "INDEP seguimiento diario (Claude)",
@@ -2034,7 +2034,7 @@
         "repo": "INDEP",
         "horario": "Lunes a viernes, cada hora de 09:04 a 17:04",
         "estado": "activa",
-        "ultima_corrida": "2026-12-14",
+        "ultima_corrida": "2026-12-18",
         "resultado": "bien"
       },
       {
@@ -2043,7 +2043,7 @@
         "repo": "INDEP",
         "horario": "Lunes a viernes 10:41",
         "estado": "activa",
-        "ultima_corrida": "2026-12-14",
+        "ultima_corrida": "2026-12-18",
         "resultado": "bien"
       },
       {
@@ -2052,7 +2052,7 @@
         "repo": "INDEP",
         "horario": "Lunes a viernes 12:47 y 18:47",
         "estado": "activa",
-        "ultima_corrida": "2026-12-14",
+        "ultima_corrida": "2026-12-18",
         "resultado": "bien"
       },
       {
@@ -2061,8 +2061,8 @@
         "repo": "dof-juridico-monitor",
         "horario": "Lunes y miércoles 19:17 y 20:17",
         "estado": "activa",
-        "ultima_corrida": "2026-12-09",
-        "resultado": "recuperada: se detuvo por el límite de uso; el lector por API corrió de todos modos"
+        "ultima_corrida": "2026-12-16",
+        "resultado": "bien"
       },
       {
         "nombre": "DOF Castorena · lector nocturno (con relevo)",
@@ -2070,8 +2070,8 @@
         "repo": "dof-juridico-monitor",
         "horario": "Lunes y miércoles 21:41",
         "estado": "activa",
-        "ultima_corrida": "2026-12-09",
-        "resultado": "recuperada: se detuvo por el límite de uso; el lector por API corrió y el cierre del jueves salió bien"
+        "ultima_corrida": "2026-12-16",
+        "resultado": "bien"
       },
       {
         "nombre": "DOF Castorena · cierre martes (con relevo)",
@@ -2079,7 +2079,7 @@
         "repo": "dof-juridico-monitor",
         "horario": "Martes 05:50",
         "estado": "activa",
-        "ultima_corrida": "2026-12-08",
+        "ultima_corrida": "2026-12-15",
         "resultado": "bien"
       },
       {
@@ -2088,7 +2088,7 @@
         "repo": "dof-juridico-monitor",
         "horario": "Jueves 06:05",
         "estado": "activa",
-        "ultima_corrida": "2026-12-10",
+        "ultima_corrida": "2026-12-17",
         "resultado": "bien"
       },
       {
@@ -2097,7 +2097,7 @@
         "repo": "dof-juridico-monitor",
         "horario": "Martes y jueves 11:23",
         "estado": "activa",
-        "ultima_corrida": "2026-12-10",
+        "ultima_corrida": "2026-12-17",
         "resultado": "bien"
       },
       {
@@ -2106,8 +2106,8 @@
         "repo": "dof-juridico-monitor",
         "horario": "Viernes 15:37",
         "estado": "activa",
-        "ultima_corrida": "2026-12-11",
-        "resultado": "falló: límite de uso de la suscripción (el lector nocturno del lunes recoge el Semanario)"
+        "ultima_corrida": "2026-12-18",
+        "resultado": "bien"
       },
       {
         "nombre": "DOF Castorena · lector nocturno",
@@ -2151,7 +2151,7 @@
         "repo": "HISTORIAS-",
         "horario": "Domingos 18:47",
         "estado": "activa",
-        "ultima_corrida": "2026-12-13",
+        "ultima_corrida": "2026-12-20",
         "resultado": "bien"
       },
       {
@@ -2161,7 +2161,7 @@
         "horario": "Domingos 21:23",
         "estado": "activa",
         "ultima_corrida": "2026-12-14",
-        "resultado": "falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio: su texto depende de add_repo, que no existe en una ejecución programada"
+        "resultado": "falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio; su turno de hoy es a las 21:23, después de esta revisión"
       },
       {
         "nombre": "Matriz de Redes · paquete semanal (y revisión mensual el primer domingo)",
@@ -2169,8 +2169,8 @@
         "repo": "REDES",
         "horario": "Domingos 19:47",
         "estado": "activa",
-        "ultima_corrida": "2026-12-14",
-        "resultado": "falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio: su texto depende de add_repo, que no existe en una ejecución programada"
+        "ultima_corrida": "2026-12-20",
+        "resultado": "terminó, pero otra vez sin cambios en su repositorio (como el 14/12); revisar si su texto aún depende de add_repo"
       },
       {
         "nombre": "Redes: analizar inspiración del panel",
@@ -2178,7 +2178,7 @@
         "repo": "REDES",
         "horario": "Diario 13:17 y 21:17",
         "estado": "activa",
-        "ultima_corrida": "2026-12-14",
+        "ultima_corrida": "2026-12-20",
         "resultado": "bien"
       },
       {
@@ -2196,8 +2196,8 @@
         "repo": "selector-modelos",
         "horario": "Domingos 18:23",
         "estado": "activa",
-        "ultima_corrida": "2026-12-14",
-        "resultado": "corrió a mano el 14/12 y terminó; no se pudo comprobar si escribió en su repositorio (privado)"
+        "ultima_corrida": "2026-12-20",
+        "resultado": "bien"
       },
       {
         "nombre": "Actualizar entorno Cloudflare",
@@ -2205,8 +2205,8 @@
         "repo": "cloudfare",
         "horario": "Domingos 11:58",
         "estado": "activa",
-        "ultima_corrida": "2026-12-14",
-        "resultado": "falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio: su texto depende de add_repo, que no existe en una ejecución programada"
+        "ultima_corrida": "2026-12-20",
+        "resultado": "terminó, pero sin cambios en su repositorio desde el 11/12 (como el 14/12); revisar si su texto aún depende de add_repo"
       },
       {
         "nombre": "Box · aviso de renovación de la conexión con Claude",
@@ -2215,7 +2215,7 @@
         "horario": "Días 5 y 8 de cada mes, 12:37",
         "estado": "activa",
         "ultima_corrida": "2026-12-08",
-        "resultado": "recuperada: el 8/12 se detuvo por el límite de uso; el box sí responde (comprobado el 14/12)"
+        "resultado": "recuperada: el 8/12 se detuvo por el límite de uso; el box sí responde. Su próximo turno es el 5/1"
       }
     ],
     "skills_instaladas": [
@@ -2283,6 +2283,11 @@
         "nombre": "tareas-maestria",
         "cerebro": "estudio",
         "repo": "maestria-alta-direccion"
+      },
+      {
+        "nombre": "panel-firma",
+        "cerebro": "productos",
+        "repo": "PANEL-FIRMA-"
       },
       {
         "nombre": "mes-continuidad",
@@ -2375,7 +2380,7 @@
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
-        "tareas_falladas": 1
+        "tareas_falladas": 0
       },
       "milla-abogados": {
         "semanas": [
@@ -2432,7 +2437,7 @@
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 6,
-        "tareas_falladas": 2
+        "tareas_falladas": 1
       },
       "estudio": {
         "semanas": [
@@ -2489,7 +2494,7 @@
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 1,
-        "tareas_falladas": 1
+        "tareas_falladas": 0
       },
       "sitios-web": {
         "semanas": [

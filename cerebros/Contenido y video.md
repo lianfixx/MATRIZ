@@ -27,10 +27,10 @@ Parte de la [[MATRIZ]].
 ## Tareas programadas
 
 - Revisión semanal del algoritmo de X (x-viral) · Lunes 12:47 · última: 14 dic 2026, bien · repo `X`
-- Revisión semanal del nicho de historias · Domingos 18:47 · última: 13 dic 2026, bien · repo `HISTORIAS-`
-- Radar semanal de tendencias de video · Domingos 21:23 · última: 14 dic 2026, falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio: su texto depende de add_repo, que no existe en una ejecución programada · repo `VIDEOS-IA-SKILL-MILLA`
-- Matriz de Redes · paquete semanal (y revisión mensual el primer domingo) · Domingos 19:47 · última: 14 dic 2026, falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio: su texto depende de add_repo, que no existe en una ejecución programada · repo `REDES`
-- Redes: analizar inspiración del panel · Diario 13:17 y 21:17 · última: 14 dic 2026, bien · repo `REDES`
+- Revisión semanal del nicho de historias · Domingos 18:47 · última: 20 dic 2026, bien · repo `HISTORIAS-`
+- Radar semanal de tendencias de video · Domingos 21:23 · última: 14 dic 2026, falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio; su turno de hoy es a las 21:23, después de esta revisión · repo `VIDEOS-IA-SKILL-MILLA`
+- Matriz de Redes · paquete semanal (y revisión mensual el primer domingo) · Domingos 19:47 · última: 20 dic 2026, terminó, pero otra vez sin cambios en su repositorio (como el 14/12); revisar si su texto aún depende de add_repo · repo `REDES`
+- Redes: analizar inspiración del panel · Diario 13:17 y 21:17 · última: 20 dic 2026, bien · repo `REDES`
 - LinkedIn · revisión semanal de fuentes · Lunes 13:19 · última: 14 dic 2026, bien · repo `LinkedIn`
 
 ## Skills instaladas en Claude

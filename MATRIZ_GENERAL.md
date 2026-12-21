@@ -4,7 +4,7 @@ Este es el archivo único de la Matriz General: el mapa de todo el trabajo de Em
 
 - Fuente de verdad: https://github.com/lianfixx/MATRIZ (se regenera solo cada día).
 - Panel: https://matriz.milla-abogados.workers.dev · Conector MCP de solo lectura: https://matriz.milla-abogados.workers.dev/mcp
-- 32 repositorios en 8 cerebros, 28 tareas programadas, 20 skills instaladas.
+- 32 repositorios en 8 cerebros, 28 tareas programadas, 21 skills instaladas.
 
 ## Cómo trabajar con Emi (cualquier IA)
 
@@ -66,7 +66,7 @@ Quién trabajó en los últimos 60 días (commits): Claude 820, Emi 350, GitHub 
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
-Avisos: falló «Vigilante · relevo (anterior, reemplazada el 14/12)» (falló: corría sin alcanzar los repositorios y nunca dejó su latido); falló «DOF Castorena · SJF viernes» (falló: límite de uso de la suscripción (el lector nocturno del lunes recoge el Semanario)); falló «Radar semanal de tendencias de video» (falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio: su texto depende de add_repo, que no existe en una ejecución programada); falló «Matriz de Redes · paquete semanal (y revisión mensual el primer domingo)» (falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio: su texto depende de add_repo, que no existe en una ejecución programada); falló «Actualizar entorno Cloudflare» (falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio: su texto depende de add_repo, que no existe en una ejecución programada); repositorio nuevo sin cerebro: 1 repositorio privado (nombre reservado).
+Avisos: falló «Vigilante · relevo (anterior, reemplazada el 14/12)» (falló: corría sin alcanzar los repositorios y nunca dejó su latido); falló «Radar semanal de tendencias de video» (falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio; su turno de hoy es a las 21:23, después de esta revisión); repositorio nuevo sin cerebro: 1 repositorio privado (nombre reservado).
 
 ## Guardián (seguridad y privacidad)
 
@@ -95,16 +95,16 @@ Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP,
 
 ### Tareas programadas
 
-- Cierre diario matriz Castorena (Claude) · Diario 18:43 · última: 13 dic 2026, recuperada: el 13/12 se detuvo por el límite de uso; no hay cierres del 11 al 13/12 y el del 14/12 (07:00) ya consta · repo `Cerebro-Castorena-`
-- INDEP seguimiento diario (Claude) · Lunes a viernes, cada hora de 09:04 a 17:04 · última: 14 dic 2026, bien · repo `INDEP`
-- Aviso boletines JFCA · Lunes a viernes 10:41 · última: 14 dic 2026, bien · repo `INDEP`
-- Boletín TFCA · reporte diario (INDEP Castorena) · Lunes a viernes 12:47 y 18:47 · última: 14 dic 2026, bien · repo `INDEP`
-- DOF · lanzar el lector por API · Lunes y miércoles 19:17 y 20:17 · última: 9 dic 2026, recuperada: se detuvo por el límite de uso; el lector por API corrió de todos modos · repo `dof-juridico-monitor`
-- DOF Castorena · lector nocturno (con relevo) · Lunes y miércoles 21:41 · última: 9 dic 2026, recuperada: se detuvo por el límite de uso; el lector por API corrió y el cierre del jueves salió bien · repo `dof-juridico-monitor`
-- DOF Castorena · cierre martes (con relevo) · Martes 05:50 · última: 8 dic 2026, bien · repo `dof-juridico-monitor`
-- DOF Castorena · cierre jueves (con relevo) · Jueves 06:05 · última: 10 dic 2026, bien · repo `dof-juridico-monitor`
-- DOF · guardia del lector por API · Martes y jueves 11:23 · última: 10 dic 2026, bien · repo `dof-juridico-monitor`
-- DOF Castorena · SJF viernes · Viernes 15:37 · última: 11 dic 2026, falló: límite de uso de la suscripción (el lector nocturno del lunes recoge el Semanario) · repo `dof-juridico-monitor`
+- Cierre diario matriz Castorena (Claude) · Diario 18:43 · última: 20 dic 2026, bien · repo `Cerebro-Castorena-`
+- INDEP seguimiento diario (Claude) · Lunes a viernes, cada hora de 09:04 a 17:04 · última: 18 dic 2026, bien · repo `INDEP`
+- Aviso boletines JFCA · Lunes a viernes 10:41 · última: 18 dic 2026, bien · repo `INDEP`
+- Boletín TFCA · reporte diario (INDEP Castorena) · Lunes a viernes 12:47 y 18:47 · última: 18 dic 2026, bien · repo `INDEP`
+- DOF · lanzar el lector por API · Lunes y miércoles 19:17 y 20:17 · última: 16 dic 2026, bien · repo `dof-juridico-monitor`
+- DOF Castorena · lector nocturno (con relevo) · Lunes y miércoles 21:41 · última: 16 dic 2026, bien · repo `dof-juridico-monitor`
+- DOF Castorena · cierre martes (con relevo) · Martes 05:50 · última: 15 dic 2026, bien · repo `dof-juridico-monitor`
+- DOF Castorena · cierre jueves (con relevo) · Jueves 06:05 · última: 17 dic 2026, bien · repo `dof-juridico-monitor`
+- DOF · guardia del lector por API · Martes y jueves 11:23 · última: 17 dic 2026, bien · repo `dof-juridico-monitor`
+- DOF Castorena · SJF viernes · Viernes 15:37 · última: 18 dic 2026, bien · repo `dof-juridico-monitor`
 - DOF Castorena · lector nocturno · Lunes y miércoles 21:41 · pausada (la reemplaza la versión con relevo) · última: 23 nov 2026, bien · repo `dof-juridico-monitor`
 - DOF Castorena · cierre martes · Martes 05:50 · pausada (la reemplaza la versión con relevo) · última: 24 nov 2026, bien · repo `dof-juridico-monitor`
 - DOF Castorena · cierre jueves · Jueves 06:05 · pausada (la reemplaza la versión con relevo) · última: 19 nov 2026, bien · repo `dof-juridico-monitor`
@@ -190,10 +190,10 @@ Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio,
 ### Tareas programadas
 
 - Revisión semanal del algoritmo de X (x-viral) · Lunes 12:47 · última: 14 dic 2026, bien · repo `X`
-- Revisión semanal del nicho de historias · Domingos 18:47 · última: 13 dic 2026, bien · repo `HISTORIAS-`
-- Radar semanal de tendencias de video · Domingos 21:23 · última: 14 dic 2026, falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio: su texto depende de add_repo, que no existe en una ejecución programada · repo `VIDEOS-IA-SKILL-MILLA`
-- Matriz de Redes · paquete semanal (y revisión mensual el primer domingo) · Domingos 19:47 · última: 14 dic 2026, falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio: su texto depende de add_repo, que no existe en una ejecución programada · repo `REDES`
-- Redes: analizar inspiración del panel · Diario 13:17 y 21:17 · última: 14 dic 2026, bien · repo `REDES`
+- Revisión semanal del nicho de historias · Domingos 18:47 · última: 20 dic 2026, bien · repo `HISTORIAS-`
+- Radar semanal de tendencias de video · Domingos 21:23 · última: 14 dic 2026, falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio; su turno de hoy es a las 21:23, después de esta revisión · repo `VIDEOS-IA-SKILL-MILLA`
+- Matriz de Redes · paquete semanal (y revisión mensual el primer domingo) · Domingos 19:47 · última: 20 dic 2026, terminó, pero otra vez sin cambios en su repositorio (como el 14/12); revisar si su texto aún depende de add_repo · repo `REDES`
+- Redes: analizar inspiración del panel · Diario 13:17 y 21:17 · última: 20 dic 2026, bien · repo `REDES`
 - LinkedIn · revisión semanal de fuentes · Lunes 13:19 · última: 14 dic 2026, bien · repo `LinkedIn`
 
 ### Skills instaladas en Claude
@@ -232,6 +232,7 @@ Productos propios de Emi: PANEL FIRMA (gestión jurídica) y Mes (finanzas perso
 
 ### Skills instaladas en Claude
 
+- `panel-firma` · `PANEL-FIRMA-`
 - `mes-continuidad` · `mes.`
 
 ## Cerebro: Herramientas
@@ -252,9 +253,9 @@ Piezas que sirven a todos los cerebros: estilo de Emi, selector de modelo, entor
 
 ### Tareas programadas
 
-- Selector de modelos · aprendizaje semanal · Domingos 18:23 · última: 14 dic 2026, corrió a mano el 14/12 y terminó; no se pudo comprobar si escribió en su repositorio (privado) · repo `selector-modelos`
-- Actualizar entorno Cloudflare · Domingos 11:58 · última: 14 dic 2026, falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio: su texto depende de add_repo, que no existe en una ejecución programada · repo `cloudfare`
-- Box · aviso de renovación de la conexión con Claude · Días 5 y 8 de cada mes, 12:37 · última: 8 dic 2026, recuperada: el 8/12 se detuvo por el límite de uso; el box sí responde (comprobado el 14/12) · repo `box-simular`
+- Selector de modelos · aprendizaje semanal · Domingos 18:23 · última: 20 dic 2026, bien · repo `selector-modelos`
+- Actualizar entorno Cloudflare · Domingos 11:58 · última: 20 dic 2026, terminó, pero sin cambios en su repositorio desde el 11/12 (como el 14/12); revisar si su texto aún depende de add_repo · repo `cloudfare`
+- Box · aviso de renovación de la conexión con Claude · Días 5 y 8 de cada mes, 12:37 · última: 8 dic 2026, recuperada: el 8/12 se detuvo por el límite de uso; el box sí responde. Su próximo turno es el 5/1 · repo `box-simular`
 
 ### Skills instaladas en Claude
 
@@ -289,10 +290,10 @@ Sitios web de Emi ya publicados que se recuperan y mantienen: su página persona
 
 - Actualizar la Matriz (GitHub Actions) · Diario 06:17 y cada 10 minutos (vigilante)
 - Publicar panel y conector MCP (GitHub Actions → Cloudflare) · Después de cada actualización
-- Revisión semanal de la Matriz · Domingos 20:13 · última: 14 dic 2026, recuperada: el domingo 13/12 se detuvo por el límite de uso y terminó el lunes 14/12
-- Vigilante · relevo · Diario 07:50 y 19:50 · última: 14 dic 2026, bien: su primer latido llegó el 14/12 a las 19:51
+- Revisión semanal de la Matriz · Domingos 20:13 · última: 20 dic 2026, bien
+- Vigilante · relevo · Diario 07:50 y 19:50 · última: 20 dic 2026, bien: deja su latido dos veces al día desde el 14/12
 - Vigilante · relevo (anterior, reemplazada el 14/12) · Diario 07:50 y 19:50 · pausada (la reemplaza la nueva) · última: 14 dic 2026, falló: corría sin alcanzar los repositorios y nunca dejó su latido
-- Guardián · relevo si falla la API (suscripción) · Diario 12:53 · última: 14 dic 2026, bien
+- Guardián · relevo si falla la API (suscripción) · Diario 12:53 · última: 20 dic 2026, bien
 - Obsidian en la Mac trae los cambios cada 10 minutos; el panel se publica después de cada actualización.
 
 ## Conectar otra IA

@@ -23,16 +23,16 @@ Parte de la [[MATRIZ]].
 
 ## Tareas programadas
 
-- Cierre diario matriz Castorena (Claude) · Diario 18:43 · última: 13 dic 2026, recuperada: el 13/12 se detuvo por el límite de uso; no hay cierres del 11 al 13/12 y el del 14/12 (07:00) ya consta · repo `Cerebro-Castorena-`
-- INDEP seguimiento diario (Claude) · Lunes a viernes, cada hora de 09:04 a 17:04 · última: 14 dic 2026, bien · repo `INDEP`
-- Aviso boletines JFCA · Lunes a viernes 10:41 · última: 14 dic 2026, bien · repo `INDEP`
-- Boletín TFCA · reporte diario (INDEP Castorena) · Lunes a viernes 12:47 y 18:47 · última: 14 dic 2026, bien · repo `INDEP`
-- DOF · lanzar el lector por API · Lunes y miércoles 19:17 y 20:17 · última: 9 dic 2026, recuperada: se detuvo por el límite de uso; el lector por API corrió de todos modos · repo `dof-juridico-monitor`
-- DOF Castorena · lector nocturno (con relevo) · Lunes y miércoles 21:41 · última: 9 dic 2026, recuperada: se detuvo por el límite de uso; el lector por API corrió y el cierre del jueves salió bien · repo `dof-juridico-monitor`
-- DOF Castorena · cierre martes (con relevo) · Martes 05:50 · última: 8 dic 2026, bien · repo `dof-juridico-monitor`
-- DOF Castorena · cierre jueves (con relevo) · Jueves 06:05 · última: 10 dic 2026, bien · repo `dof-juridico-monitor`
-- DOF · guardia del lector por API · Martes y jueves 11:23 · última: 10 dic 2026, bien · repo `dof-juridico-monitor`
-- DOF Castorena · SJF viernes · Viernes 15:37 · última: 11 dic 2026, falló: límite de uso de la suscripción (el lector nocturno del lunes recoge el Semanario) · repo `dof-juridico-monitor`
+- Cierre diario matriz Castorena (Claude) · Diario 18:43 · última: 20 dic 2026, bien · repo `Cerebro-Castorena-`
+- INDEP seguimiento diario (Claude) · Lunes a viernes, cada hora de 09:04 a 17:04 · última: 18 dic 2026, bien · repo `INDEP`
+- Aviso boletines JFCA · Lunes a viernes 10:41 · última: 18 dic 2026, bien · repo `INDEP`
+- Boletín TFCA · reporte diario (INDEP Castorena) · Lunes a viernes 12:47 y 18:47 · última: 18 dic 2026, bien · repo `INDEP`
+- DOF · lanzar el lector por API · Lunes y miércoles 19:17 y 20:17 · última: 16 dic 2026, bien · repo `dof-juridico-monitor`
+- DOF Castorena · lector nocturno (con relevo) · Lunes y miércoles 21:41 · última: 16 dic 2026, bien · repo `dof-juridico-monitor`
+- DOF Castorena · cierre martes (con relevo) · Martes 05:50 · última: 15 dic 2026, bien · repo `dof-juridico-monitor`
+- DOF Castorena · cierre jueves (con relevo) · Jueves 06:05 · última: 17 dic 2026, bien · repo `dof-juridico-monitor`
+- DOF · guardia del lector por API · Martes y jueves 11:23 · última: 17 dic 2026, bien · repo `dof-juridico-monitor`
+- DOF Castorena · SJF viernes · Viernes 15:37 · última: 18 dic 2026, bien · repo `dof-juridico-monitor`
 - DOF Castorena · lector nocturno · Lunes y miércoles 21:41 · pausada (la reemplaza la versión con relevo) · última: 23 nov 2026, bien · repo `dof-juridico-monitor`
 - DOF Castorena · cierre martes · Martes 05:50 · pausada (la reemplaza la versión con relevo) · última: 24 nov 2026, bien · repo `dof-juridico-monitor`
 - DOF Castorena · cierre jueves · Jueves 06:05 · pausada (la reemplaza la versión con relevo) · última: 19 nov 2026, bien · repo `dof-juridico-monitor`
