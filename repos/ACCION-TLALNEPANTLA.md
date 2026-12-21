@@ -4,8 +4,9 @@ cerebro: "Acción Tlalnepantla"
 visibilidad: "público"
 ultimo_cambio: 2026-12-21
 skills: 0
-commits_8_semanas: 53
+commits_8_semanas: 54
 ultimo_agente: "Claude (claude-opus-5-6)"
+pendiente: "marcar en La ruta las actividades que ya no se llevan ahí, que espera el sí de Emi."
 github: "https://github.com/lianfixx/ACCION-TLALNEPANTLA-"
 tags:
   - "repo"
@@ -23,8 +24,12 @@ Sitio público y administración editorial. Portada, agenda, publicaciones, imá
 
 ## Últimos registros
 
+- 21 dic 2026 · Panel privado solo con lo de APJ · Agente: Claude (claude-opus-5-6)
 - 21 dic 2026 · La ruta reactivada y estado al día · Agente: Claude (claude-opus-5-6)
 - 21 dic 2026 · corte de estado del 21 de diciembre · Agente: Claude (claude-fable-5-2)
 - 16 dic 2026 · corte de estado del 16 de diciembre · Agente: Claude (claude-fable-5-2)
 - 16 dic 2026 · publicado el aviso que dice a dónde pasa la convocatoria · Agente: Claude (claude-fable-5-2)
-- 16 dic 2026 · el aviso de pausa dice a dónde pasa la convocatoria · Agente: Claude (claude-fable-5-2)
+
+## Pendiente más reciente
+
+marcar en La ruta las actividades que ya no se llevan ahí, que espera el sí de Emi.
