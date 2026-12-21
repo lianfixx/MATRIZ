@@ -782,7 +782,7 @@
           "url": "https://github.com/lianfixx/HISTORIAS-",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-11-25",
+          "ultimo_cambio": "2026-12-21",
           "resumen": "Método, motor y memoria para hacer las historias de Instagram de Emi con cualquier IA: la IA pregunta, propone y dibuja; Emi decide.",
           "skills": [
             {
@@ -792,6 +792,12 @@
           ],
           "protocolo": "1.1.0",
           "registro": [
+            {
+              "fecha": "2026-12-20",
+              "titulo": "Revisión semanal del nicho (22 de noviembre al 20 de diciembre)",
+              "agente": "Claude Code (sesión en la nube, tarea programada)",
+              "pendiente": "catalogar las 11 fotos de `personal/_fotos` cuando Emi pida la primera secuencia; la box de Emi está sin saldo, así que no se pudo leer Instagram ni buscar cuentas de referencia; las revisiones del 22 y 29 de noviembre y del 13 de diciembre no se cerraron a tiempo."
+            },
             {
               "fecha": "2026-11-25",
               "titulo": "Control automático entre IA (registro y secretos)",
@@ -851,7 +857,7 @@
               0
             ],
             "actores_60d": {
-              "Claude": 9
+              "Claude": 10
             }
           }
         },
@@ -2422,10 +2428,10 @@
         ],
         "esta_semana": 12,
         "semana_pasada": 8,
-        "dias_sin_movimiento": 0,
+        "dias_sin_movimiento": -1,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
-        "pendientes_de_repos": 5,
+        "pendientes_de_repos": 6,
         "tareas_falladas": 2
       },
       "estudio": {
@@ -2526,7 +2532,7 @@
       135
     ],
     "actores_60d": {
-      "Claude": 819,
+      "Claude": 820,
       "Emi": 350,
       "GitHub Actions": 76,
       "ChatGPT · Codex": 39

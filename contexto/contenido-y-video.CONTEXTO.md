@@ -43,13 +43,14 @@ Pendiente: la tarea de la suscripción hace la revisión completa como antes.
 
 ### HISTORIAS- (público)
 
-https://github.com/lianfixx/HISTORIAS- · último cambio: 25 nov 2026
+https://github.com/lianfixx/HISTORIAS- · último cambio: 21 dic 2026
 
 Método, motor y memoria para hacer las historias de Instagram de Emi con cualquier IA: la IA pregunta, propone y dibuja; Emi decide.
 
 Skills: `historias-studio`
 
-Último registro: 25 nov 2026 · Control automático entre IA (registro y secretos) · Agente: claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)
+Último registro: 20 dic 2026 · Revisión semanal del nicho (22 de noviembre al 20 de diciembre) · Agente: Claude Code (sesión en la nube, tarea programada)
+Pendiente: catalogar las 11 fotos de `personal/_fotos` cuando Emi pida la primera secuencia; la box de Emi está sin saldo, así que no se pudo leer Instagram ni buscar cuentas de referencia; las revisiones del 22 y 29 de noviembre y del 13 de diciembre no se cerraron a tiempo.
 
 ### REDES (público)
 
