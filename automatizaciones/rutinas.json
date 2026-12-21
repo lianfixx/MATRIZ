@@ -1,11 +1,11 @@
 {
  "formato": "rutinas-v1",
- "revisado": "2026-12-20T07:52:11-0600",
+ "revisado": "2026-12-20T19:51:51-0600",
  "rutinas": [
   {
    "nombre": "Actualizar entorno Cloudflare",
    "horario": "Dom 11:58",
-   "ultima": "2026-12-14",
+   "ultima": "2026-12-20",
    "resultado": "ok"
   },
   {
@@ -35,7 +35,7 @@
   {
    "nombre": "Guardián · relevo si falla la API (suscripción)",
    "horario": "Diario 12:53",
-   "ultima": "2026-12-19",
+   "ultima": "2026-12-20",
    "resultado": "ok"
   },
   {
@@ -47,7 +47,7 @@
   {
    "nombre": "Matriz de Redes · paquete semanal (y revisión mensual el primer domingo)",
    "horario": "Dom 19:47",
-   "ultima": "2026-12-14",
+   "ultima": "2026-12-20",
    "resultado": "ok"
   },
   {
@@ -59,7 +59,7 @@
   {
    "nombre": "Redes: analizar inspiración del panel",
    "horario": "Diario 13:17 y 21:17",
-   "ultima": "2026-12-19",
+   "ultima": "2026-12-20",
    "resultado": "ok"
   },
   {
@@ -77,7 +77,7 @@
   {
    "nombre": "Revisión semanal del nicho de historias",
    "horario": "Dom 18:47",
-   "ultima": "2026-12-13",
+   "ultima": "2026-12-20",
    "resultado": "ok"
   },
   {
@@ -137,13 +137,13 @@
   {
    "nombre": "Rutina reservada",
    "horario": "Diario 18:43",
-   "ultima": "2026-12-19",
+   "ultima": "2026-12-20",
    "resultado": "ok"
   },
   {
    "nombre": "Selector de modelos · aprendizaje semanal",
    "horario": "Dom 18:23",
-   "ultima": "2026-12-14",
+   "ultima": "2026-12-20",
    "resultado": "ok"
   },
   {
