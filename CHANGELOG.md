@@ -1,5 +1,12 @@
 # Cambios
 
+## 2026-12-21 · El vigilante pide las decisiones que esperan a Emi
+
+- Agente: Claude Code (hilo de auditoría técnica en Claude Duet, canal indep-castorena)
+- Solicitud: Emi, 21/12/2026: «Hazlo y continúa con absolutamente TODO», sobre la propuesta de que el vigilante le pida las decisiones pendientes.
+- Cambios: `tools/vigilante.py` junta en cada vuelta lo que se queda parado hasta que Emi decide (renglones vencidos de la agenda del reporte INDEP, carga de INDEP en espera en el Panel de la firma y PR abiertos hace más de dos días) y lo lleva a su propio Issue, «Vigilante: decisiones que esperan a Emi», que solo notifica lo nuevo y se cierra solo. Sale también en `automatizaciones/VIGILANTE.md`. Solo conteos y fechas: este repositorio es público. `docs/VIGILANTE.md` lo explica.
+- Verificación: `python3 -m unittest discover -s tools -p 'test_*.py'` (155 pruebas, cuatro nuevas, incluida la de privacidad) e `ia/test_guard.py`.
+
 ## 2026-12-20 · Revisión semanal de la Matriz
 
 - Agente: Claude Code (ejecución programada)

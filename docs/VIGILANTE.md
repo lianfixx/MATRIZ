@@ -53,6 +53,18 @@ Decidido por Emi el 14/12/2026: avisos por correo con las dos vías (Watch de Gi
 
 Lo que necesita a Emi avisa de inmediato: el bucle detenido, una llave o un tope de gasto, un vencimiento, las rutinas de Claude sin señal por más de 30 horas.
 
+## Decisiones que esperan a Emi
+
+Pedido de Emi del 21/12/2026 («Hazlo y continúa con absolutamente TODO», sobre la propuesta de un vigilante que le pida las decisiones pendientes). No son fallas: el sistema corre, pero algo se queda parado hasta que Emi decide. El vigilante revisa en cada vuelta:
+
+| Qué | Cómo lo sabe |
+| --- | --- |
+| Renglones de la agenda del reporte INDEP cuya fecha ya pasó | `reporte/datos/agenda.json` de INDEP; solo cuenta cuántos y desde cuándo |
+| Una carga de INDEP en espera de revisión en el Panel de la firma | `ESTADO_PANEL.json` del Panel en «parcial» |
+| Propuestas de cambio (PR) abiertas hace más de dos días en DOF, INDEP, el Panel, el Cerebro o la Matriz | Lista de PR abiertos, sin borradores; solo cuántos y desde cuándo, nunca el título |
+
+Van en su propio Issue, «Vigilante: decisiones que esperan a Emi», separado del de fallas. Se abre con la primera decisión, se edita en silencio, comenta (y por tanto notifica) solo cuando se suma una nueva y se cierra solo cuando ya no queda nada. También aparecen en `automatizaciones/VIGILANTE.md` y en `vigilante.json` (`decisiones`). Como este repositorio es público, solo llevan conteos y fechas.
+
 ## Relevo por API (nivel 2b)
 
 Pedido de Emi el 14/12/2026. Si «Vigilante · relevo» no deja su latido una hora después de su turno (por ejemplo, porque se agotó el límite semanal de la suscripción), `tools/relevo_api.py` entra una sola vez por ese turno, en la misma vuelta de 10 minutos y después del vigilante:

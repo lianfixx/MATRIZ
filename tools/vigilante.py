@@ -58,6 +58,10 @@ ROTULO = {OK: "En orden", PEND: "En espera", ATEN: "Atención", FALLA: "Falla"}
 QUIEN = {"": "", "vigilante": "lo reintento yo", "relevo": "lo toma el relevo de Claude", "emi": "necesita a Emi"}
 
 TITULO_AVISO = "Vigilante: algo necesita atención"
+TITULO_DECISIONES = "Vigilante: decisiones que esperan a Emi"
+# Repositorios cuyas propuestas de cambio (PR) abiertas esperan a Emi. Solo se cuentan; nunca se copia su título.
+REPOS_PR = [(DOF, "DOF"), (INDEP, "INDEP"), (PANEL, "Panel de la firma"), (CEREBRO, "Cerebro"), (MATRIZ, "Matriz")]
+PR_DIAS = 2  # una propuesta recién abierta todavía no es un pendiente
 TITULO_SIMULACRO = "Vigilante: simulacro"
 SALIDA_JSON = "automatizaciones/vigilante.json"
 SALIDA_MD = "automatizaciones/VIGILANTE.md"
@@ -215,6 +219,13 @@ class GitHub:
             return None
         return [{"created_at": r["created_at"], "status": r.get("status"), "conclusion": r.get("conclusion")}
                 for r in d.get("workflow_runs", [])]
+
+    def propuestas(self, repo: str) -> list[dict] | None:
+        """PR abiertos: solo fecha y si es borrador. None si no se pudo consultar."""
+        st, d = self._pide("GET", f"/repos/{repo}/pulls?state=open&per_page=50", self._token(repo, "leer"))
+        if st != 200 or not isinstance(d, list):
+            return None
+        return [{"created_at": x.get("created_at", ""), "draft": bool(x.get("draft"))} for x in d if isinstance(x, dict)]
 
     def lanzar(self, repo: str, workflow: str, inputs: dict | None = None) -> bool:
         st, _ = self._pide("POST", f"/repos/{repo}/actions/workflows/{workflow}/dispatches",
@@ -637,6 +648,73 @@ def limpiar_rutinas(crudo: str, ahora: datetime, tapar=None) -> dict | None:
             "rutinas": sorted(lista, key=lambda r: r["nombre"].lower())}
 
 
+# ---------- decisiones que esperan a Emi ----------
+# No son fallas: el sistema corre, pero algo se queda parado hasta que Emi decide. Solo conteos y fechas:
+# MATRIZ es público y aquí no se escriben expedientes, nombres ni títulos.
+
+def dec(id_: str, area: str, texto: str, desde: date | None = None) -> dict:
+    return {"id": id_, "area": area, "texto": texto, **({"desde": desde.isoformat()} if desde else {})}
+
+
+def dec_agenda(agenda: dict | None, ahora: datetime) -> dict | None:
+    """Renglones de la agenda del reporte INDEP cuya fecha ya pasó y nadie ha actualizado."""
+    if not isinstance(agenda, dict) or agenda.get("formato") != "reporte-agenda-v1":
+        return None
+    hoy = ahora.astimezone(CDMX).date()
+    pasadas = sorted(d for d in (_dia(x.get("fecha")) for x in agenda.get("agenda") or [] if isinstance(x, dict)) if d and d < hoy)
+    if not pasadas:
+        return None
+    n = len(pasadas)
+    return dec("agenda-vencida", "INDEP",
+               f"{n} {'renglón' if n == 1 else 'renglones'} de la agenda del reporte INDEP ya {'pasó su' if n == 1 else 'pasaron su'} fecha. "
+               "Falta confirmar si se hizo para actualizarlo o quitarlo.", pasadas[0])
+
+
+def dec_carga_panel(estado: dict | None) -> dict | None:
+    """Una carga de INDEP en espera de revisión en el Panel de la firma."""
+    if isinstance(estado, dict) and estado_limpio(estado.get("estado")) == "parcial":
+        return dec("panel-carga", "Paneles", "Una carga de INDEP espera tu revisión en el Panel de la firma, en Tribunales › Hoy › Revisar.",
+                   _dia(estado.get("fecha")))
+    return None
+
+
+def dec_propuestas(nombre: str, repo_id: str, prs: list[dict] | None, ahora: datetime) -> dict | None:
+    if not prs:
+        return None
+    hoy = ahora.astimezone(CDMX).date()
+    viejas = sorted(d for d in (_dia(p.get("created_at")) for p in prs if not p.get("draft")) if d and (hoy - d).days >= PR_DIAS)
+    if not viejas:
+        return None
+    n = len(viejas)
+    return dec(f"pr-{repo_id}", nombre,
+               f"{n} {'propuesta de cambio (PR) abierta espera' if n == 1 else 'propuestas de cambio (PR) abiertas esperan'} que la{'' if n == 1 else 's'} "
+               f"revises, la{'' if n == 1 else 's'} unas o la{'' if n == 1 else 's'} cierres.", viejas[0])
+
+
+def decisiones(gh, ahora: datetime) -> list[dict]:
+    """Junta las decisiones pendientes. Una fuente que no responde simplemente no aporta nada."""
+    salida: list[dict] = []
+    for fn in (lambda: dec_agenda(gh.json(INDEP, "reporte/datos/agenda.json"), ahora),
+               lambda: dec_carga_panel(gh.json(PANEL, "ESTADO_PANEL.json")),
+               *[(lambda r=r, n=n: dec_propuestas(n, r.split("/")[1].lower().strip("-"), gh.propuestas(r), ahora)) for r, n in REPOS_PR]):
+        try:
+            d = fn()
+        except Exception:  # noqa: BLE001  (nunca tumba el bucle)
+            d = None
+        if d:
+            salida.append(d)
+    return salida
+
+
+def cuerpo_decisiones(lista: list[dict]) -> str:
+    lineas = ["Esto no está fallando, pero se queda parado hasta que decidas.", ""]
+    for d in lista:
+        desde = _dia(d.get("desde"))
+        lineas.append(f"- **{d['area']}.** {d['texto']}" + (f" Desde el {desde.day:02d}/{desde.month:02d}." if desde else ""))
+    lineas += ["", "Este aviso se actualiza solo y se cierra cuando ya no queda nada por decidir."]
+    return "\n".join(lineas)
+
+
 # ---------- estado anterior, aviso y salidas ----------
 
 def leer_local(raiz: Path, ruta: str):
@@ -712,47 +790,49 @@ def plan_aviso(alertas: list[dict], previo_aviso: dict | None, cuerpo: str) -> d
     return {"accion": "nada", "ids": ids, "nuevos": [], "huella": huella}
 
 
-def aplicar_aviso(gh, plan: dict, previo_aviso: dict | None, alertas: list[dict], cuerpo: str) -> dict:
+def aplicar_aviso(gh, plan: dict, previo_aviso: dict | None, alertas: list[dict], cuerpo: str, titulo: str = TITULO_AVISO) -> dict:
     """Ejecuta el plan contra GitHub y devuelve el registro del aviso para el archivo de estado."""
     antes = dict(previo_aviso or {})
     numero = antes.get("numero") or 0
     if plan["accion"] == "nada":
         return {"numero": numero, "ids": plan["ids"], "huella": plan["huella"] or antes.get("huella", "")} if numero else {"numero": 0, "ids": [], "huella": ""}
     if plan["accion"] == "cerrar":
-        numero = numero or gh.aviso_abierto(TITULO_AVISO) or 0
+        numero = numero or gh.aviso_abierto(titulo) or 0
         if numero:
             gh.aviso_comentar(numero, "Todo lo de este aviso volvió a estar en orden. Lo cierro.")
             if not gh.aviso_editar(numero, cerrar=True):
                 return antes  # se reintenta en la siguiente vuelta
         return {"numero": 0, "ids": [], "huella": ""}
     if plan["accion"] == "abrir":
-        existente = gh.aviso_abierto(TITULO_AVISO)
+        existente = gh.aviso_abierto(titulo)
         if existente is None:
             return antes  # no se pudo consultar: se reintenta en la siguiente vuelta
         if existente:
             gh.aviso_editar(existente, cuerpo=cuerpo)
             numero = existente
         else:
-            numero = gh.aviso_crear(TITULO_AVISO, cuerpo) or 0
+            numero = gh.aviso_crear(titulo, cuerpo) or 0
         return {"numero": numero, "ids": plan["ids"] if numero else [], "huella": plan["huella"] if numero else ""}
     # comentar o editar
     if not gh.aviso_editar(numero, cuerpo=cuerpo):
-        existente = gh.aviso_abierto(TITULO_AVISO)  # quizá Emi lo cerró a mano
+        existente = gh.aviso_abierto(titulo)  # quizá Emi lo cerró a mano
         if existente is None:
             return antes
-        numero = existente or gh.aviso_crear(TITULO_AVISO, cuerpo) or 0
+        numero = existente or gh.aviso_crear(titulo, cuerpo) or 0
         return {"numero": numero, "ids": plan["ids"] if numero else [], "huella": plan["huella"] if numero else ""}
     if plan["accion"] == "comentar":
         nuevos = [c for c in alertas if c["id"] in plan["nuevos"]]
-        gh.aviso_comentar(numero, "Se sumó esto:\n" + "\n".join(f"- {c['nombre']}. {c['detalle']}" for c in nuevos))
+        gh.aviso_comentar(numero, "Se sumó esto:\n" + "\n".join(f"- {c.get('nombre') or c.get('area')}. {c.get('detalle') or c.get('texto')}" for c in nuevos))
     return {"numero": numero, "ids": plan["ids"], "huella": plan["huella"]}
 
 
-def armar_estado(resultados: list[dict], reparaciones: dict, aviso: dict, ahora: datetime) -> dict:
+def armar_estado(resultados: list[dict], reparaciones: dict, aviso: dict, ahora: datetime,
+                 decs: list[dict] | None = None, aviso_dec: dict | None = None) -> dict:
     limpio = [{k: v for k, v in c.items() if not k.startswith("_")} for c in resultados]
     cuenta = {e: sum(1 for c in limpio if c["estado"] == e) for e in (OK, PEND, ATEN, FALLA)}
     return {"formato": "vigilante-v1", "revisado": ahora.astimezone(CDMX).strftime("%Y-%m-%dT%H:%M:%S%z"),
-            "resumen": cuenta, "chequeos": limpio, "reparaciones": reparaciones, "aviso": aviso}
+            "resumen": cuenta, "chequeos": limpio, "reparaciones": reparaciones, "aviso": aviso,
+            "decisiones": decs or [], "aviso_decisiones": aviso_dec or {}}
 
 
 def igual_sin_hora(a: dict | None, b: dict) -> bool:
@@ -776,6 +856,13 @@ def armar_md(estado: dict) -> str:
         for c in sorted(malos, key=lambda c: (c["estado"] != FALLA, c["area"], c["nombre"])):
             quien = f" ({QUIEN[c['quien']]})" if c.get("quien") else ""
             lineas.append(f"- **{c['nombre']}** · {ROTULO[c['estado']]}{quien}. {c['detalle']} Desde {_fecha_corta(c['desde'])}.")
+        lineas.append("")
+    decs = estado.get("decisiones") or []
+    if decs:
+        lineas += ["## Decisiones que esperan a Emi", ""]
+        for d in decs:
+            desde = _dia(d.get("desde"))
+            lineas.append(f"- **{d['area']}.** {d['texto']}" + (f" Desde el {desde.day:02d}/{desde.month:02d}." if desde else ""))
         lineas.append("")
     lineas += ["## Todo lo que se vigila", "", "| Área | Qué | Estado | Detalle |", "| --- | --- | --- | --- |"]
     for c in sorted(estado["chequeos"], key=lambda c: (c["area"], c["nombre"])):
@@ -930,8 +1017,20 @@ def correr(ahora: datetime, modo: str, env: dict, raiz: Path, gh=None) -> dict:
         print(f"Vigilante (seco): con el aviso haría «{plan['accion']}» ({len(alertas)} asunto(s)).")
         aviso = previo_aviso
 
-    # 5. Salidas.
-    estado = armar_estado(resultados, reparaciones, aviso, ahora)
+    # 5. Decisiones que esperan a Emi: su propio aviso, que solo comenta (y notifica) cuando se suma algo.
+    decs = decisiones(gh, ahora) if hasattr(gh, "propuestas") else []
+    previo_dec = (previo or {}).get("aviso_decisiones") or {}
+    cuerpo_dec = cuerpo_decisiones(decs) if decs else ""
+    plan_dec = plan_aviso(decs, previo_dec, cuerpo_dec)
+    if modo == "real":
+        aviso_dec = aplicar_aviso(gh, plan_dec, previo_dec, decs, cuerpo_dec, TITULO_DECISIONES)
+    else:
+        if modo == "seco":
+            print(f"Vigilante (seco): decisiones pendientes {len(decs)}; con su aviso haría «{plan_dec['accion']}».")
+        aviso_dec = previo_dec
+
+    # 6. Salidas.
+    estado = armar_estado(resultados, reparaciones, aviso, ahora, decs, aviso_dec)
     if modo == "real" and not igual_sin_hora(previo, estado):
         (raiz / SALIDA_JSON).parent.mkdir(exist_ok=True)
         (raiz / SALIDA_JSON).write_text(json.dumps(estado, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

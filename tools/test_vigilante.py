@@ -342,6 +342,10 @@ class Falso:
     def __init__(self, corridas=None, archivos=None, cierre=None):
         self.c, self.a, self.cierre = corridas or {}, archivos or {}, cierre
         self.lanzadas, self.avisos, self.eventos = [], {}, []
+        self.prs = {}
+
+    def propuestas(self, repo):
+        return self.prs.get(repo, [])
 
     def corridas(self, repo, workflow, n=30):
         return self.c.get((repo, workflow), [])
@@ -506,6 +510,61 @@ class VueltaCompleta(unittest.TestCase):
             e = v.correr(mx("2026-12-14T20:30"), "seco", {}, raiz, gh=gh)
             self.assertGreater(e["resumen"][v.OK], 5)
             self.assertTrue(any("no pudo evaluar" in c["detalle"] for c in e["chequeos"]))
+
+
+class Decisiones(unittest.TestCase):
+    def setUp(self):
+        self._salida = contextlib.redirect_stdout(io.StringIO())
+        self._salida.__enter__()
+        self.addCleanup(self._salida.__exit__, None, None, None)
+
+    def agenda(self, *fechas):
+        return {"formato": "reporte-agenda-v1", "agenda": [{"id": f"a{i}", "fecha": f, "expediente": "999/2019 (DT 1/2099)", "corto": "Zutano"}
+                                                             for i, f in enumerate(fechas)]}
+
+    def test_agenda_con_fechas_pasadas_solo_cuenta(self):
+        d = v.dec_agenda(self.agenda("2026-12-10", "2026-12-12", "2027-01-19", None), mx("2026-12-14T10:00"))
+        self.assertEqual((d["id"], d["desde"]), ("agenda-vencida", "2026-12-10"))
+        self.assertIn("2 renglones", d["texto"])
+        self.assertNotIn("999", d["texto"])
+        self.assertIsNone(v.dec_agenda(self.agenda("2027-01-19"), mx("2026-12-14T10:00")))
+        self.assertIsNone(v.dec_agenda({"formato": "otro"}, mx("2026-12-14T10:00")))
+
+    def test_carga_del_panel_en_espera(self):
+        self.assertEqual(v.dec_carga_panel({"fecha": "2026-12-13", "estado": "parcial"})["id"], "panel-carga")
+        self.assertIsNone(v.dec_carga_panel({"fecha": "2026-12-13", "estado": "ok"}))
+
+    def test_propuestas_viejas_sin_borradores(self):
+        prs = [{"created_at": utc("2026-12-03T10:00"), "draft": False}, {"created_at": utc("2026-12-14T09:00"), "draft": False},
+               {"created_at": utc("2026-12-01T10:00"), "draft": True}]
+        d = v.dec_propuestas("DOF", "dof-trabajo", prs, mx("2026-12-14T10:00"))
+        self.assertEqual((d["id"], d["desde"]), ("pr-dof-trabajo", "2026-12-03"))
+        self.assertIn("1 propuesta", d["texto"])
+        self.assertIsNone(v.dec_propuestas("DOF", "x", prs[1:], mx("2026-12-14T10:00")))
+
+    def test_aviso_propio_que_solo_notifica_lo_nuevo_y_se_cierra(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            raiz, gh = raiz_de_prueba(tmp), mundo_sano()
+            gh.a[(v.INDEP, "reporte/datos/agenda.json")] = self.agenda("2026-12-12")
+            e = v.correr(mx("2026-12-14T20:30"), "real", {}, raiz, gh=gh)
+            self.assertEqual(gh.eventos, [("crear", v.TITULO_DECISIONES)])
+            self.assertEqual([d["id"] for d in e["decisiones"]], ["agenda-vencida"])
+            md = (raiz / v.SALIDA_MD).read_text(encoding="utf-8")
+            self.assertIn("## Decisiones que esperan a Emi", md)
+            for texto in (md, (raiz / v.SALIDA_JSON).read_text(encoding="utf-8"), gh.avisos[1]["cuerpo"]):
+                self.assertNotIn("999/2019", texto)
+                self.assertNotIn("Zutano", texto)
+            v.correr(mx("2026-12-14T20:40"), "real", {}, raiz, gh=gh)
+            self.assertEqual(len(gh.eventos), 1)  # sin novedades no vuelve a notificar
+            gh.prs[v.DOF] = [{"created_at": utc("2026-12-03T10:00"), "draft": False}]
+            v.correr(mx("2026-12-14T20:50"), "real", {}, raiz, gh=gh)
+            self.assertEqual(gh.eventos[-1], ("comentar", 1))  # se sumó una: comenta y notifica
+            gh.a[(v.INDEP, "reporte/datos/agenda.json")] = self.agenda("2027-01-19")
+            gh.prs[v.DOF] = []
+            e = v.correr(mx("2026-12-14T21:00"), "real", {}, raiz, gh=gh)
+            self.assertEqual(gh.eventos[-1], ("cerrar", 1))
+            self.assertEqual(e["decisiones"], [])
+            self.assertFalse(gh.avisos[1]["abierto"])
 
 
 if __name__ == "__main__":
