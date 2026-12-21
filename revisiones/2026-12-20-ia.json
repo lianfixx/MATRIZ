@@ -1,0 +1,131 @@
+{
+ "formato": "matriz-revision-ia-v1",
+ "fecha": "2026-12-20",
+ "estado": "ok",
+ "usos": [
+  {
+   "tarea": "retroalimentacion",
+   "modelo": "claude-sonnet-5-5",
+   "entrada": 2847,
+   "salida": 2416,
+   "costo_usd": 0.029854
+  }
+ ],
+ "costo_usd": 0.029854,
+ "descartados_por_verificacion": 0,
+ "sha256_entrada": "c0f2a5d537471c15f19d73cbdc62dc771abf45493148e30ed8945d29aceb32fd",
+ "sha256_salida": "51aa88eb3a53fb80f2544a688715712bf60c8e41a2770fc90ee1d9a808d03c11",
+ "run_id": "50704590858",
+ "commit_base": "017fda1a7642e4266944a98d79c36fdce7af36cb",
+ "pulso": [
+  "Acción Tlalnepantla concentró la semana: 8 commits, con el segundo factor del panel publicado el 15 y los avisos de pausa el 16.",
+  "Castorena bajó de 127 a 65 commits; productos subió de 2 a 46.",
+  "El algoritmo de X por la API no corrió el 15: falta la llave de la API y le toca a la suscripción.",
+  "Hay tareas falladas en contenido-y-video (2), castorena (1) y herramientas (1).",
+  "Sin movimiento: milla-abogados (46 días), estudio (25) y sitios-web (20)."
+ ],
+ "repetido": [
+  {
+   "texto": "El segundo factor y la revisión del panel se llevaron el mismo día a dos paneles: el de Acción Tlalnepantla y REDES.",
+   "repos": [
+    "ACCION-TLALNEPANTLA-",
+    "REDES"
+   ],
+   "dias": [
+    "2026-12-15"
+   ]
+  },
+  {
+   "texto": "El aviso de pausa tuvo cuatro movimientos el 16: publicarlo, aclarar que las fechas quedaron sin efecto, indicar a dónde pasa la convocatoria y publicarlo otra vez.",
+   "repos": [
+    "ACCION-TLALNEPANTLA-"
+   ],
+   "dias": [
+    "2026-12-16"
+   ]
+  },
+  {
+   "texto": "Se hizo un corte de estado del proyecto en dos días seguidos (el 15 y el 16).",
+   "repos": [
+    "ACCION-TLALNEPANTLA-"
+   ],
+   "dias": [
+    "2026-12-15",
+    "2026-12-16"
+   ]
+  }
+ ],
+ "fallos": [
+  {
+   "texto": "El workflow del algoritmo de X por la API falló: X cambió y falta la llave de la API.",
+   "repos": [
+    "X"
+   ],
+   "dias": [
+    "2026-12-15"
+   ]
+  },
+  {
+   "texto": "El aviso de pausa tuvo que ajustarse dos veces después de su primera publicación (fechas sin efecto y destino de la convocatoria) y volver a publicarse.",
+   "repos": [
+    "ACCION-TLALNEPANTLA-"
+   ],
+   "dias": [
+    "2026-12-16"
+   ]
+  }
+ ],
+ "hecho_a_mano": [
+  {
+   "texto": "La llave de la API de X sigue pendiente y hay que resolverla a mano con la suscripción para que el workflow vuelva a funcionar.",
+   "repos": [
+    "X"
+   ],
+   "dias": [
+    "2026-12-15"
+   ]
+  },
+  {
+   "texto": "Los cortes de estado y el paso de la rama publicada a la principal se registraron como trabajos individuales de la IA.",
+   "repos": [
+    "ACCION-TLALNEPANTLA-"
+   ],
+   "dias": [
+    "2026-12-15",
+    "2026-12-16"
+   ]
+  }
+ ],
+ "propuestas": [
+  {
+   "texto": "Conseguir la llave de la API de X y guardarla donde la use el workflow, para que el algoritmo vuelva a correr solo; si no se contrata, desactivarlo para evitar fallas.",
+   "repos": [
+    "X"
+   ],
+   "dias": [
+    "2026-12-15"
+   ]
+  },
+  {
+   "texto": "Preparar una plantilla de aviso de pausa que incluya desde el inicio fechas sin efecto y destino de la convocatoria, para publicarlo una sola vez.",
+   "repos": [
+    "ACCION-TLALNEPANTLA-"
+   ],
+   "dias": [
+    "2026-12-16"
+   ]
+  },
+  {
+   "texto": "Dejar una lista fija de pasos de segundo factor y revisión botón por botón para aplicarla a cualquier panel nuevo sin repetir el trabajo.",
+   "repos": [
+    "ACCION-TLALNEPANTLA-",
+    "REDES"
+   ],
+   "dias": [
+    "2026-12-15"
+   ]
+  }
+ ],
+ "clasificacion": [],
+ "preguntar_a_emi": []
+}
