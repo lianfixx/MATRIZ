@@ -1,5 +1,12 @@
 # Cambios
 
+## 2026-12-21 · El vigilante dice en su bitácora dónde no pudo ver los PR
+
+- Agente: Claude Code (hilo de auditoría técnica en Claude Duet, canal indep-castorena)
+- Solicitud: misma petición del 21/12; comprobación en uso real del cambio anterior.
+- Cambios: las decisiones pendientes también miran los PR de `dof-juridico-monitor`, y la bitácora del workflow dice cuántas decisiones hay y en qué repositorios no se pudieron consultar los PR (solo el nombre del repositorio), para saber si a la llave le falta ese permiso.
+- Verificación: `python3 -m unittest discover -s tools -p 'test_*.py'` e `ia/test_guard.py`.
+
 ## 2026-12-21 · El vigilante pide las decisiones que esperan a Emi
 
 - Agente: Claude Code (hilo de auditoría técnica en Claude Duet, canal indep-castorena)

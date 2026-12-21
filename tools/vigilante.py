@@ -60,7 +60,8 @@ QUIEN = {"": "", "vigilante": "lo reintento yo", "relevo": "lo toma el relevo de
 TITULO_AVISO = "Vigilante: algo necesita atención"
 TITULO_DECISIONES = "Vigilante: decisiones que esperan a Emi"
 # Repositorios cuyas propuestas de cambio (PR) abiertas esperan a Emi. Solo se cuentan; nunca se copia su título.
-REPOS_PR = [(DOF, "DOF"), (INDEP, "INDEP"), (PANEL, "Panel de la firma"), (CEREBRO, "Cerebro"), (MATRIZ, "Matriz")]
+REPOS_PR = [(DOF, "DOF"), ("lianfixx/dof-juridico-monitor", "DOF · monitor"), (INDEP, "INDEP"), (PANEL, "Panel de la firma"),
+            (CEREBRO, "Cerebro"), (MATRIZ, "Matriz")]
 PR_DIAS = 2  # una propuesta recién abierta todavía no es un pendiente
 TITULO_SIMULACRO = "Vigilante: simulacro"
 SALIDA_JSON = "automatizaciones/vigilante.json"
@@ -692,17 +693,28 @@ def dec_propuestas(nombre: str, repo_id: str, prs: list[dict] | None, ahora: dat
 
 
 def decisiones(gh, ahora: datetime) -> list[dict]:
-    """Junta las decisiones pendientes. Una fuente que no responde simplemente no aporta nada."""
+    """Junta las decisiones pendientes. Una fuente que no responde simplemente no aporta nada,
+    pero se dice en la bitácora (solo el nombre del repositorio) para saber que no se pudo mirar."""
     salida: list[dict] = []
+    sin_ver: list[str] = []
+
+    def prs(r: str, n: str):
+        lista = gh.propuestas(r)
+        if lista is None:
+            sin_ver.append(r.split("/")[1])
+        return dec_propuestas(n, r.split("/")[1].lower().strip("-"), lista, ahora)
+
     for fn in (lambda: dec_agenda(gh.json(INDEP, "reporte/datos/agenda.json"), ahora),
                lambda: dec_carga_panel(gh.json(PANEL, "ESTADO_PANEL.json")),
-               *[(lambda r=r, n=n: dec_propuestas(n, r.split("/")[1].lower().strip("-"), gh.propuestas(r), ahora)) for r, n in REPOS_PR]):
+               *[(lambda r=r, n=n: prs(r, n)) for r, n in REPOS_PR]):
         try:
             d = fn()
         except Exception:  # noqa: BLE001  (nunca tumba el bucle)
             d = None
         if d:
             salida.append(d)
+    print(f"Vigilante: {len(salida)} decisión(es) esperan a Emi."
+          + (f" No pude consultar los PR de: {', '.join(sin_ver)}." if sin_ver else ""))
     return salida
 
 
