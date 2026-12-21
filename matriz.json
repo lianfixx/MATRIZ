@@ -2769,7 +2769,7 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-20T18:46:29-0600",
+    "revisado": "2026-12-20T21:50:46-0600",
     "resumen": {
       "ok": 26,
       "pendiente": 1,
@@ -2809,7 +2809,7 @@
         "area": "Matriz",
         "nombre": "Inteligencia semanal (API)",
         "estado": "ok",
-        "detalle": "Su turno del domingo 13/12 corrió bien.",
+        "detalle": "Su turno de hoy corrió bien.",
         "quien": ""
       },
       {
