@@ -1,6 +1,6 @@
 # Vigilante de las automatizaciones
 
-Última novedad registrada el 20/12/2026 a las 21:50 (hora de México). 26 en orden, 1 en espera, 1 con atención y 0 con falla.
+Última novedad registrada el 21/12/2026 a las 00:03 (hora de México). 26 en orden, 1 en espera, 1 con atención y 0 con falla.
 
 Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cómo funciona: `docs/VIGILANTE.md`.
 
@@ -13,7 +13,7 @@ Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cóm
 | Área | Qué | Estado | Detalle |
 | --- | --- | --- | --- |
 | Cerebro | Auditoría de hashes del Cerebro | En orden | Su última corrida terminó bien. |
-| Cerebro | Cierre diario del Cerebro | En orden | Último cierre hoy. |
+| Cerebro | Cierre diario del Cerebro | En orden | Último cierre ayer. |
 | Cerebro | Integración de tareas programadas (Cerebro) | En orden | Su última corrida terminó bien. |
 | Claude | Rutinas de Claude (suscripción) | Atención | 2 de 26 rutinas fallaron o no corrieron en su último turno («Box · aviso de renovación de la conexión con Claude», «Revisión semanal de la Matriz»). |
 | DOF | Lector del DOF por API | En orden | Su turno del miércoles 16/12 corrió bien. |
@@ -30,12 +30,12 @@ Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cóm
 | Matriz | Bucle de la Matriz (cada 10 minutos) | En orden | Corre sin huecos. |
 | Matriz | Guardián (revisión diaria de seguridad) | En orden | Revisó hoy. |
 | Matriz | Integración de tareas programadas (Matriz) | En espera | Sin corridas todavía. |
-| Matriz | Inteligencia semanal (API) | En orden | Su turno de hoy corrió bien. |
+| Matriz | Inteligencia semanal (API) | En orden | Su turno de ayer corrió bien. |
 | Matriz | Publicación del panel de la Matriz | En orden | Su última corrida terminó bien. |
 | Paneles | Panel de Redes | En orden | Responde. |
 | Paneles | Panel de la Matriz | En orden | Responde. |
 | Paneles | Panel de la firma | En orden | Responde. |
-| Paneles | Panel de la firma (carga de datos) | En orden | Datos cargados ayer. |
+| Paneles | Panel de la firma (carga de datos) | En orden | Datos cargados el sábado 19/12. |
 | Paneles | Sitio de Acción Política Juvenil | En orden | Responde. |
 | Paneles | Sitio de la Asociación (vista previa) | En orden | Responde. |
 | Redes | Redes · inspiración por API | En orden | Al día («sin_novedades»). |

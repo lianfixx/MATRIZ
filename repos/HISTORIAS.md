@@ -4,7 +4,7 @@ cerebro: "Contenido y video"
 visibilidad: "público"
 ultimo_cambio: 2026-12-21
 skills: 1
-commits_8_semanas: 9
+commits_8_semanas: 10
 ultimo_agente: "Claude Code (sesión en la nube, tarea programada)"
 pendiente: "catalogar las 11 fotos de `personal/_fotos` cuando Emi pida la primera secuencia; la box de Emi está sin saldo, así que no se pudo leer Instagram ni buscar cuentas de referencia; las revisiones del 22 y 29 de noviembre y del 13 de diciembre no se cerraron a tiempo."
 github: "https://github.com/lianfixx/HISTORIAS-"

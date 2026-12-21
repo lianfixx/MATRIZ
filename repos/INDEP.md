@@ -3,7 +3,7 @@ tipo: "repo"
 cerebro: "Castorena"
 visibilidad: "privado"
 ultimo_cambio: 2026-12-19
-commits_8_semanas: 452
+commits_8_semanas: 298
 github: "https://github.com/lianfixx/INDEP"
 tags:
   - "repo"
