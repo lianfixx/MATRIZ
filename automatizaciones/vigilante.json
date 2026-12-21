@@ -1,6 +1,6 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-21T13:39:35-0600",
+ "revisado": "2026-12-21T13:50:54-0600",
  "resumen": {
   "ok": 26,
   "pendiente": 1,
@@ -275,10 +275,19 @@
   ],
   "huella": "d4f2b251d909d30c"
  },
- "decisiones": [],
+ "decisiones": [
+  {
+   "id": "pr-dof-juridico-monitor",
+   "area": "DOF · monitor",
+   "texto": "3 propuestas de cambio (PR) abiertas esperan que las revises, las unas o las cierres.",
+   "desde": "2026-12-15"
+  }
+ ],
  "aviso_decisiones": {
-  "numero": 0,
-  "ids": [],
-  "huella": ""
+  "numero": 12,
+  "ids": [
+   "pr-dof-juridico-monitor"
+  ],
+  "huella": "622cbabe9e8e5369"
  }
 }

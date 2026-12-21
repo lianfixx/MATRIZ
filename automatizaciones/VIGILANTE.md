@@ -1,12 +1,16 @@
 # Vigilante de las automatizaciones
 
-Última novedad registrada el 21/12/2026 a las 13:39 (hora de México). 26 en orden, 1 en espera, 1 con atención y 0 con falla.
+Última novedad registrada el 21/12/2026 a las 13:50 (hora de México). 26 en orden, 1 en espera, 1 con atención y 0 con falla.
 
 Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cómo funciona: `docs/VIGILANTE.md`.
 
 ## Qué necesita atención
 
 - **Rutinas de Claude (suscripción)** · Atención (lo toma el relevo de Claude). 1 de 26 rutinas fallaron o no corrieron en su último turno («Box · aviso de renovación de la conexión con Claude»). Desde 14/12 a las 19:51.
+
+## Decisiones que esperan a Emi
+
+- **DOF · monitor.** 3 propuestas de cambio (PR) abiertas esperan que las revises, las unas o las cierres. Desde el 15/12.
 
 ## Todo lo que se vigila
 
