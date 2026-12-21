@@ -490,11 +490,17 @@
           "url": "https://github.com/lianfixx/ACCION-TLALNEPANTLA-",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-12-16",
+          "ultimo_cambio": "2026-12-21",
           "resumen": "Sitio público y administración editorial. Portada, agenda, publicaciones, imágenes, opiniones moderadas y seguimiento de solicitudes. Código React/Vinext con Worker, Cloudflare D1 y R2 a través de Sites.",
           "skills": [],
           "protocolo": "1.1.0",
           "registro": [
+            {
+              "fecha": "2026-12-21",
+              "titulo": "corte de estado del 21 de diciembre",
+              "agente": "Claude (claude-fable-5-2)",
+              "pendiente": ""
+            },
             {
               "fecha": "2026-12-16",
               "titulo": "corte de estado del 16 de diciembre",
@@ -536,12 +542,6 @@
               "titulo": "segundo factor para el panel",
               "agente": "Claude Code (claude-opus-5-5)",
               "pendiente": "con la confirmación de Emi, desplegar y aplicar la migración; luego Emi activa su segundo factor escaneando el código."
-            },
-            {
-              "fecha": "2026-12-15",
-              "titulo": "la rama publicada pasa a la principal",
-              "agente": "Claude (claude-fable-5-2)",
-              "pendiente": ""
             }
           ],
           "actividad": {
@@ -563,10 +563,10 @@
               2,
               0,
               8,
-              0
+              1
             ],
             "actores_60d": {
-              "Claude": 49,
+              "Claude": 50,
               "ChatGPT · Codex": 1,
               "Emi": 2
             }
@@ -1398,10 +1398,10 @@
               5,
               2,
               46,
-              2
+              3
             ],
             "actores_60d": {
-              "Claude": 53,
+              "Claude": 54,
               "GitHub Actions": 7,
               "ChatGPT · Codex": 3
             }
@@ -2410,11 +2410,11 @@
           2,
           0,
           8,
-          0
+          1
         ],
-        "esta_semana": 0,
+        "esta_semana": 1,
         "semana_pasada": 8,
-        "dias_sin_movimiento": 5,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2467,9 +2467,9 @@
           5,
           2,
           46,
-          2
+          3
         ],
-        "esta_semana": 2,
+        "esta_semana": 3,
         "semana_pasada": 46,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2534,10 +2534,10 @@
       90,
       139,
       135,
-      7
+      9
     ],
     "actores_60d": {
-      "Claude": 824,
+      "Claude": 826,
       "Emi": 333,
       "GitHub Actions": 77,
       "ChatGPT · Codex": 39
