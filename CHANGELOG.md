@@ -1,5 +1,13 @@
 # Cambios
 
+## 2026-12-20 · Revisión semanal de la Matriz
+
+- Agente: Claude Code (ejecución programada)
+- Solicitud: Emi, 11/11/2026: revisar la Matriz todas las semanas (docs/REVISION_SEMANAL.md).
+- Cambios: `revisiones/2026-12-20.md`; `inventario.json` con la última corrida y el resultado de cada tarea programada, `panel-firma` entre las skills instaladas y `revisado` al 20/12. Sin cambios en `matriz.config.json`: el repositorio privado nuevo sigue sin cerebro hasta que Emi lo diga.
+- Verificación: tareas contra el latido de «Vigilante · relevo» de hoy y `list_triggers`; skills instaladas contra los repositorios a los que llega esta sesión; corridas de «Actualizar la Matriz» desde el 14/12.
+- Pendiente: decisiones de Emi en el informe (cerebro del repositorio nuevo, rehacer tres tareas que no dejan cambios, reinstalar tres skills, llave de X).
+
 ## 2026-12-20 · Revisión semanal de la IA (API)
 
 - Agente: GitHub Actions · API de Claude (claude-sonnet-5-5)
