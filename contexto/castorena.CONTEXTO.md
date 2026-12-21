@@ -27,7 +27,7 @@ Skills: `matriz-castorena`
 
 ### INDEP (privado)
 
-https://github.com/lianfixx/INDEP · último cambio: 19 dic 2026
+https://github.com/lianfixx/INDEP · último cambio: 21 dic 2026
 
 Privado: pide acceso a Emi o usa un conector de GitHub con su sesión.
 
