@@ -2,8 +2,8 @@
 tipo: "repo"
 cerebro: "Herramientas"
 visibilidad: "privado"
-ultimo_cambio: 2026-12-14
-commits_8_semanas: 17
+ultimo_cambio: 2026-12-20
+commits_8_semanas: 18
 github: "https://github.com/lianfixx/selector-modelos"
 tags:
   - "repo"
@@ -13,7 +13,7 @@ generado: "tools/generar.py · no editar a mano: se reescribe cada día"
 
 # selector-modelos
 
-Cerebro: [[Herramientas]] · privado · último cambio: 14 dic 2026
+Cerebro: [[Herramientas]] · privado · último cambio: 20 dic 2026
 
 [Abrir en GitHub](https://github.com/lianfixx/selector-modelos)
 
