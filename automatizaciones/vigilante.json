@@ -1,6 +1,6 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-21T13:18:32-0600",
+ "revisado": "2026-12-21T13:39:35-0600",
  "resumen": {
   "ok": 26,
   "pendiente": 1,
@@ -274,5 +274,11 @@
    "rutinas"
   ],
   "huella": "d4f2b251d909d30c"
+ },
+ "decisiones": [],
+ "aviso_decisiones": {
+  "numero": 0,
+  "ids": [],
+  "huella": ""
  }
 }
