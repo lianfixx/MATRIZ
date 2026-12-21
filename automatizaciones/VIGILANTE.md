@@ -1,6 +1,6 @@
 # Vigilante de las automatizaciones
 
-Última novedad registrada el 21/12/2026 a las 08:41 (hora de México). 26 en orden, 1 en espera, 1 con atención y 0 con falla.
+Última novedad registrada el 21/12/2026 a las 09:00 (hora de México). 26 en orden, 1 en espera, 1 con atención y 0 con falla.
 
 Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cómo funciona: `docs/VIGILANTE.md`.
 
@@ -25,7 +25,7 @@ Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cóm
 | INDEP | Lectura del boletín del TFCA | En orden | Hoy todavía no toca; su última lectura fue el viernes 18/12 («sin_boletin»). |
 | INDEP | Pre-cotejo de boletines | En orden | Su última corrida terminó bien. |
 | INDEP | Reporte de expedientes INDEP | En orden | Hoy todavía no toca; se regeneró el jueves 17/12. |
-| INDEP | Seguimiento INDEP por API | En orden | Su turno del viernes 18/12 corrió bien. |
+| INDEP | Seguimiento INDEP por API | En orden | Su turno de hoy corrió bien. |
 | INDEP | Tablas de INDEP | En orden | Entrega 83 completa y sincronizada. |
 | Matriz | Bucle de la Matriz (cada 10 minutos) | En orden | Corre sin huecos. |
 | Matriz | Guardián (revisión diaria de seguridad) | En orden | Revisó hoy. |
