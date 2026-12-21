@@ -1,6 +1,6 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-21T12:50:39-0600",
+ "revisado": "2026-12-21T13:06:21-0600",
  "resumen": {
   "ok": 26,
   "pendiente": 1,
@@ -157,7 +157,7 @@
    "area": "INDEP",
    "nombre": "Reporte de expedientes INDEP",
    "estado": "ok",
-   "detalle": "Hoy todavía no toca; se regeneró el jueves 17/12.",
+   "detalle": "Regenerado hoy.",
    "quien": "",
    "desde": "2026-12-19T00:03"
   },
