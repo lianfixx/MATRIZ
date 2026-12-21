@@ -25,8 +25,7 @@ https://github.com/lianfixx/ACCION-TLALNEPANTLA- · último cambio: 21 dic 2026
 
 Sitio público y administración editorial. Portada, agenda, publicaciones, imágenes, opiniones moderadas y seguimiento de solicitudes. Código React/Vinext con Worker, Cloudflare D1 y R2 a través de Sites.
 
-Último registro: 21 dic 2026 · Panel privado solo con lo de APJ · Agente: Claude (claude-opus-5-6)
-Pendiente: marcar en La ruta las actividades que ya no se llevan ahí, que espera el sí de Emi.
+Último registro: 21 dic 2026 · Revisión diaria y La ruta sin fechas repetidas · Agente: Claude (claude-opus-5-6)
 
 ## Skills instaladas en Claude
 

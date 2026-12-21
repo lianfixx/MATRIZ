@@ -497,6 +497,12 @@
           "registro": [
             {
               "fecha": "2026-12-21",
+              "titulo": "Revisión diaria y La ruta sin fechas repetidas",
+              "agente": "Claude (claude-opus-5-6)",
+              "pendiente": ""
+            },
+            {
+              "fecha": "2026-12-21",
               "titulo": "Panel privado solo con lo de APJ",
               "agente": "Claude (claude-opus-5-6)",
               "pendiente": "marcar en La ruta las actividades que ya no se llevan ahí, que espera el sí de Emi."
@@ -536,12 +542,6 @@
               "titulo": "aviso de pausa publicado y «Un día en el Cabildo» reprogramado",
               "agente": "Claude (claude-fable-5-2)",
               "pendiente": ""
-            },
-            {
-              "fecha": "2026-12-16",
-              "titulo": "el aviso de pausa de Enlaces aclara que las fechas quedaron sin efecto",
-              "agente": "Claude (claude-fable-5-2)",
-              "pendiente": ""
             }
           ],
           "actividad": {
@@ -563,10 +563,10 @@
               2,
               0,
               8,
-              3
+              4
             ],
             "actores_60d": {
-              "Claude": 52,
+              "Claude": 53,
               "ChatGPT · Codex": 1,
               "Emi": 2
             }
@@ -2410,14 +2410,14 @@
           2,
           0,
           8,
-          3
+          4
         ],
-        "esta_semana": 3,
+        "esta_semana": 4,
         "semana_pasada": 8,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
-        "pendientes_de_repos": 1,
+        "pendientes_de_repos": 0,
         "tareas_falladas": 0
       },
       "contenido-y-video": {
@@ -2534,10 +2534,10 @@
       90,
       139,
       135,
-      27
+      28
     ],
     "actores_60d": {
-      "Claude": 842,
+      "Claude": 843,
       "Emi": 332,
       "GitHub Actions": 79,
       "ChatGPT · Codex": 39
