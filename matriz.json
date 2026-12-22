@@ -85,7 +85,7 @@
             ],
             "actores_60d": {
               "Claude": 265,
-              "Emi": 178,
+              "Emi": 176,
               "ChatGPT · Codex": 30
             }
           }
@@ -2538,7 +2538,7 @@
     ],
     "actores_60d": {
       "Claude": 863,
-      "Emi": 288,
+      "Emi": 286,
       "GitHub Actions": 86,
       "ChatGPT · Codex": 39
     },
