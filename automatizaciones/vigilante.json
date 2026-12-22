@@ -1,10 +1,10 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-22T09:10:52-0600",
+ "revisado": "2026-12-22T10:40:53-0600",
  "resumen": {
   "ok": 25,
-  "pendiente": 1,
-  "atencion": 2,
+  "pendiente": 0,
+  "atencion": 3,
   "falla": 0
  },
  "chequeos": [
@@ -66,10 +66,10 @@
    "id": "integrar-matriz",
    "area": "Matriz",
    "nombre": "Integración de tareas programadas (Matriz)",
-   "estado": "pendiente",
-   "detalle": "Sin corridas todavía.",
-   "quien": "",
-   "desde": "2026-12-10T17:34"
+   "estado": "atencion",
+   "detalle": "No pude consultar sus corridas.",
+   "quien": "relevo",
+   "desde": "2026-12-22T10:40"
   },
   {
    "id": "integrar-indep",
