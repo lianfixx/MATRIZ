@@ -1,6 +1,6 @@
 # Vigilante de las automatizaciones
 
-Última novedad registrada el 22/12/2026 a las 00:41 (hora de México). 25 en orden, 1 en espera, 2 con atención y 0 con falla.
+Última novedad registrada el 22/12/2026 a las 01:37 (hora de México). 25 en orden, 1 en espera, 2 con atención y 0 con falla.
 
 Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cómo funciona: `docs/VIGILANTE.md`.
 
@@ -21,7 +21,7 @@ Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cóm
 | Cerebro | Cierre diario del Cerebro | En orden | Último cierre ayer. |
 | Cerebro | Integración de tareas programadas (Cerebro) | En orden | Su última corrida terminó bien. |
 | Claude | Rutinas de Claude (suscripción) | Atención | 1 de 26 rutinas fallaron o no corrieron en su último turno («Box · aviso de renovación de la conexión con Claude»). |
-| DOF | Lector del DOF por API | En orden | En su turno de ayer la API no corrió bien, pero el trabajo sí quedó hecho. |
+| DOF | Lector del DOF por API | En orden | Su turno de ayer corrió bien. |
 | INDEP | Boletín TFCA por API | En orden | Su turno de ayer corrió bien. |
 | INDEP | Boletín de la Junta al corriente | En orden | Cotejado hasta la edición 219. |
 | INDEP | Correo diario de INDEP | En orden | El correo de la entrega del martes 15/12 consta como enviado y verificado. |
@@ -40,7 +40,7 @@ Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cóm
 | Paneles | Panel de Redes | En orden | Responde. |
 | Paneles | Panel de la Matriz | En orden | Responde. |
 | Paneles | Panel de la firma | En orden | Responde. |
-| Paneles | Panel de la firma (carga de datos) | En orden | Datos cargados ayer. |
+| Paneles | Panel de la firma (carga de datos) | En orden | Datos cargados hoy. |
 | Paneles | Sitio de Acción Política Juvenil | En orden | Responde. |
 | Paneles | Sitio de la Asociación (vista previa) | En orden | Responde. |
 | Redes | Redes · inspiración por API | En orden | Al día («sin_novedades»). |

@@ -1374,7 +1374,7 @@
           "url": "https://github.com/lianfixx/PANEL-FIRMA-",
           "visibilidad": "privado",
           "leido": true,
-          "ultimo_cambio": "2026-12-21",
+          "ultimo_cambio": "2026-12-22",
           "resumen": "",
           "skills": [],
           "protocolo": "",
@@ -1398,10 +1398,10 @@
               5,
               2,
               46,
-              14
+              15
             ],
             "actores_60d": {
-              "GitHub Actions": 8,
+              "GitHub Actions": 9,
               "Claude": 64,
               "ChatGPT · Codex": 3
             }
@@ -2467,11 +2467,11 @@
           5,
           2,
           46,
-          14
+          15
         ],
-        "esta_semana": 14,
+        "esta_semana": 15,
         "semana_pasada": 46,
-        "dias_sin_movimiento": 1,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2534,12 +2534,12 @@
       92,
       139,
       135,
-      48
+      49
     ],
     "actores_60d": {
       "Claude": 861,
       "Emi": 332,
-      "GitHub Actions": 83,
+      "GitHub Actions": 84,
       "ChatGPT · Codex": 39
     },
     "vencimientos": [
@@ -2777,7 +2777,7 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-22T00:41:57-0600",
+    "revisado": "2026-12-22T01:37:55-0600",
     "resumen": {
       "ok": 25,
       "pendiente": 1,
@@ -2796,7 +2796,7 @@
         "area": "DOF",
         "nombre": "Lector del DOF por API",
         "estado": "ok",
-        "detalle": "En su turno de ayer la API no corrió bien, pero el trabajo sí quedó hecho.",
+        "detalle": "Su turno de ayer corrió bien.",
         "quien": ""
       },
       {
@@ -2964,7 +2964,7 @@
         "area": "Paneles",
         "nombre": "Panel de la firma (carga de datos)",
         "estado": "ok",
-        "detalle": "Datos cargados ayer.",
+        "detalle": "Datos cargados hoy.",
         "quien": ""
       },
       {
