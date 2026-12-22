@@ -2,11 +2,11 @@
 tipo: "repo"
 cerebro: "Contenido y video"
 visibilidad: "público"
-ultimo_cambio: 2026-12-15
+ultimo_cambio: 2026-12-22
 skills: 1
-commits_8_semanas: 32
+commits_8_semanas: 33
 ultimo_agente: "GitHub Actions (workflow «algoritmo-api.yml», corrida [teléfono]), sin modelo"
-pendiente: "la tarea de la suscripción hace la revisión completa como antes."
+pendiente: "que Emi revise y fusione el pull request abierto."
 github: "https://github.com/lianfixx/X"
 tags:
   - "repo"
@@ -16,7 +16,7 @@ generado: "tools/generar.py · no editar a mano: se reescribe cada día"
 
 # X
 
-Cerebro: [[Contenido y video]] · público · último cambio: 15 dic 2026
+Cerebro: [[Contenido y video]] · público · último cambio: 22 dic 2026
 
 [Abrir en GitHub](https://github.com/lianfixx/X)
 
@@ -28,12 +28,12 @@ Skill para planear, redactar, revisar, publicar con aprobación (API oficial de 
 
 ## Últimos registros
 
+- 21 dic 2026 · Algoritmo de X por la API: el commit de X ya está en un pull request abierto · Agente: GitHub Actions (workflow «algoritmo-api.yml», corrida [teléfono]), sin modelo
 - 15 dic 2026 · Algoritmo de X por la API: X cambió y falta la llave de la API; le toca a la suscripción · Agente: GitHub Actions (workflow «algoritmo-api.yml», corrida [teléfono]), sin modelo
 - 10 dic 2026 · Algoritmo de X por la API: X cambió y falta la llave de la API; le toca a la suscripción · Agente: GitHub Actions (workflow «algoritmo-api.yml», corrida [teléfono]), sin modelo
 - 10 dic 2026 · Revisión del algoritmo por la API, con relevo de la suscripción · Agente: Claude Code (claude-opus-5-5), subagente de la sesión que coordina los tres flujos por API
 - 23 nov 2026 · Meme de la consulta de expedientes · Agente: Claude Code (sesión en la nube)
-- 19 nov 2026 · Hilo de la guía en el post del mapa · Agente: Claude Code (sesión en la nube)
 
 ## Pendiente más reciente
 
-la tarea de la suscripción hace la revisión completa como antes.
+que Emi revise y fusione el pull request abierto.

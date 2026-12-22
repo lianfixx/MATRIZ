@@ -56,13 +56,13 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Castorena | 5 | 13 | 65 | -1 | 0 | 0 |
 | MILLA ABOGADOS | 5 | 0 | 0 | 47 | 0 | 0 |
 | Acción Tlalnepantla | 1 | 4 | 8 | 0 | 0 | 0 |
-| Contenido y video | 8 | 2 | 12 | 0 | 0 | 0 |
+| Contenido y video | 8 | 3 | 12 | -1 | 0 | 0 |
 | Estudio | 2 | 0 | 0 | 26 | 0 | 0 |
 | Productos | 2 | 14 | 46 | 0 | 0 | 0 |
 | Herramientas | 6 | 1 | 4 | -1 | 0 | 0 |
 | Sitios web | 3 | 0 | 0 | 21 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 849, Emi 332, GitHub Actions 79, ChatGPT · Codex 39.
+Quién trabajó en los últimos 60 días (commits): Claude 849, Emi 332, GitHub Actions 80, ChatGPT · Codex 39.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -161,10 +161,10 @@ Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio,
   - Un método portable para producir videos de MILLA ABOGADOS: investigación, guion, conexiones, voz, imágenes, música, montaje y revisión. Incluye una skill, instrucciones para otras IAs, utilidades y un compositor nuevo.
   - Último: 11 dic 2026 · Radar por API con relevo de la suscripción · Claude Code (subagente en una sesión en la nube; modelo Claude Opus 5.5)
   - Pendiente: Emi agrega los secretos `ANTHROPIC_API_KEY` y `APIFY_TOKEN`; activa «Allow GitHub Actions to create and approve pull requests» si quiere que el PR lo abra Actions; agrega este repositorio con escritura a las fuentes de la tarea programada (el 30/11/2026 no pudo subir `radar/2026-S49`: 403); pega el párrafo de `docs/relevo-api.md` en la tarea y, de preferencia, la mueve a una hora después de la API. Primera prueba: correr el workflow en modo seco.
-- **X** (público) · https://github.com/lianfixx/X · último cambio 15 dic 2026 · skills: x-viral
+- **X** (público) · https://github.com/lianfixx/X · último cambio 22 dic 2026 · skills: x-viral
   - Skill para planear, redactar, revisar, publicar con aprobación (API oficial de X) y medir las publicaciones de @emilianomilla en X, apoyada en el código público del algoritmo de X (xai-org/x-algorithm).
-  - Último: 15 dic 2026 · Algoritmo de X por la API: X cambió y falta la llave de la API; le toca a la suscripción · GitHub Actions (workflow «algoritmo-api.yml», corrida [teléfono]), sin modelo
-  - Pendiente: la tarea de la suscripción hace la revisión completa como antes.
+  - Último: 21 dic 2026 · Algoritmo de X por la API: el commit de X ya está en un pull request abierto · GitHub Actions (workflow «algoritmo-api.yml», corrida [teléfono]), sin modelo
+  - Pendiente: que Emi revise y fusione el pull request abierto.
 - **HISTORIAS-** (público) · https://github.com/lianfixx/HISTORIAS- · último cambio 21 dic 2026 · skills: historias-studio
   - Método, motor y memoria para hacer las historias de Instagram de Emi con cualquier IA: la IA pregunta, propone y dibuja; Emi decide.
   - Último: 20 dic 2026 · Revisión semanal del nicho (22 de noviembre al 20 de diciembre) · Claude Code (sesión en la nube, tarea programada)
