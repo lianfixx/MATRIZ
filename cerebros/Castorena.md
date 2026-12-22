@@ -18,7 +18,7 @@ Parte de la [[MATRIZ]].
 - [[Cerebro-Castorena|Cerebro-Castorena-]] · público · 22 dic 2026 · 1 skill(s)
 - [[INDEP|INDEP]] · privado · 22 dic 2026
 - [[Escritos-juridicos-CASTORENA|Escritos-juridicos-CASTORENA]] · público · 4 nov 2026 · 1 skill(s)
-- [[dof-juridico-monitor|dof-juridico-monitor]] · público · 17 dic 2026 · 1 skill(s)
+- [[dof-juridico-monitor|dof-juridico-monitor]] · público · 22 dic 2026 · 1 skill(s)
 - [[dof-trabajo|dof-trabajo]] · privado · 21 dic 2026
 
 ## Tareas programadas
