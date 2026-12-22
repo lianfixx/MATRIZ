@@ -4,7 +4,7 @@ cerebro: "Sitios web"
 visibilidad: "público"
 ultimo_cambio: 2026-12-21
 skills: 0
-commits_8_semanas: 43
+commits_8_semanas: 44
 ultimo_agente: "Claude Code"
 pendiente: "Emi: activar la cuenta de Stripe (datos, banco y términos) y encender los cobros en el panel; llave `CLOUDFLARE_API_TOKEN` en GitHub para publicar solo. Vicente: contestar el cuestionario. Contador: tratamiento fiscal. Falta probar en un iPhone real y que un hablante nativo lea neerlandés y francés."
 github: "https://github.com/lianfixx/vicente-diablo"
