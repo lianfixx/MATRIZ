@@ -4,7 +4,7 @@ cerebro: "Herramientas"
 visibilidad: "público"
 ultimo_cambio: 2026-12-22
 skills: 0
-commits_8_semanas: 29
+commits_8_semanas: 30
 ultimo_agente: "GitHub Actions (scripts/entorno_api.py)"
 pendiente: "relevo de la suscripción"
 github: "https://github.com/lianfixx/cloudfare"
