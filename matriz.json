@@ -2777,11 +2777,11 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-22T10:40:53-0600",
+    "revisado": "2026-12-22T10:50:52-0600",
     "resumen": {
       "ok": 25,
-      "pendiente": 0,
-      "atencion": 3,
+      "pendiente": 1,
+      "atencion": 2,
       "falla": 0
     },
     "chequeos": [
@@ -2830,9 +2830,9 @@
       {
         "area": "Matriz",
         "nombre": "Integración de tareas programadas (Matriz)",
-        "estado": "atencion",
-        "detalle": "No pude consultar sus corridas.",
-        "quien": "relevo"
+        "estado": "pendiente",
+        "detalle": "Sin corridas todavía.",
+        "quien": ""
       },
       {
         "area": "INDEP",
