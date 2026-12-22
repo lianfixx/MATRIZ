@@ -1877,11 +1877,41 @@
           "url": "https://github.com/lianfixx/vicente-diablo",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-11-30",
-          "resumen": "Sitio público: https://vicente-diablo.emilianomilla.chatgpt.site",
+          "ultimo_cambio": "2026-12-21",
+          "resumen": "Sitio de Vicente Diablo, músico de Puerto Escondido. Sirve para dejarle una propina, conocer su música y contratarlo.",
           "skills": [],
           "protocolo": "1.1.0",
           "registro": [
+            {
+              "fecha": "2026-12-22",
+              "titulo": "Correcciones de la revisión independiente y pagos de prueba completos",
+              "agente": "Claude Code",
+              "pendiente": "repetir los pagos de prueba con esta versión y publicar. Emi: activar la cuenta de Stripe. Vicente: contestar el cuestionario. Contador: tratamiento fiscal de propinas y anticipos."
+            },
+            {
+              "fecha": "2026-12-22",
+              "titulo": "Rediseño: donar primero, cotizaciones con enlace y panel propio",
+              "agente": "Claude Code",
+              "pendiente": "probar con Stripe de prueba en la vista previa, revisión independiente y publicar. Emi: activar la cuenta de Stripe. Vicente: contestar el cuestionario. Contador: tratamiento fiscal de propinas y anticipos."
+            },
+            {
+              "fecha": "2026-12-21",
+              "titulo": "Los cobros pasan a la cuenta de Stripe de Emi",
+              "agente": "Claude Code",
+              "pendiente": "llave restringida real (Stripe pide verificación por correo del titular); activar la cuenta de Stripe; domicilio y registro de IVA; precios reales y `prueba: false`; correo de contacto; autorización para publicar el sitio nuevo en producción. No se ha hecho ningún cobro real."
+            },
+            {
+              "fecha": "2026-12-01",
+              "titulo": "Vista previa del sitio nuevo en Cloudflare",
+              "agente": "Claude Code (claude-opus-5-5)",
+              "pendiente": "precios reales, alta de Vicente en Stripe real, llaves reales en producción, autorización para publicar en producción."
+            },
+            {
+              "fecha": "2026-12-01",
+              "titulo": "Sitio nuevo desde cero con reservas, propinas, Stripe Connect, Tax e Invoicing",
+              "agente": "Claude Code (claude-opus-5-5)",
+              "pendiente": "precios reales; alta de Vicente en Stripe (real); llaves reales restringidas y webhook de Connect en producción; registro de IVA en la cuenta de Vicente; correo de contacto; tratamiento fiscal de propinas con contador; publicar en producción con autorización."
+            },
             {
               "fecha": "2026-11-30",
               "titulo": "Sitio publicado en Cloudflare Pages",
@@ -1899,36 +1929,6 @@
               "titulo": "Publicación automática en Cloudflare Pages",
               "agente": "Claude Code (claude-opus-5-5)",
               "pendiente": "Emi agrega el secreto `CLOUDFLARE_API_TOKEN` en GitHub; luego se lanza el flujo y se verifica https://vicente-diablo.pages.dev."
-            },
-            {
-              "fecha": "2026-11-30",
-              "titulo": "Contrato opcional en las condiciones de contratación",
-              "agente": "Claude Code (claude-opus-5-5)",
-              "pendiente": "confirmar con Emi el alcance de «sin contrato»."
-            },
-            {
-              "fecha": "2026-11-30",
-              "titulo": "Sitio reconstruido desde cero, textos legales y cuestionario",
-              "agente": "Claude Code (claude-opus-5-5)",
-              "pendiente": "datos del responsable y enlaces de pago en `config.js`; respuestas de Vicente; alojamiento, dominio y publicación; pendientes jurídicos de `documentos/REVISION-JURIDICA.md` (registro ante Profeco, reglamento LFPDPPP, fiscal)."
-            },
-            {
-              "fecha": "2026-11-30",
-              "titulo": "Retira caché de Python subida por error",
-              "agente": "Claude Code (claude-opus-5-5)",
-              "pendiente": ""
-            },
-            {
-              "fecha": "2026-11-30",
-              "titulo": "Integración de main y actualización de la auditoría",
-              "agente": "Claude Code (claude-opus-5-5)",
-              "pendiente": "los de `docs/AUDITORIA-2026-11-18.md`, sección 4."
-            },
-            {
-              "fecha": "2026-11-25",
-              "titulo": "Control automático entre IA (registro y secretos)",
-              "agente": "claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)",
-              "pendiente": ""
             }
           ],
           "actividad": {
@@ -1947,13 +1947,13 @@
               27,
               1,
               1,
-              6,
+              8,
               0,
               0,
-              0
+              5
             ],
             "actores_60d": {
-              "Claude": 8,
+              "Claude": 15,
               "Emi": 27
             }
           }
@@ -2502,14 +2502,14 @@
           65,
           1,
           3,
-          6,
+          8,
           0,
           0,
-          0
+          5
         ],
-        "esta_semana": 0,
+        "esta_semana": 5,
         "semana_pasada": 0,
-        "dias_sin_movimiento": 21,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 1,
@@ -2531,13 +2531,13 @@
       276,
       101,
       114,
-      90,
+      92,
       139,
       135,
-      39
+      44
     ],
     "actores_60d": {
-      "Claude": 850,
+      "Claude": 857,
       "Emi": 332,
       "GitHub Actions": 83,
       "ChatGPT · Codex": 39

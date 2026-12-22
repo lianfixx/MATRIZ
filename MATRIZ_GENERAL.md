@@ -60,9 +60,9 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Estudio | 2 | 0 | 0 | 26 | 0 | 0 |
 | Productos | 2 | 14 | 46 | 0 | 0 | 0 |
 | Herramientas | 6 | 2 | 4 | -1 | 0 | 0 |
-| Sitios web | 3 | 0 | 0 | 21 | 0 | 0 |
+| Sitios web | 3 | 5 | 0 | 0 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 850, Emi 332, GitHub Actions 83, ChatGPT · Codex 39.
+Quién trabajó en los últimos 60 días (commits): Claude 857, Emi 332, GitHub Actions 83, ChatGPT · Codex 39.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -277,10 +277,10 @@ Sitios web de Emi ya publicados que se recuperan y mantienen: su página persona
 - **sistemas-digitales** (público) · https://github.com/lianfixx/sistemas-digitales · último cambio 25 nov 2026
   - Sitio público: https://emiliano-milla.emilianomilla.chatgpt.site
   - Último: 25 nov 2026 · Control automático entre IA (registro y secretos) · claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)
-- **vicente-diablo** (público) · https://github.com/lianfixx/vicente-diablo · último cambio 30 nov 2026
-  - Sitio público: https://vicente-diablo.emilianomilla.chatgpt.site
-  - Último: 30 nov 2026 · Sitio publicado en Cloudflare Pages · Claude Code (claude-opus-5-5)
-  - Pendiente: crear a mano la llave «Cloudflare Pages: Edit» y guardarla como secreto `CLOUDFLARE_API_TOKEN` en GitHub para publicar solo; correo del responsable; domicilio completo; enlaces de Stripe; dominio definitivo.
+- **vicente-diablo** (público) · https://github.com/lianfixx/vicente-diablo · último cambio 21 dic 2026
+  - Sitio de Vicente Diablo, músico de Puerto Escondido. Sirve para dejarle una propina, conocer su música y contratarlo.
+  - Último: 22 dic 2026 · Correcciones de la revisión independiente y pagos de prueba completos · Claude Code
+  - Pendiente: repetir los pagos de prueba con esta versión y publicar. Emi: activar la cuenta de Stripe. Vicente: contestar el cuestionario. Contador: tratamiento fiscal de propinas y anticipos.
 
 ### Skills instaladas en Claude
 

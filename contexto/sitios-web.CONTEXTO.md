@@ -37,12 +37,12 @@ Sitio público: https://emiliano-milla.emilianomilla.chatgpt.site
 
 ### vicente-diablo (público)
 
-https://github.com/lianfixx/vicente-diablo · último cambio: 30 nov 2026
+https://github.com/lianfixx/vicente-diablo · último cambio: 21 dic 2026
 
-Sitio público: https://vicente-diablo.emilianomilla.chatgpt.site
+Sitio de Vicente Diablo, músico de Puerto Escondido. Sirve para dejarle una propina, conocer su música y contratarlo.
 
-Último registro: 30 nov 2026 · Sitio publicado en Cloudflare Pages · Agente: Claude Code (claude-opus-5-5)
-Pendiente: crear a mano la llave «Cloudflare Pages: Edit» y guardarla como secreto `CLOUDFLARE_API_TOKEN` en GitHub para publicar solo; correo del responsable; domicilio completo; enlaces de Stripe; dominio definitivo.
+Último registro: 22 dic 2026 · Correcciones de la revisión independiente y pagos de prueba completos · Agente: Claude Code
+Pendiente: repetir los pagos de prueba con esta versión y publicar. Emi: activar la cuenta de Stripe. Vicente: contestar el cuestionario. Contador: tratamiento fiscal de propinas y anticipos.
 
 ## Skills instaladas en Claude
 
