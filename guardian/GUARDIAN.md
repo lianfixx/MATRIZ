@@ -1,4 +1,4 @@
-# Guardián de la Matriz · 2026-12-21
+# Guardián de la Matriz · 2026-12-22
 
 **46/100 · En riesgo**
 
@@ -17,7 +17,7 @@ Hallazgos: 3 bajo, 2 aviso.
 
 ## 🕵️ Secretos en el historial de Git · Bien
 
-Hallazgos: 2 aviso.
+Hallazgos: 3 aviso.
 
 - **Por qué importa:** Aunque ya borraste la llave, sigue en los commits anteriores y cualquiera puede verla en el historial. Lo borrado en Git no desaparece.
 - **Cómo lo arreglas:** Lo único seguro es revocar la llave y crear otra. Reescribir el historial no es necesario después de revocarla (y está prohibido el force-push sin tu confirmación).
@@ -45,7 +45,7 @@ Hallazgos: 2 aviso.
 
 ## 🧾 Datos de clientes y personales expuestos · En riesgo
 
-Hallazgos: 101 crítico, 183 alto, 38 bajo.
+Hallazgos: 101 crítico, 183 alto, 39 bajo.
 
 - **Por qué importa:** Expedientes, CURP, RFC, teléfonos o nombres de clientes en un repositorio público violan el secreto profesional y la protección de datos personales, aunque sea en un archivo viejo.
 - **Cómo lo arreglas:** Saca el dato del archivo (o vuelve privado el repositorio) y agrega el nombre del cliente al secreto MATRIZ_RESERVADOS. Si estuvo en el historial de un repositorio público, considéralo visto.
