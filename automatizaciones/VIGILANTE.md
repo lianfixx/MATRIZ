@@ -1,13 +1,13 @@
 # Vigilante de las automatizaciones
 
-Última novedad registrada el 22/12/2026 a las 13:06 (hora de México). 25 en orden, 1 en espera, 2 con atención y 0 con falla.
+Última novedad registrada el 22/12/2026 a las 13:20 (hora de México). 25 en orden, 1 en espera, 1 con atención y 1 con falla.
 
 Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cómo funciona: `docs/VIGILANTE.md`.
 
 ## Qué necesita atención
 
+- **Lectura del boletín del TFCA** · Falla (lo toma el relevo de Claude). Hoy quedó en «fallo». Desde 22/12 a las 13:20.
 - **Rutinas de Claude (suscripción)** · Atención (lo toma el relevo de Claude). 1 de 26 rutinas fallaron o no corrieron en su último turno («Box · aviso de renovación de la conexión con Claude»). Desde 14/12 a las 19:51.
-- **Lectura del boletín del TFCA** · Atención. Hoy todavía no toca; su última lectura fue hoy («fallo»). Desde 22/12 a las 00:41.
 
 ## Decisiones que esperan a Emi
 
@@ -27,7 +27,7 @@ Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cóm
 | INDEP | Correo diario de INDEP | En orden | El correo de la entrega del martes 15/12 consta como enviado y verificado. |
 | INDEP | Integración de tareas programadas (INDEP) | En orden | Su última corrida terminó bien. |
 | INDEP | Lectura del boletín de la Junta (INDEP) | En orden | Leyó hoy («sin_novedades»). |
-| INDEP | Lectura del boletín del TFCA | Atención | Hoy todavía no toca; su última lectura fue hoy («fallo»). |
+| INDEP | Lectura del boletín del TFCA | Falla | Hoy quedó en «fallo». |
 | INDEP | Pre-cotejo de boletines | En orden | Su última corrida terminó bien. |
 | INDEP | Reporte de expedientes INDEP | En orden | Regenerado hoy. |
 | INDEP | Seguimiento INDEP por API | En orden | Su turno de hoy corrió bien. |
