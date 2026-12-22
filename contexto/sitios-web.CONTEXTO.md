@@ -41,8 +41,8 @@ https://github.com/lianfixx/vicente-diablo · último cambio: 21 dic 2026
 
 Sitio de Vicente Diablo, músico de Puerto Escondido. Sirve para dejarle una propina, conocer su música y contratarlo.
 
-Último registro: 22 dic 2026 · Correcciones de la revisión independiente y pagos de prueba completos · Agente: Claude Code
-Pendiente: repetir los pagos de prueba con esta versión y publicar. Emi: activar la cuenta de Stripe. Vicente: contestar el cuestionario. Contador: tratamiento fiscal de propinas y anticipos.
+Último registro: 22 dic 2026 · Sitio nuevo en producción, con los cobros reales apagados · Agente: Claude Code
+Pendiente: Emi: activar la cuenta de Stripe (datos, banco y términos) y encender los cobros en el panel; llave `CLOUDFLARE_API_TOKEN` en GitHub para publicar solo. Vicente: contestar el cuestionario. Contador: tratamiento fiscal. Falta probar en un iPhone real y que un hablante nativo lea neerlandés y francés.
 
 ## Skills instaladas en Claude
 

@@ -4,9 +4,9 @@ cerebro: "Sitios web"
 visibilidad: "público"
 ultimo_cambio: 2026-12-21
 skills: 0
-commits_8_semanas: 42
+commits_8_semanas: 43
 ultimo_agente: "Claude Code"
-pendiente: "repetir los pagos de prueba con esta versión y publicar. Emi: activar la cuenta de Stripe. Vicente: contestar el cuestionario. Contador: tratamiento fiscal de propinas y anticipos."
+pendiente: "Emi: activar la cuenta de Stripe (datos, banco y términos) y encender los cobros en el panel; llave `CLOUDFLARE_API_TOKEN` en GitHub para publicar solo. Vicente: contestar el cuestionario. Contador: tratamiento fiscal. Falta probar en un iPhone real y que un hablante nativo lea neerlandés y francés."
 github: "https://github.com/lianfixx/vicente-diablo"
 tags:
   - "repo"
@@ -24,12 +24,12 @@ Sitio de Vicente Diablo, músico de Puerto Escondido. Sirve para dejarle una pro
 
 ## Últimos registros
 
+- 22 dic 2026 · Sitio nuevo en producción, con los cobros reales apagados · Agente: Claude Code
 - 22 dic 2026 · Correcciones de la revisión independiente y pagos de prueba completos · Agente: Claude Code
 - 22 dic 2026 · Rediseño: donar primero, cotizaciones con enlace y panel propio · Agente: Claude Code
 - 21 dic 2026 · Los cobros pasan a la cuenta de Stripe de Emi · Agente: Claude Code
 - 1 dic 2026 · Vista previa del sitio nuevo en Cloudflare · Agente: Claude Code (claude-opus-5-5)
-- 1 dic 2026 · Sitio nuevo desde cero con reservas, propinas, Stripe Connect, Tax e Invoicing · Agente: Claude Code (claude-opus-5-5)
 
 ## Pendiente más reciente
 
-repetir los pagos de prueba con esta versión y publicar. Emi: activar la cuenta de Stripe. Vicente: contestar el cuestionario. Contador: tratamiento fiscal de propinas y anticipos.
+Emi: activar la cuenta de Stripe (datos, banco y términos) y encender los cobros en el panel; llave `CLOUDFLARE_API_TOKEN` en GitHub para publicar solo. Vicente: contestar el cuestionario. Contador: tratamiento fiscal. Falta probar en un iPhone real y que un hablante nativo lea neerlandés y francés.
