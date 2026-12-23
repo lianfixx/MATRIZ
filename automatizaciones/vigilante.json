@@ -1,11 +1,11 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-22T18:46:32-0600",
+ "revisado": "2026-12-22T23:56:39-0600",
  "resumen": {
-  "ok": 25,
+  "ok": 26,
   "pendiente": 1,
   "atencion": 1,
-  "falla": 1
+  "falla": 0
  },
  "chequeos": [
   {
@@ -129,10 +129,10 @@
    "id": "tfca-estado",
    "area": "INDEP",
    "nombre": "Lectura del boletín del TFCA",
-   "estado": "falla",
-   "detalle": "Hoy quedó en «fallo».",
-   "quien": "relevo",
-   "desde": "2026-12-22T13:20"
+   "estado": "ok",
+   "detalle": "Leyó hoy («sin_boletin»).",
+   "quien": "",
+   "desde": "2026-12-22T23:56"
   },
   {
    "id": "indep-tablas",
@@ -271,10 +271,9 @@
  "aviso": {
   "numero": 11,
   "ids": [
-   "rutinas",
-   "tfca-estado"
+   "rutinas"
   ],
-  "huella": "df8741daf283db61"
+  "huella": "d4f2b251d909d30c"
  },
  "decisiones": [
   {
