@@ -58,11 +58,11 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Acción Tlalnepantla | 1 | 4 | 8 | 2 | 0 | 0 |
 | Contenido y video | 8 | 5 | 12 | 0 | 0 | 0 |
 | Estudio | 2 | 0 | 0 | 28 | 0 | 0 |
-| Productos | 2 | 15 | 46 | 1 | 0 | 0 |
+| Productos | 2 | 16 | 46 | 0 | 0 | 0 |
 | Herramientas | 6 | 3 | 4 | 1 | 0 | 0 |
 | Sitios web | 3 | 7 | 0 | 2 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 869, Emi 283, GitHub Actions 87, ChatGPT · Codex 36.
+Quién trabajó en los últimos 60 días (commits): Claude 869, Emi 283, GitHub Actions 88, ChatGPT · Codex 36.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -225,7 +225,7 @@ Productos propios de Emi: PANEL FIRMA (gestión jurídica) y Mes (finanzas perso
 
 ### Repositorios
 
-- **PANEL-FIRMA-** (privado) · https://github.com/lianfixx/PANEL-FIRMA- · último cambio 22 dic 2026
+- **PANEL-FIRMA-** (privado) · https://github.com/lianfixx/PANEL-FIRMA- · último cambio 23 dic 2026
 - **mes.** (público) · https://github.com/lianfixx/mes. · último cambio 25 nov 2026
   - Alfa de una aplicación de Sistemas Digitales. Mes es un nombre provisional. Interfaz original en blanco, negro y grises para próximos pagos, gastos cotidianos y metas. Código universal Expo / React Native / TypeScript, sin llamadas a modelos ni dependencia funcional de ChatGPT.
   - Último: 25 nov 2026 · Control automático entre IA (registro y secretos) · claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)
