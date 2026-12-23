@@ -53,7 +53,7 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 
 | Cerebro | Repos | Commits esta semana | Semana pasada | Días sin movimiento | Pendientes | Vencidos |
 |---|---|---|---|---|---|---|
-| Castorena | 5 | 28 | 65 | -1 | 0 | 0 |
+| Castorena | 5 | 29 | 65 | -1 | 0 | 0 |
 | MILLA ABOGADOS | 5 | 0 | 0 | 48 | 0 | 0 |
 | Acción Tlalnepantla | 1 | 4 | 8 | 1 | 0 | 0 |
 | Contenido y video | 8 | 4 | 12 | 0 | 0 | 0 |
@@ -62,7 +62,7 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Herramientas | 6 | 3 | 4 | 0 | 0 | 0 |
 | Sitios web | 3 | 7 | 0 | 1 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 866, Emi 284, GitHub Actions 86, ChatGPT · Codex 39.
+Quién trabajó en los últimos 60 días (commits): Claude 867, Emi 284, GitHub Actions 86, ChatGPT · Codex 39.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -87,7 +87,7 @@ Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP,
 
 ### Repositorios
 
-- **Cerebro-Castorena-** (público) · https://github.com/lianfixx/Cerebro-Castorena- · último cambio 22 dic 2026 · skills: matriz-castorena
+- **Cerebro-Castorena-** (público) · https://github.com/lianfixx/Cerebro-Castorena- · último cambio 23 dic 2026 · skills: matriz-castorena
 - **INDEP** (privado) · https://github.com/lianfixx/INDEP · último cambio 23 dic 2026
 - **Escritos-juridicos-CASTORENA** (público) · https://github.com/lianfixx/Escritos-juridicos-CASTORENA · último cambio 4 nov 2026 · skills: escritos-juridicos-castorena
 - **dof-juridico-monitor** (público) · https://github.com/lianfixx/dof-juridico-monitor · último cambio 22 dic 2026 · skills: dof-castorena
