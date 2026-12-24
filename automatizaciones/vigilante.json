@@ -1,6 +1,6 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-23T18:46:31-0600",
+ "revisado": "2026-12-23T21:20:47-0600",
  "resumen": {
   "ok": 26,
   "pendiente": 1,
@@ -22,7 +22,7 @@
    "area": "DOF",
    "nombre": "Lector del DOF por API",
    "estado": "ok",
-   "detalle": "Su turno del lunes 21/12 corrió bien.",
+   "detalle": "Su turno de hoy corrió bien.",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
