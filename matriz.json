@@ -866,7 +866,7 @@
           "url": "https://github.com/lianfixx/REDES",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-12-23",
+          "ultimo_cambio": "2026-12-24",
           "resumen": "La capa de decisión por encima de las skills de cada red (X, LinkedIn, TikTok, Instagram) y de video (Vox Studio, Pizarra Studio, Editor Studio, MILLA Video Studio, Historias Studio). Registra las ideas, decide en qué red y formato sale cada una, arma el calendario de todas…",
           "skills": [
             {
@@ -944,10 +944,10 @@
               6,
               5,
               10,
-              3
+              4
             ],
             "actores_60d": {
-              "GitHub Actions": 53,
+              "GitHub Actions": 54,
               "Claude": 52,
               "Emi": 1
             }
@@ -2428,11 +2428,11 @@
           7,
           8,
           12,
-          5
+          6
         ],
-        "esta_semana": 5,
+        "esta_semana": 6,
         "semana_pasada": 12,
-        "dias_sin_movimiento": 1,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 6,
@@ -2533,12 +2533,12 @@
       92,
       139,
       135,
-      81
+      82
     ],
     "actores_60d": {
       "Claude": 880,
       "Emi": 283,
-      "GitHub Actions": 89,
+      "GitHub Actions": 90,
       "ChatGPT · Codex": 36
     },
     "vencimientos": [
@@ -2785,7 +2785,7 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-24T13:07:54-0600",
+    "revisado": "2026-12-24T13:17:06-0600",
     "resumen": {
       "ok": 26,
       "pendiente": 1,
@@ -2888,7 +2888,7 @@
         "area": "INDEP",
         "nombre": "Lectura del boletín del TFCA",
         "estado": "ok",
-        "detalle": "Hoy todavía no toca; su última lectura fue hoy («sin_boletin»).",
+        "detalle": "Leyó hoy («sin_boletin»).",
         "quien": ""
       },
       {
