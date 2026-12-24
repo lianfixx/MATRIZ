@@ -1,6 +1,6 @@
 ---
 tipo: "matriz"
-actualizada: 2026-12-23
+actualizada: 2026-12-24
 tags:
   - "matriz"
 generado: "tools/generar.py · no editar a mano: se reescribe cada día"
@@ -8,7 +8,7 @@ generado: "tools/generar.py · no editar a mano: se reescribe cada día"
 
 # Matriz General
 
-32 repositorios en 8 cerebros · actualizada el 23 dic 2026.
+32 repositorios en 8 cerebros · actualizada el 24 dic 2026.
 
 Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel: https://matriz.milla-abogados.workers.dev
 
@@ -16,14 +16,14 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 
 | Cerebro | Repos | Esta semana | Sin movimiento | Pendientes | Qué es |
 |---|---|---|---|---|---|
-| [[Castorena]] | 5 | 40 commits | -1 días | 0 | Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP, escritos y monitor del DOF. |
-| [[MILLA ABOGADOS]] | 5 | 0 commits | 49 días | 0 | El despacho de Emi: sitio, asesorías, monitoreo de expedientes, captación e Impulso Libre. |
-| [[Acción Tlalnepantla]] | 1 | 4 commits | 2 días | 0 | Acción Política Juvenil Tlalnepantla (PAN): sitio, formatos, eventos y materiales. |
-| [[Contenido y video]] | 8 | 5 commits | 0 días | 0 | Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio, X, Instagram, TikTok, LinkedIn, la matriz de redes (REDES) e historias de Instagram. |
-| [[Estudio]] | 2 | 0 commits | 28 días | 0 | Maestría en Alta Dirección y pizarras de estudio. |
-| [[Productos]] | 2 | 16 commits | 0 días | 0 | Productos propios de Emi: PANEL FIRMA (gestión jurídica) y Mes (finanzas personales). |
-| [[Herramientas]] | 6 | 4 commits | 0 días | 0 | Piezas que sirven a todos los cerebros: estilo de Emi, selector de modelo, entorno de Cloudflare, computadora virtual (Simular Box), ingeniería inversa y biblioteca de templates web de Imperio (PRIVADO-IMPERIO). |
-| [[Sitios web]] | 3 | 7 commits | 2 días | 0 | Sitios web de Emi ya publicados que se recuperan y mantienen: su página personal (emilianomilla.site), Sistemas Digitales y Vicente Diablo (música en vivo). |
+| [[Castorena]] | 5 | 40 commits | 0 días | 0 | Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP, escritos y monitor del DOF. |
+| [[MILLA ABOGADOS]] | 5 | 0 commits | 50 días | 0 | El despacho de Emi: sitio, asesorías, monitoreo de expedientes, captación e Impulso Libre. |
+| [[Acción Tlalnepantla]] | 1 | 4 commits | 3 días | 0 | Acción Política Juvenil Tlalnepantla (PAN): sitio, formatos, eventos y materiales. |
+| [[Contenido y video]] | 8 | 5 commits | 1 días | 0 | Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio, X, Instagram, TikTok, LinkedIn, la matriz de redes (REDES) e historias de Instagram. |
+| [[Estudio]] | 2 | 0 commits | 29 días | 0 | Maestría en Alta Dirección y pizarras de estudio. |
+| [[Productos]] | 2 | 16 commits | 1 días | 0 | Productos propios de Emi: PANEL FIRMA (gestión jurídica) y Mes (finanzas personales). |
+| [[Herramientas]] | 6 | 4 commits | 1 días | 0 | Piezas que sirven a todos los cerebros: estilo de Emi, selector de modelo, entorno de Cloudflare, computadora virtual (Simular Box), ingeniería inversa y biblioteca de templates web de Imperio (PRIVADO-IMPERIO). |
+| [[Sitios web]] | 3 | 7 commits | 3 días | 0 | Sitios web de Emi ya publicados que se recuperan y mantienen: su página personal (emilianomilla.site), Sistemas Digitales y Vicente Diablo (música en vivo). |
 
 ## Lo último que se hizo
 
@@ -46,11 +46,11 @@ La revisión semanal los asigna a su cerebro; si alguno es dudoso, le pregunta a
 
 ## Vencimientos
 
-- Renovación de la conexión Claude–box · 7 ene 2027 (en 15 días)
-- Token de GitHub «MATRIZ lectura» · 9 feb 2027 (en 48 días)
-- Token de GitHub «MATRIZ escritura» (edición desde el panel) · 12 nov 2027 (en 324 días)
-- Llave de GitHub «Matriz administración (Claude)» · 12 nov 2027 (en 324 días)
-- Llave de Cloudflare «Matriz administración (Claude)» · 12 nov 2027 (en 324 días)
+- Renovación de la conexión Claude–box · 7 ene 2027 (en 14 días)
+- Token de GitHub «MATRIZ lectura» · 9 feb 2027 (en 47 días)
+- Token de GitHub «MATRIZ escritura» (edición desde el panel) · 12 nov 2027 (en 323 días)
+- Llave de GitHub «Matriz administración (Claude)» · 12 nov 2027 (en 323 días)
+- Llave de Cloudflare «Matriz administración (Claude)» · 12 nov 2027 (en 323 días)
 
 ## Automatizaciones y skills
 
