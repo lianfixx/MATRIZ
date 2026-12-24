@@ -182,7 +182,7 @@
           "url": "https://github.com/lianfixx/dof-trabajo",
           "visibilidad": "privado",
           "leido": true,
-          "ultimo_cambio": "2026-12-23",
+          "ultimo_cambio": "2026-12-24",
           "resumen": "",
           "skills": [],
           "protocolo": "",
@@ -206,11 +206,11 @@
               4,
               7,
               7,
-              6
+              7
             ],
             "actores_60d": {
-              "GitHub Actions": 21,
-              "Claude": 21
+              "Claude": 22,
+              "GitHub Actions": 21
             }
           }
         }
@@ -2371,9 +2371,9 @@
           68,
           127,
           65,
-          41
+          42
         ],
-        "esta_semana": 41,
+        "esta_semana": 42,
         "semana_pasada": 65,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2533,10 +2533,10 @@
       92,
       139,
       135,
-      77
+      78
     ],
     "actores_60d": {
-      "Claude": 876,
+      "Claude": 877,
       "Emi": 283,
       "GitHub Actions": 89,
       "ChatGPT · Codex": 36

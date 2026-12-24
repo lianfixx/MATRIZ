@@ -45,7 +45,7 @@ Skills: `dof-castorena`
 
 ### dof-trabajo (privado)
 
-https://github.com/lianfixx/dof-trabajo · último cambio: 23 dic 2026
+https://github.com/lianfixx/dof-trabajo · último cambio: 24 dic 2026
 
 Privado: pide acceso a Emi o usa un conector de GitHub con su sesión.
 
