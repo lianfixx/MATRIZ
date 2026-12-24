@@ -1374,7 +1374,7 @@
           "url": "https://github.com/lianfixx/PANEL-FIRMA-",
           "visibilidad": "privado",
           "leido": true,
-          "ultimo_cambio": "2026-12-23",
+          "ultimo_cambio": "2026-12-24",
           "resumen": "",
           "skills": [],
           "protocolo": "",
@@ -1398,10 +1398,10 @@
               5,
               2,
               46,
-              16
+              17
             ],
             "actores_60d": {
-              "GitHub Actions": 10,
+              "GitHub Actions": 11,
               "Claude": 64
             }
           }
@@ -2466,11 +2466,11 @@
           5,
           2,
           46,
-          16
+          17
         ],
-        "esta_semana": 16,
+        "esta_semana": 17,
         "semana_pasada": 46,
-        "dias_sin_movimiento": 1,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2533,12 +2533,12 @@
       92,
       139,
       135,
-      82
+      83
     ],
     "actores_60d": {
       "Claude": 880,
       "Emi": 283,
-      "GitHub Actions": 90,
+      "GitHub Actions": 91,
       "ChatGPT · Codex": 36
     },
     "vencimientos": [
@@ -2785,7 +2785,7 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-24T13:17:06-0600",
+    "revisado": "2026-12-24T13:33:42-0600",
     "resumen": {
       "ok": 26,
       "pendiente": 1,
@@ -2972,7 +2972,7 @@
         "area": "Paneles",
         "nombre": "Panel de la firma (carga de datos)",
         "estado": "ok",
-        "detalle": "Datos cargados ayer.",
+        "detalle": "Datos cargados hoy.",
         "quien": ""
       },
       {
