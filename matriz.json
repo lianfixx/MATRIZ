@@ -81,10 +81,10 @@
               45,
               92,
               46,
-              32
+              33
             ],
             "actores_60d": {
-              "Claude": 280,
+              "Claude": 281,
               "Emi": 174,
               "ChatGPT · Codex": 30
             }
@@ -2371,9 +2371,9 @@
           68,
           127,
           65,
-          44
+          45
         ],
-        "esta_semana": 44,
+        "esta_semana": 45,
         "semana_pasada": 65,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2533,10 +2533,10 @@
       92,
       139,
       135,
-      80
+      81
     ],
     "actores_60d": {
-      "Claude": 879,
+      "Claude": 880,
       "Emi": 283,
       "GitHub Actions": 89,
       "ChatGPT · Codex": 36
@@ -2785,7 +2785,7 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-24T12:50:55-0600",
+    "revisado": "2026-12-24T13:07:54-0600",
     "resumen": {
       "ok": 26,
       "pendiente": 1,
@@ -2909,7 +2909,7 @@
         "area": "INDEP",
         "nombre": "Reporte de expedientes INDEP",
         "estado": "ok",
-        "detalle": "Hoy todavía no toca; se regeneró ayer.",
+        "detalle": "Regenerado hoy.",
         "quien": ""
       },
       {
