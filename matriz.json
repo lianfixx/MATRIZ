@@ -490,11 +490,17 @@
           "url": "https://github.com/lianfixx/ACCION-TLALNEPANTLA-",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-12-21",
-          "resumen": "Sitio público y administración editorial. Portada, agenda, publicaciones, imágenes, opiniones moderadas y seguimiento de solicitudes. Código React/Vinext con Worker, Cloudflare D1 y R2 a través de Sites.",
+          "ultimo_cambio": "2026-12-24",
+          "resumen": "Sitio público y administración editorial. Portada, agenda, publicaciones, imágenes, opiniones moderadas y seguimiento de solicitudes. Código React/Vinext con Worker, D1 y R2 en la cuenta de Cloudflare de Emi.",
           "skills": [],
           "protocolo": "1.1.0",
           "registro": [
+            {
+              "fecha": "2026-12-24",
+              "titulo": "El código de La ruta y del panel, y guía de entrega",
+              "agente": "Claude (claude-opus-5-6)",
+              "pendiente": "los documentos originales de La ruta no se suben porque este repositorio es público. Emi decide si lo vuelve privado o si les da un lugar aparte. No se publicó nada nuevo en los sitios."
+            },
             {
               "fecha": "2026-12-21",
               "titulo": "Revisión diaria y La ruta sin fechas repetidas",
@@ -536,12 +542,6 @@
               "titulo": "el aviso de pausa dice a dónde pasa la convocatoria",
               "agente": "Claude (claude-fable-5-2)",
               "pendiente": "el aviso conserva «Las postulaciones recibidas se conservan». Pasar esas postulaciones a otra persona moral es una transferencia de datos personales y necesita decisión de Emi antes de hacerse."
-            },
-            {
-              "fecha": "2026-12-16",
-              "titulo": "aviso de pausa publicado y «Un día en el Cabildo» reprogramado",
-              "agente": "Claude (claude-fable-5-2)",
-              "pendiente": ""
             }
           ],
           "actividad": {
@@ -563,10 +563,10 @@
               2,
               0,
               8,
-              4
+              5
             ],
             "actores_60d": {
-              "Claude": 53,
+              "Claude": 54,
               "ChatGPT · Codex": 1,
               "Emi": 1
             }
@@ -2409,14 +2409,14 @@
           2,
           0,
           8,
-          4
+          5
         ],
-        "esta_semana": 4,
+        "esta_semana": 5,
         "semana_pasada": 8,
-        "dias_sin_movimiento": 3,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
-        "pendientes_de_repos": 0,
+        "pendientes_de_repos": 1,
         "tareas_falladas": 0
       },
       "contenido-y-video": {
@@ -2533,10 +2533,10 @@
       92,
       139,
       135,
-      86
+      87
     ],
     "actores_60d": {
-      "Claude": 883,
+      "Claude": 884,
       "Emi": 283,
       "GitHub Actions": 91,
       "ChatGPT · Codex": 36

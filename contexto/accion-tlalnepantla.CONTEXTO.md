@@ -21,11 +21,12 @@ Soy Emi (Yohualli Emiliano García Milla). Este es el cerebro «Acción Tlalnepa
 
 ### ACCION-TLALNEPANTLA- (público)
 
-https://github.com/lianfixx/ACCION-TLALNEPANTLA- · último cambio: 21 dic 2026
+https://github.com/lianfixx/ACCION-TLALNEPANTLA- · último cambio: 24 dic 2026
 
-Sitio público y administración editorial. Portada, agenda, publicaciones, imágenes, opiniones moderadas y seguimiento de solicitudes. Código React/Vinext con Worker, Cloudflare D1 y R2 a través de Sites.
+Sitio público y administración editorial. Portada, agenda, publicaciones, imágenes, opiniones moderadas y seguimiento de solicitudes. Código React/Vinext con Worker, D1 y R2 en la cuenta de Cloudflare de Emi.
 
-Último registro: 21 dic 2026 · Revisión diaria y La ruta sin fechas repetidas · Agente: Claude (claude-opus-5-6)
+Último registro: 24 dic 2026 · El código de La ruta y del panel, y guía de entrega · Agente: Claude (claude-opus-5-6)
+Pendiente: los documentos originales de La ruta no se suben porque este repositorio es público. Emi decide si lo vuelve privado o si les da un lugar aparte. No se publicó nada nuevo en los sitios.
 
 ## Skills instaladas en Claude
 

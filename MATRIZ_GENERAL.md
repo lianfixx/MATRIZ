@@ -55,14 +55,14 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 |---|---|---|---|---|---|---|
 | Castorena | 5 | 47 | 65 | 0 | 0 | 0 |
 | MILLA ABOGADOS | 5 | 0 | 0 | 50 | 0 | 0 |
-| Acción Tlalnepantla | 1 | 4 | 8 | 3 | 0 | 0 |
+| Acción Tlalnepantla | 1 | 5 | 8 | 0 | 0 | 0 |
 | Contenido y video | 8 | 6 | 12 | 0 | 0 | 0 |
 | Estudio | 2 | 0 | 0 | 29 | 0 | 0 |
 | Productos | 2 | 17 | 46 | 0 | 0 | 0 |
 | Herramientas | 6 | 5 | 4 | 0 | 0 | 0 |
 | Sitios web | 3 | 7 | 0 | 3 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 883, Emi 283, GitHub Actions 91, ChatGPT · Codex 36.
+Quién trabajó en los últimos 60 días (commits): Claude 884, Emi 283, GitHub Actions 91, ChatGPT · Codex 36.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -143,9 +143,10 @@ Acción Política Juvenil Tlalnepantla (PAN): sitio, formatos, eventos y materia
 
 ### Repositorios
 
-- **ACCION-TLALNEPANTLA-** (público) · https://github.com/lianfixx/ACCION-TLALNEPANTLA- · último cambio 21 dic 2026
-  - Sitio público y administración editorial. Portada, agenda, publicaciones, imágenes, opiniones moderadas y seguimiento de solicitudes. Código React/Vinext con Worker, Cloudflare D1 y R2 a través de Sites.
-  - Último: 21 dic 2026 · Revisión diaria y La ruta sin fechas repetidas · Claude (claude-opus-5-6)
+- **ACCION-TLALNEPANTLA-** (público) · https://github.com/lianfixx/ACCION-TLALNEPANTLA- · último cambio 24 dic 2026
+  - Sitio público y administración editorial. Portada, agenda, publicaciones, imágenes, opiniones moderadas y seguimiento de solicitudes. Código React/Vinext con Worker, D1 y R2 en la cuenta de Cloudflare de Emi.
+  - Último: 24 dic 2026 · El código de La ruta y del panel, y guía de entrega · Claude (claude-opus-5-6)
+  - Pendiente: los documentos originales de La ruta no se suben porque este repositorio es público. Emi decide si lo vuelve privado o si les da un lugar aparte. No se publicó nada nuevo en los sitios.
 
 ### Skills instaladas en Claude
 

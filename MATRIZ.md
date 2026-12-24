@@ -18,7 +18,7 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 |---|---|---|---|---|---|
 | [[Castorena]] | 5 | 47 commits | 0 días | 0 | Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP, escritos y monitor del DOF. |
 | [[MILLA ABOGADOS]] | 5 | 0 commits | 50 días | 0 | El despacho de Emi: sitio, asesorías, monitoreo de expedientes, captación e Impulso Libre. |
-| [[Acción Tlalnepantla]] | 1 | 4 commits | 3 días | 0 | Acción Política Juvenil Tlalnepantla (PAN): sitio, formatos, eventos y materiales. |
+| [[Acción Tlalnepantla]] | 1 | 5 commits | 0 días | 0 | Acción Política Juvenil Tlalnepantla (PAN): sitio, formatos, eventos y materiales. |
 | [[Contenido y video]] | 8 | 6 commits | 0 días | 0 | Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio, X, Instagram, TikTok, LinkedIn, la matriz de redes (REDES) e historias de Instagram. |
 | [[Estudio]] | 2 | 0 commits | 29 días | 0 | Maestría en Alta Dirección y pizarras de estudio. |
 | [[Productos]] | 2 | 17 commits | 0 días | 0 | Productos propios de Emi: PANEL FIRMA (gestión jurídica) y Mes (finanzas personales). |
@@ -27,12 +27,12 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 
 ## Lo último que se hizo
 
+- 24 dic 2026 · **ACCION-TLALNEPANTLA-** · El código de La ruta y del panel, y guía de entrega · Agente: Claude (claude-opus-5-6)
 - 22 dic 2026 · **vicente-diablo** · Sitio nuevo en producción, con los cobros reales apagados · Agente: Claude Code
 - 22 dic 2026 · **vicente-diablo** · Correcciones de la revisión independiente y pagos de prueba completos · Agente: Claude Code
 - 22 dic 2026 · **vicente-diablo** · Rediseño: donar primero, cotizaciones con enlace y panel propio · Agente: Claude Code
 - 21 dic 2026 · **ACCION-TLALNEPANTLA-** · Revisión diaria y La ruta sin fechas repetidas · Agente: Claude (claude-opus-5-6)
 - 21 dic 2026 · **ACCION-TLALNEPANTLA-** · Panel privado solo con lo de APJ · Agente: Claude (claude-opus-5-6)
-- 21 dic 2026 · **ACCION-TLALNEPANTLA-** · La ruta reactivada y estado al día · Agente: Claude (claude-opus-5-6)
 - 21 dic 2026 · **X** · Algoritmo de X por la API: el commit de X ya está en un pull request abierto · Agente: GitHub Actions (workflow «algoritmo-api.yml», corrida [teléfono]), sin modelo
 - 20 dic 2026 · **HISTORIAS-** · Revisión semanal del nicho (22 de noviembre al 20 de diciembre) · Agente: Claude Code (sesión en la nube, tarea programada)
 - 15 dic 2026 · **X** · Algoritmo de X por la API: X cambió y falta la llave de la API; le toca a la suscripción · Agente: GitHub Actions (workflow «algoritmo-api.yml», corrida [teléfono]), sin modelo
