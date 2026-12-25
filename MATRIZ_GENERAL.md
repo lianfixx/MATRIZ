@@ -60,9 +60,9 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Estudio | 2 | 0 | 0 | 29 | 0 | 0 |
 | Productos | 2 | 17 | 46 | 0 | 0 | 0 |
 | Herramientas | 6 | 5 | 4 | 0 | 0 | 0 |
-| Sitios web | 3 | 7 | 0 | 3 | 0 | 0 |
+| Sitios web | 3 | 14 | 0 | 0 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 884, Emi 283, GitHub Actions 91, ChatGPT · Codex 36.
+Quién trabajó en los últimos 60 días (commits): Claude 891, Emi 283, GitHub Actions 91, ChatGPT · Codex 36.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -278,10 +278,10 @@ Sitios web de Emi ya publicados que se recuperan y mantienen: su página persona
 - **sistemas-digitales** (público) · https://github.com/lianfixx/sistemas-digitales · último cambio 25 nov 2026
   - Sitio público: https://emiliano-milla.emilianomilla.chatgpt.site
   - Último: 25 nov 2026 · Control automático entre IA (registro y secretos) · claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)
-- **vicente-diablo** (público) · https://github.com/lianfixx/vicente-diablo · último cambio 21 dic 2026
+- **vicente-diablo** (público) · https://github.com/lianfixx/vicente-diablo · último cambio 24 dic 2026
   - Sitio de Vicente Diablo, músico de Puerto Escondido. Sirve para dejarle una propina, conocer su música y contratarlo.
-  - Último: 22 dic 2026 · Sitio nuevo en producción, con los cobros reales apagados · Claude Code
-  - Pendiente: Emi: activar la cuenta de Stripe (datos, banco y términos) y encender los cobros en el panel; llave `CLOUDFLARE_API_TOKEN` en GitHub para publicar solo. Vicente: contestar el cuestionario. Contador: tratamiento fiscal. Falta probar en un iPhone real y que un hablante nativo lea neerlandés y francés.
+  - Último: 24 dic 2026 · Marcas, empresas y festivales, y arreglos de accesibilidad · Claude Code
+  - Pendiente: publicar. Vicente: confirmar su historia, si da CFDI, qué lleva y qué necesita en el escenario, y el permiso y crédito de sus fotos.
 
 ### Skills instaladas en Claude
 
