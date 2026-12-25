@@ -1547,6 +1547,12 @@
           "registro": [
             {
               "fecha": "2026-12-25",
+              "titulo": "Bitácora: npm de Workers Builds y nombre del Worker conectado",
+              "agente": "Claude Code (sesión en la nube)",
+              "pendiente": "Emi conecta los dos Workers con GitHub o recarga el Box; después Claude publica y comprueba."
+            },
+            {
+              "fecha": "2026-12-25",
               "titulo": "Bitácora: migración 0007 aplicada, conexión con GitHub pendiente de Emi y versión de wrangler",
               "agente": "Claude Code (sesión en la nube)",
               "pendiente": "Emi conecta los dos Workers con GitHub o recarga el Box; después Claude publica y comprueba."
@@ -1601,10 +1607,10 @@
               2,
               2,
               0,
-              9
+              10
             ],
             "actores_60d": {
-              "Claude": 33,
+              "Claude": 34,
               "GitHub Actions": 1,
               "Emi": 3
             }
@@ -2372,6 +2378,11 @@
   },
   "por_clasificar": [
     {
+      "nombre": "tortas-la-victoria",
+      "visibilidad": "público",
+      "creado": "2026-12-25"
+    },
+    {
       "nombre": "1 repositorio privado (nombre reservado)",
       "visibilidad": "privado",
       "creado": ""
@@ -2503,9 +2514,9 @@
           2,
           2,
           4,
-          9
+          10
         ],
-        "esta_semana": 9,
+        "esta_semana": 10,
         "semana_pasada": 4,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2551,10 +2562,10 @@
       92,
       139,
       135,
-      116
+      117
     ],
     "actores_60d": {
-      "Claude": 911,
+      "Claude": 912,
       "Emi": 261,
       "GitHub Actions": 93,
       "ChatGPT · Codex": 36

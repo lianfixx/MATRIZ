@@ -22,14 +22,14 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 | [[Contenido y video]] | 8 | 7 commits | 0 días | 0 | Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio, X, Instagram, TikTok, LinkedIn, la matriz de redes (REDES) e historias de Instagram. |
 | [[Estudio]] | 2 | 0 commits | 30 días | 0 | Maestría en Alta Dirección y pizarras de estudio. |
 | [[Productos]] | 2 | 18 commits | 0 días | 0 | Productos propios de Emi: PANEL FIRMA (gestión jurídica) y Mes (finanzas personales). |
-| [[Herramientas]] | 6 | 9 commits | 0 días | 0 | Piezas que sirven a todos los cerebros: estilo de Emi, selector de modelo, entorno de Cloudflare, computadora virtual (Simular Box), ingeniería inversa y biblioteca de templates web de Imperio (PRIVADO-IMPERIO). |
+| [[Herramientas]] | 6 | 10 commits | 0 días | 0 | Piezas que sirven a todos los cerebros: estilo de Emi, selector de modelo, entorno de Cloudflare, computadora virtual (Simular Box), ingeniería inversa y biblioteca de templates web de Imperio (PRIVADO-IMPERIO). |
 | [[Sitios web]] | 3 | 24 commits | 0 días | 0 | Sitios web de Emi ya publicados que se recuperan y mantienen: su página personal (emilianomilla.site), Sistemas Digitales y Vicente Diablo (música en vivo). |
 
 ## Lo último que se hizo
 
+- 25 dic 2026 · **cloudfare** · Bitácora: npm de Workers Builds y nombre del Worker conectado · Agente: Claude Code (sesión en la nube)
 - 25 dic 2026 · **cloudfare** · Bitácora: migración 0007 aplicada, conexión con GitHub pendiente de Emi y versión de wrangler · Agente: Claude Code (sesión en la nube)
 - 25 dic 2026 · **cloudfare** · Bitácora: Worker que no arrancaba, Workers Builds como vía sin Box y dos commits sin registrar · Agente: Claude Code (sesión en la nube)
-- 25 dic 2026 · **cloudfare** · Bitácora: sitio de MILLA sin publicar por el Box sin saldo, límite de la nube y control en rojo · Agente: Claude Code (sesión en la nube)
 - 25 dic 2026 · **vicente-diablo** · Auditoría de fondo y arreglos · Agente: Claude Code
 - 25 dic 2026 · **vicente-diablo** · Cuestionario corto · Agente: Claude Code
 - 24 dic 2026 · **ACCION-TLALNEPANTLA-** · El código de La ruta y del panel, y guía de entrega · Agente: Claude (claude-opus-5-6)
@@ -40,6 +40,7 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 
 ## Repositorios nuevos por clasificar
 
+- `tortas-la-victoria` · público · creado el 25 dic 2026
 - `1 repositorio privado (nombre reservado)` · privado
 
 La revisión semanal los asigna a su cerebro; si alguno es dudoso, le pregunta a Emi.

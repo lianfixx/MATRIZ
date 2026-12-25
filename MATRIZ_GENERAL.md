@@ -59,14 +59,14 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Contenido y video | 8 | 7 | 12 | 0 | 0 | 0 |
 | Estudio | 2 | 0 | 0 | 30 | 0 | 0 |
 | Productos | 2 | 18 | 46 | 0 | 0 | 0 |
-| Herramientas | 6 | 9 | 4 | 0 | 0 | 0 |
+| Herramientas | 6 | 10 | 4 | 0 | 0 | 0 |
 | Sitios web | 3 | 24 | 0 | 0 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 911, Emi 261, GitHub Actions 93, ChatGPT · Codex 36.
+Quién trabajó en los últimos 60 días (commits): Claude 912, Emi 261, GitHub Actions 93, ChatGPT · Codex 36.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
-Avisos: falló «Vigilante · relevo (anterior, reemplazada el 14/12)» (falló: corría sin alcanzar los repositorios y nunca dejó su latido); falló «Radar semanal de tendencias de video» (falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio; su turno de hoy es a las 21:23, después de esta revisión); repositorio nuevo sin cerebro: 1 repositorio privado (nombre reservado).
+Avisos: falló «Vigilante · relevo (anterior, reemplazada el 14/12)» (falló: corría sin alcanzar los repositorios y nunca dejó su latido); falló «Radar semanal de tendencias de video» (falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio; su turno de hoy es a las 21:23, después de esta revisión); repositorio nuevo sin cerebro: tortas-la-victoria; repositorio nuevo sin cerebro: 1 repositorio privado (nombre reservado).
 
 ## Guardián (seguridad y privacidad)
 
@@ -246,7 +246,7 @@ Piezas que sirven a todos los cerebros: estilo de Emi, selector de modelo, entor
 - **selector-modelos** (privado) · https://github.com/lianfixx/selector-modelos · último cambio 20 dic 2026
 - **cloudfare** (público) · https://github.com/lianfixx/cloudfare · último cambio 25 dic 2026
   - Entorno para que Claude Code, Codex y Muse trabajen con Cloudflare a través del CLI oficial cf. Solo la conexión, las reglas y el registro; no incluye proyectos.
-  - Último: 25 dic 2026 · Bitácora: migración 0007 aplicada, conexión con GitHub pendiente de Emi y versión de wrangler · Claude Code (sesión en la nube)
+  - Último: 25 dic 2026 · Bitácora: npm de Workers Builds y nombre del Worker conectado · Claude Code (sesión en la nube)
   - Pendiente: Emi conecta los dos Workers con GitHub o recarga el Box; después Claude publica y comprueba.
 - **box-simular** (privado) · https://github.com/lianfixx/box-simular · último cambio 11 nov 2026
 - **rea-ingenieria-inversa** (privado) · https://github.com/lianfixx/rea-ingenieria-inversa · último cambio 11 nov 2026
