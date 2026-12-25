@@ -37,8 +37,8 @@ https://github.com/lianfixx/cloudfare · último cambio: 25 dic 2026
 
 Entorno para que Claude Code, Codex y Muse trabajen con Cloudflare a través del CLI oficial cf. Solo la conexión, las reglas y el registro; no incluye proyectos.
 
-Último registro: 10 dic 2026 · Entorno Cloudflare por API: no_configurado · Agente: GitHub Actions (scripts/entorno_api.py)
-Pendiente: relevo de la suscripción
+Último registro: 25 dic 2026 · Bitácora: sitio de MILLA sin publicar por el Box sin saldo, límite de la nube y control en rojo · Agente: Claude Code (sesión en la nube)
+Pendiente: Emi recarga el Box o decide otra vía para publicar; después Claude publica el sitio de MILLA.
 
 ### box-simular (privado)
 

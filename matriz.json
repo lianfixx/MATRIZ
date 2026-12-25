@@ -1546,6 +1546,12 @@
           "protocolo": "1.1.0",
           "registro": [
             {
+              "fecha": "2026-12-25",
+              "titulo": "Bitácora: sitio de MILLA sin publicar por el Box sin saldo, límite de la nube y control en rojo",
+              "agente": "Claude Code (sesión en la nube)",
+              "pendiente": "Emi recarga el Box o decide otra vía para publicar; después Claude publica el sitio de MILLA."
+            },
+            {
               "fecha": "2026-12-10",
               "titulo": "Entorno Cloudflare por API: no_configurado",
               "agente": "GitHub Actions (scripts/entorno_api.py)",
@@ -1583,10 +1589,10 @@
               2,
               2,
               0,
-              6
+              7
             ],
             "actores_60d": {
-              "Claude": 30,
+              "Claude": 31,
               "GitHub Actions": 1,
               "Emi": 3
             }
@@ -2485,9 +2491,9 @@
           2,
           2,
           4,
-          6
+          7
         ],
-        "esta_semana": 6,
+        "esta_semana": 7,
         "semana_pasada": 4,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2533,10 +2539,10 @@
       92,
       139,
       135,
-      105
+      106
     ],
     "actores_60d": {
-      "Claude": 902,
+      "Claude": 903,
       "Emi": 271,
       "GitHub Actions": 91,
       "ChatGPT · Codex": 36

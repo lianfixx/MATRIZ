@@ -4,9 +4,9 @@ cerebro: "Herramientas"
 visibilidad: "público"
 ultimo_cambio: 2026-12-25
 skills: 0
-commits_8_semanas: 34
-ultimo_agente: "GitHub Actions (scripts/entorno_api.py)"
-pendiente: "relevo de la suscripción"
+commits_8_semanas: 35
+ultimo_agente: "Claude Code (sesión en la nube)"
+pendiente: "Emi recarga el Box o decide otra vía para publicar; después Claude publica el sitio de MILLA."
 github: "https://github.com/lianfixx/cloudfare"
 tags:
   - "repo"
@@ -24,10 +24,11 @@ Entorno para que Claude Code, Codex y Muse trabajen con Cloudflare a través del
 
 ## Últimos registros
 
+- 25 dic 2026 · Bitácora: sitio de MILLA sin publicar por el Box sin saldo, límite de la nube y control en rojo · Agente: Claude Code (sesión en la nube)
 - 10 dic 2026 · Entorno Cloudflare por API: no_configurado · Agente: GitHub Actions (scripts/entorno_api.py)
 - 10 dic 2026 · Vía API de la revisión semanal de Cloudflare · Agente: Claude Code (subagente, claude-opus-5-5)
 - 25 nov 2026 · Control automático entre IA (registro y secretos) · Agente: claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)
 
 ## Pendiente más reciente
 
-relevo de la suscripción
+Emi recarga el Box o decide otra vía para publicar; después Claude publica el sitio de MILLA.
