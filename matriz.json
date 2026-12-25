@@ -1907,9 +1907,15 @@
           "registro": [
             {
               "fecha": "2026-12-25",
+              "titulo": "Publicación de la auditoría",
+              "agente": "Claude Code",
+              "pendiente": "que Vicente conteste el cuestionario, y los pasos de README, «Qué falta para cobrar»."
+            },
+            {
+              "fecha": "2026-12-25",
               "titulo": "Auditoría de fondo y arreglos",
               "agente": "Claude Code",
-              "pendiente": "publicar. Falta el secreto `CLOUDFLARE_API_TOKEN` en GitHub, que solo puede poner Emi (README, «Publicar»). Al publicar, cambiar en el panel «La Haya» por «Den Haag». Antes de encender los cobros, decir en el sitio quién pone el sonido, con lo que Vicente conteste (README, «Qué falta para cobrar»)."
+              "pendiente": "antes de encender los cobros, decir en el sitio quién pone el sonido, con lo que Vicente conteste (README, «Qué falta para cobrar»)."
             },
             {
               "fecha": "2026-12-25",
@@ -1946,12 +1952,6 @@
               "titulo": "Sitio nuevo en producción, con los cobros reales apagados",
               "agente": "Claude Code",
               "pendiente": "Emi: activar la cuenta de Stripe (datos, banco y términos) y encender los cobros en el panel; llave `CLOUDFLARE_API_TOKEN` en GitHub para publicar solo. Vicente: contestar el cuestionario. Contador: tratamiento fiscal. Falta probar en un iPhone real y que un hablante nativo lea neerlandés y francés."
-            },
-            {
-              "fecha": "2026-12-22",
-              "titulo": "Correcciones de la revisión independiente y pagos de prueba completos",
-              "agente": "Claude Code",
-              "pendiente": "repetir los pagos de prueba con esta versión y publicar. Emi: activar la cuenta de Stripe. Vicente: contestar el cuestionario. Contador: tratamiento fiscal de propinas y anticipos."
             }
           ],
           "actividad": {
@@ -1973,10 +1973,10 @@
               8,
               0,
               0,
-              24
+              25
             ],
             "actores_60d": {
-              "Claude": 34,
+              "Claude": 35,
               "Emi": 27
             }
           }
@@ -2528,9 +2528,9 @@
           8,
           0,
           0,
-          24
+          25
         ],
-        "esta_semana": 24,
+        "esta_semana": 25,
         "semana_pasada": 0,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2557,10 +2557,10 @@
       92,
       139,
       135,
-      117
+      118
     ],
     "actores_60d": {
-      "Claude": 912,
+      "Claude": 913,
       "Emi": 261,
       "GitHub Actions": 93,
       "ChatGPT · Codex": 36

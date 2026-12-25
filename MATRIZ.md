@@ -23,17 +23,17 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 | [[Estudio]] | 2 | 0 commits | 30 días | 0 | Maestría en Alta Dirección y pizarras de estudio. |
 | [[Productos]] | 2 | 18 commits | 0 días | 0 | Productos propios de Emi: PANEL FIRMA (gestión jurídica) y Mes (finanzas personales). |
 | [[Herramientas]] | 6 | 10 commits | 0 días | 0 | Piezas que sirven a todos los cerebros: estilo de Emi, selector de modelo, entorno de Cloudflare, computadora virtual (Simular Box), ingeniería inversa y biblioteca de templates web de Imperio (PRIVADO-IMPERIO). |
-| [[Sitios web]] | 3 | 24 commits | 0 días | 0 | Sitios web de Emi ya publicados que se recuperan y mantienen: su página personal (emilianomilla.site), Sistemas Digitales y Vicente Diablo (música en vivo). |
+| [[Sitios web]] | 3 | 25 commits | 0 días | 0 | Sitios web de Emi ya publicados que se recuperan y mantienen: su página personal (emilianomilla.site), Sistemas Digitales y Vicente Diablo (música en vivo). |
 
 ## Lo último que se hizo
 
 - 25 dic 2026 · **cloudfare** · Bitácora: npm de Workers Builds y nombre del Worker conectado · Agente: Claude Code (sesión en la nube)
 - 25 dic 2026 · **cloudfare** · Bitácora: migración 0007 aplicada, conexión con GitHub pendiente de Emi y versión de wrangler · Agente: Claude Code (sesión en la nube)
 - 25 dic 2026 · **cloudfare** · Bitácora: Worker que no arrancaba, Workers Builds como vía sin Box y dos commits sin registrar · Agente: Claude Code (sesión en la nube)
+- 25 dic 2026 · **vicente-diablo** · Publicación de la auditoría · Agente: Claude Code
 - 25 dic 2026 · **vicente-diablo** · Auditoría de fondo y arreglos · Agente: Claude Code
 - 25 dic 2026 · **vicente-diablo** · Cuestionario corto · Agente: Claude Code
 - 24 dic 2026 · **ACCION-TLALNEPANTLA-** · El código de La ruta y del panel, y guía de entrega · Agente: Claude (claude-opus-5-6)
-- 24 dic 2026 · **vicente-diablo** · Publicación del sitio nuevo y correcciones de hechos · Agente: Claude Code
 - 21 dic 2026 · **ACCION-TLALNEPANTLA-** · Revisión diaria y La ruta sin fechas repetidas · Agente: Claude (claude-opus-5-6)
 - 21 dic 2026 · **ACCION-TLALNEPANTLA-** · Panel privado solo con lo de APJ · Agente: Claude (claude-opus-5-6)
 - 21 dic 2026 · **X** · Algoritmo de X por la API: el commit de X ya está en un pull request abierto · Agente: GitHub Actions (workflow «algoritmo-api.yml», corrida [teléfono]), sin modelo
