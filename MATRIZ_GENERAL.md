@@ -59,10 +59,10 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Contenido y video | 8 | 6 | 12 | 0 | 0 | 0 |
 | Estudio | 2 | 0 | 0 | 29 | 0 | 0 |
 | Productos | 2 | 17 | 46 | 0 | 0 | 0 |
-| Herramientas | 6 | 5 | 4 | 0 | 0 | 0 |
+| Herramientas | 6 | 6 | 4 | -1 | 0 | 0 |
 | Sitios web | 3 | 16 | 0 | 0 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 895, Emi 283, GitHub Actions 91, ChatGPT · Codex 36.
+Quién trabajó en los últimos 60 días (commits): Claude 896, Emi 283, GitHub Actions 91, ChatGPT · Codex 36.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -244,7 +244,7 @@ Piezas que sirven a todos los cerebros: estilo de Emi, selector de modelo, entor
 
 - **estilo-emi** (privado) · https://github.com/lianfixx/estilo-emi · último cambio 12 nov 2026
 - **selector-modelos** (privado) · https://github.com/lianfixx/selector-modelos · último cambio 20 dic 2026
-- **cloudfare** (público) · https://github.com/lianfixx/cloudfare · último cambio 24 dic 2026
+- **cloudfare** (público) · https://github.com/lianfixx/cloudfare · último cambio 25 dic 2026
   - Entorno para que Claude Code, Codex y Muse trabajen con Cloudflare a través del CLI oficial cf. Solo la conexión, las reglas y el registro; no incluye proyectos.
   - Último: 10 dic 2026 · Entorno Cloudflare por API: no_configurado · GitHub Actions (scripts/entorno_api.py)
   - Pendiente: relevo de la suscripción
