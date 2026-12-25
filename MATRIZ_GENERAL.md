@@ -60,9 +60,9 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Estudio | 2 | 0 | 0 | 30 | 0 | 0 |
 | Productos | 2 | 18 | 46 | 0 | 0 | 0 |
 | Herramientas | 6 | 11 | 4 | 0 | 0 | 0 |
-| Sitios web | 3 | 25 | 0 | 0 | 0 | 0 |
+| Sitios web | 3 | 26 | 0 | 0 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 917, Emi 259, GitHub Actions 93, ChatGPT · Codex 36.
+Quién trabajó en los últimos 60 días (commits): Claude 918, Emi 256, GitHub Actions 93, ChatGPT · Codex 36.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -280,8 +280,8 @@ Sitios web de Emi ya publicados que se recuperan y mantienen: su página persona
   - Último: 25 nov 2026 · Control automático entre IA (registro y secretos) · claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)
 - **vicente-diablo** (público) · https://github.com/lianfixx/vicente-diablo · último cambio 25 dic 2026
   - Sitio de Vicente Diablo, músico de Puerto Escondido. Sirve para dejarle una propina, conocer su música y contratarlo.
-  - Último: 25 dic 2026 · Publicación de la auditoría · Claude Code
-  - Pendiente: que Vicente conteste el cuestionario, y los pasos de README, «Qué falta para cobrar».
+  - Último: 25 dic 2026 · Cuenta de Stripe activa y permisos de Cloudflare · Claude Code
+  - Pendiente: recibos por correo y datos públicos en Stripe, respuestas y precios de Vicente, y encender los cobros.
 
 ### Skills instaladas en Claude
 

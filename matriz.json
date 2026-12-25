@@ -85,7 +85,7 @@
             ],
             "actores_60d": {
               "Claude": 291,
-              "Emi": 150,
+              "Emi": 147,
               "ChatGPT · Codex": 30
             }
           }
@@ -1913,6 +1913,12 @@
           "registro": [
             {
               "fecha": "2026-12-25",
+              "titulo": "Cuenta de Stripe activa y permisos de Cloudflare",
+              "agente": "Claude Code",
+              "pendiente": "recibos por correo y datos públicos en Stripe, respuestas y precios de Vicente, y encender los cobros."
+            },
+            {
+              "fecha": "2026-12-25",
               "titulo": "Publicación de la auditoría",
               "agente": "Claude Code",
               "pendiente": "que Vicente conteste el cuestionario, y los pasos de README, «Qué falta para cobrar»."
@@ -1952,12 +1958,6 @@
               "titulo": "El Diablo en todo el sitio, monto libre y reserva en línea con el 50 %",
               "agente": "Claude Code",
               "pendiente": "revisión independiente, pagos de prueba completos y publicación. La tabla `datos/0002_reservas.sql` se aplica antes que el código."
-            },
-            {
-              "fecha": "2026-12-22",
-              "titulo": "Sitio nuevo en producción, con los cobros reales apagados",
-              "agente": "Claude Code",
-              "pendiente": "Emi: activar la cuenta de Stripe (datos, banco y términos) y encender los cobros en el panel; llave `CLOUDFLARE_API_TOKEN` en GitHub para publicar solo. Vicente: contestar el cuestionario. Contador: tratamiento fiscal. Falta probar en un iPhone real y que un hablante nativo lea neerlandés y francés."
             }
           ],
           "actividad": {
@@ -1979,10 +1979,10 @@
               8,
               0,
               0,
-              25
+              26
             ],
             "actores_60d": {
-              "Claude": 35,
+              "Claude": 36,
               "Emi": 27
             }
           }
@@ -2534,9 +2534,9 @@
           8,
           0,
           0,
-          25
+          26
         ],
-        "esta_semana": 25,
+        "esta_semana": 26,
         "semana_pasada": 0,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2563,11 +2563,11 @@
       92,
       139,
       135,
-      122
+      123
     ],
     "actores_60d": {
-      "Claude": 917,
-      "Emi": 259,
+      "Claude": 918,
+      "Emi": 256,
       "GitHub Actions": 93,
       "ChatGPT · Codex": 36
     },
