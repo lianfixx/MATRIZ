@@ -1547,6 +1547,12 @@
           "registro": [
             {
               "fecha": "2026-12-25",
+              "titulo": "Bitácora: Panel y sitio de MILLA publicados desde la nube, y aviso diario de la bandeja",
+              "agente": "Claude Code (sesión en la nube)",
+              "pendiente": "lo de Emi está en «Pendientes» de la bitácora."
+            },
+            {
+              "fecha": "2026-12-25",
               "titulo": "Bitácora: npm de Workers Builds y nombre del Worker conectado",
               "agente": "Claude Code (sesión en la nube)",
               "pendiente": "Emi conecta los dos Workers con GitHub o recarga el Box; después Claude publica y comprueba."
@@ -1607,10 +1613,10 @@
               2,
               2,
               0,
-              10
+              11
             ],
             "actores_60d": {
-              "Claude": 34,
+              "Claude": 35,
               "GitHub Actions": 1,
               "Emi": 3
             }
@@ -2509,9 +2515,9 @@
           2,
           2,
           4,
-          10
+          11
         ],
-        "esta_semana": 10,
+        "esta_semana": 11,
         "semana_pasada": 4,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2557,10 +2563,10 @@
       92,
       139,
       135,
-      120
+      121
     ],
     "actores_60d": {
-      "Claude": 915,
+      "Claude": 916,
       "Emi": 259,
       "GitHub Actions": 93,
       "ChatGPT · Codex": 36
