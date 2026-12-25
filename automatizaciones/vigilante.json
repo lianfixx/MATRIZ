@@ -1,6 +1,6 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-25T14:30:48-0600",
+ "revisado": "2026-12-25T17:30:46-0600",
  "resumen": {
   "ok": 25,
   "pendiente": 1,
@@ -271,9 +271,10 @@
  "aviso": {
   "numero": 11,
   "ids": [
+   "indep-reporte",
    "rutinas"
   ],
-  "huella": "d4f2b251d909d30c"
+  "huella": "b26e41c3127d3cf6"
  },
  "decisiones": [
   {

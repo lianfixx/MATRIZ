@@ -85,7 +85,7 @@
             ],
             "actores_60d": {
               "Claude": 291,
-              "Emi": 147,
+              "Emi": 136,
               "ChatGPT · Codex": 30
             }
           }
@@ -2567,7 +2567,7 @@
     ],
     "actores_60d": {
       "Claude": 918,
-      "Emi": 256,
+      "Emi": 245,
       "GitHub Actions": 93,
       "ChatGPT · Codex": 36
     },
@@ -2815,7 +2815,7 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-25T14:30:48-0600",
+    "revisado": "2026-12-25T17:30:46-0600",
     "resumen": {
       "ok": 25,
       "pendiente": 1,
