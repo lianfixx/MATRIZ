@@ -37,7 +37,7 @@ https://github.com/lianfixx/cloudfare · último cambio: 25 dic 2026
 
 Entorno para que Claude Code, Codex y Muse trabajen con Cloudflare a través del CLI oficial cf. Solo la conexión, las reglas y el registro; no incluye proyectos.
 
-Último registro: 25 dic 2026 · Bitácora: Worker que no arrancaba, Workers Builds como vía sin Box y dos commits sin registrar · Agente: Claude Code (sesión en la nube)
+Último registro: 25 dic 2026 · Bitácora: migración 0007 aplicada, conexión con GitHub pendiente de Emi y versión de wrangler · Agente: Claude Code (sesión en la nube)
 Pendiente: Emi conecta los dos Workers con GitHub o recarga el Box; después Claude publica y comprueba.
 
 ### box-simular (privado)

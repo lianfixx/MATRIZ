@@ -1547,6 +1547,12 @@
           "registro": [
             {
               "fecha": "2026-12-25",
+              "titulo": "Bitácora: migración 0007 aplicada, conexión con GitHub pendiente de Emi y versión de wrangler",
+              "agente": "Claude Code (sesión en la nube)",
+              "pendiente": "Emi conecta los dos Workers con GitHub o recarga el Box; después Claude publica y comprueba."
+            },
+            {
+              "fecha": "2026-12-25",
               "titulo": "Bitácora: Worker que no arrancaba, Workers Builds como vía sin Box y dos commits sin registrar",
               "agente": "Claude Code (sesión en la nube)",
               "pendiente": "Emi conecta los dos Workers con GitHub o recarga el Box; después Claude publica y comprueba."
@@ -1595,10 +1601,10 @@
               2,
               2,
               0,
-              8
+              9
             ],
             "actores_60d": {
-              "Claude": 32,
+              "Claude": 33,
               "GitHub Actions": 1,
               "Emi": 3
             }
@@ -2497,9 +2503,9 @@
           2,
           2,
           4,
-          8
+          9
         ],
-        "esta_semana": 8,
+        "esta_semana": 9,
         "semana_pasada": 4,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2545,10 +2551,10 @@
       92,
       139,
       135,
-      113
+      114
     ],
     "actores_60d": {
-      "Claude": 910,
+      "Claude": 911,
       "Emi": 265,
       "GitHub Actions": 91,
       "ChatGPT · Codex": 36
