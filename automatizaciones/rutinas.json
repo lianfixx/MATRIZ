@@ -1,6 +1,6 @@
 {
  "formato": "rutinas-v1",
- "revisado": "2026-12-24T19:51:54-0600",
+ "revisado": "2026-12-25T07:52:27-0600",
  "rutinas": [
   {
    "nombre": "Actualizar entorno Cloudflare",
@@ -149,7 +149,7 @@
   {
    "nombre": "Vigilante · relevo",
    "horario": "Diario 07:50 y 19:50",
-   "ultima": "2026-12-24",
+   "ultima": "2026-12-25",
    "resultado": "ok"
   },
   {
