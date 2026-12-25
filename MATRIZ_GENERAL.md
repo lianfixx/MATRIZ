@@ -66,7 +66,7 @@ Quién trabajó en los últimos 60 días (commits): Claude 912, Emi 261, GitHub 
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
-Avisos: falló «Vigilante · relevo (anterior, reemplazada el 14/12)» (falló: corría sin alcanzar los repositorios y nunca dejó su latido); falló «Radar semanal de tendencias de video» (falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio; su turno de hoy es a las 21:23, después de esta revisión); repositorio nuevo sin cerebro: tortas-la-victoria; repositorio nuevo sin cerebro: 1 repositorio privado (nombre reservado).
+Avisos: falló «Vigilante · relevo (anterior, reemplazada el 14/12)» (falló: corría sin alcanzar los repositorios y nunca dejó su latido); falló «Radar semanal de tendencias de video» (falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio; su turno de hoy es a las 21:23, después de esta revisión); repositorio nuevo sin cerebro: 2 repositorios privados (nombre reservado).
 
 ## Guardián (seguridad y privacidad)
 
