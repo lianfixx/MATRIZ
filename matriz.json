@@ -1895,6 +1895,12 @@
           "registro": [
             {
               "fecha": "2026-12-25",
+              "titulo": "Auditoría de fondo y arreglos",
+              "agente": "Claude Code",
+              "pendiente": "publicar. Falta el secreto `CLOUDFLARE_API_TOKEN` en GitHub, que solo puede poner Emi (README, «Publicar»). Al publicar, cambiar en el panel «La Haya» por «Den Haag». Antes de encender los cobros, decir en el sitio quién pone el sonido, con lo que Vicente conteste (README, «Qué falta para cobrar»)."
+            },
+            {
+              "fecha": "2026-12-25",
               "titulo": "Cuestionario corto",
               "agente": "Claude Code",
               "pendiente": "que Emi lo apruebe y lo mande, y que Vicente lo conteste."
@@ -1934,12 +1940,6 @@
               "titulo": "Correcciones de la revisión independiente y pagos de prueba completos",
               "agente": "Claude Code",
               "pendiente": "repetir los pagos de prueba con esta versión y publicar. Emi: activar la cuenta de Stripe. Vicente: contestar el cuestionario. Contador: tratamiento fiscal de propinas y anticipos."
-            },
-            {
-              "fecha": "2026-12-22",
-              "titulo": "Rediseño: donar primero, cotizaciones con enlace y panel propio",
-              "agente": "Claude Code",
-              "pendiente": "probar con Stripe de prueba en la vista previa, revisión independiente y publicar. Emi: activar la cuenta de Stripe. Vicente: contestar el cuestionario. Contador: tratamiento fiscal de propinas y anticipos."
             }
           ],
           "actividad": {
@@ -1961,10 +1961,10 @@
               8,
               0,
               0,
-              20
+              24
             ],
             "actores_60d": {
-              "Claude": 30,
+              "Claude": 34,
               "Emi": 27
             }
           }
@@ -2516,9 +2516,9 @@
           8,
           0,
           0,
-          20
+          24
         ],
-        "esta_semana": 20,
+        "esta_semana": 24,
         "semana_pasada": 0,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2545,10 +2545,10 @@
       92,
       139,
       135,
-      108
+      112
     ],
     "actores_60d": {
-      "Claude": 905,
+      "Claude": 909,
       "Emi": 267,
       "GitHub Actions": 91,
       "ChatGPT · Codex": 36
@@ -2797,7 +2797,7 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-25T12:11:44-0600",
+    "revisado": "2026-12-25T12:47:50-0600",
     "resumen": {
       "ok": 26,
       "pendiente": 1,
@@ -2830,7 +2830,7 @@
         "area": "INDEP",
         "nombre": "Boletín TFCA por API",
         "estado": "ok",
-        "detalle": "Su turno de ayer corrió bien.",
+        "detalle": "Su turno de hoy corrió bien.",
         "quien": ""
       },
       {

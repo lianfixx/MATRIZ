@@ -41,8 +41,8 @@ https://github.com/lianfixx/vicente-diablo · último cambio: 25 dic 2026
 
 Sitio de Vicente Diablo, músico de Puerto Escondido. Sirve para dejarle una propina, conocer su música y contratarlo.
 
-Último registro: 25 dic 2026 · Cuestionario corto · Agente: Claude Code
-Pendiente: que Emi lo apruebe y lo mande, y que Vicente lo conteste.
+Último registro: 25 dic 2026 · Auditoría de fondo y arreglos · Agente: Claude Code
+Pendiente: publicar. Falta el secreto `CLOUDFLARE_API_TOKEN` en GitHub, que solo puede poner Emi (README, «Publicar»). Al publicar, cambiar en el panel «La Haya» por «Den Haag». Antes de encender los cobros, decir en el sitio quién pone el sonido, con lo que Vicente conteste (README, «Qué falta para cobrar»).
 
 ## Skills instaladas en Claude
 
