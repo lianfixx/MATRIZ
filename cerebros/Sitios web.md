@@ -1,7 +1,7 @@
 ---
 tipo: "cerebro"
 repos: 3
-ultimo_cambio: 2026-12-24
+ultimo_cambio: 2026-12-25
 tags:
   - "cerebro"
 generado: "tools/generar.py · no editar a mano: se reescribe cada día"
@@ -17,7 +17,7 @@ Parte de la [[MATRIZ]].
 
 - [[emilianomilla-site|emilianomilla-site]] · público · 25 nov 2026
 - [[sistemas-digitales|sistemas-digitales]] · público · 25 nov 2026
-- [[vicente-diablo|vicente-diablo]] · público · 24 dic 2026
+- [[vicente-diablo|vicente-diablo]] · público · 25 dic 2026
 
 ## Skills instaladas en Claude
 

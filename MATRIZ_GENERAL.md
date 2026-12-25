@@ -1,4 +1,4 @@
-# Matriz General de Emi · 24 dic 2026
+# Matriz General de Emi · 25 dic 2026
 
 Este es el archivo único de la Matriz General: el mapa de todo el trabajo de Emi. Si te lo adjuntaron, con esto basta para entender quién es, dónde trabaja, qué hay en cada cerebro, qué se hizo último, qué está pendiente y cómo continuar. Todo nace y se registra desde aquí.
 
@@ -53,16 +53,16 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 
 | Cerebro | Repos | Commits esta semana | Semana pasada | Días sin movimiento | Pendientes | Vencidos |
 |---|---|---|---|---|---|---|
-| Castorena | 5 | 50 | 65 | -1 | 0 | 0 |
-| MILLA ABOGADOS | 5 | 0 | 0 | 50 | 0 | 0 |
-| Acción Tlalnepantla | 1 | 5 | 8 | 0 | 0 | 0 |
-| Contenido y video | 8 | 6 | 12 | 0 | 0 | 0 |
-| Estudio | 2 | 0 | 0 | 29 | 0 | 0 |
-| Productos | 2 | 17 | 46 | 0 | 0 | 0 |
-| Herramientas | 6 | 6 | 4 | -1 | 0 | 0 |
-| Sitios web | 3 | 16 | 0 | 0 | 0 | 0 |
+| Castorena | 5 | 50 | 65 | 0 | 0 | 0 |
+| MILLA ABOGADOS | 5 | 0 | 0 | 51 | 0 | 0 |
+| Acción Tlalnepantla | 1 | 5 | 8 | 1 | 0 | 0 |
+| Contenido y video | 8 | 6 | 12 | 1 | 0 | 0 |
+| Estudio | 2 | 0 | 0 | 30 | 0 | 0 |
+| Productos | 2 | 17 | 46 | 1 | 0 | 0 |
+| Herramientas | 6 | 6 | 4 | 0 | 0 | 0 |
+| Sitios web | 3 | 20 | 0 | 0 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 897, Emi 283, GitHub Actions 91, ChatGPT · Codex 36.
+Quién trabajó en los últimos 60 días (commits): Claude 901, Emi 283, GitHub Actions 91, ChatGPT · Codex 36.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -70,14 +70,14 @@ Avisos: falló «Vigilante · relevo (anterior, reemplazada el 14/12)» (falló:
 
 ## Guardián (seguridad y privacidad)
 
-**41/100 · En riesgo** · revisión del 24 dic 2026. Audita todos los repositorios: llaves, historial de Git, credenciales, accesos, qué sale, datos de clientes, memoria para IA y origen de las skills. Aquí solo hay conteos; el detalle es privado (ver `docs/GUARDIAN.md`).
+**41/100 · En riesgo** · revisión del 25 dic 2026. Audita todos los repositorios: llaves, historial de Git, credenciales, accesos, qué sale, datos de clientes, memoria para IA y origen de las skills. Aquí solo hay conteos; el detalle es privado (ver `docs/GUARDIAN.md`).
 
 - 🔑 Llaves a la vista: Bien (3 bajo, 2 aviso)
 - 🕵️ Secretos en el historial de Git: Bien (3 aviso)
 - 🪪 Credenciales expuestas y vencimientos: Revisar (1 medio, 4 bajo)
 - 👥 Quién tiene acceso a qué: Revisar (1 medio, 5 bajo)
 - 📡 Qué sale de tu cuenta: Bien (2 aviso)
-- 🧾 Datos de clientes y personales expuestos: En riesgo (101 crítico, 183 alto, 40 bajo)
+- 🧾 Datos de clientes y personales expuestos: En riesgo (101 crítico, 183 alto, 42 bajo)
 - 🧠 Memoria para tus IA: Bien (sin hallazgos)
 - 📦 Origen de tus skills: Bien (sin hallazgos)
 
@@ -278,10 +278,10 @@ Sitios web de Emi ya publicados que se recuperan y mantienen: su página persona
 - **sistemas-digitales** (público) · https://github.com/lianfixx/sistemas-digitales · último cambio 25 nov 2026
   - Sitio público: https://emiliano-milla.emilianomilla.chatgpt.site
   - Último: 25 nov 2026 · Control automático entre IA (registro y secretos) · claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)
-- **vicente-diablo** (público) · https://github.com/lianfixx/vicente-diablo · último cambio 24 dic 2026
+- **vicente-diablo** (público) · https://github.com/lianfixx/vicente-diablo · último cambio 25 dic 2026
   - Sitio de Vicente Diablo, músico de Puerto Escondido. Sirve para dejarle una propina, conocer su música y contratarlo.
-  - Último: 24 dic 2026 · Publicación del sitio nuevo y correcciones de hechos · Claude Code
-  - Pendiente: lo que solo pueden dar Emi y Vicente (cuenta de cobro, precios, facturación, rider, fotos con crédito, agencia en Países Bajos).
+  - Último: 25 dic 2026 · Cuestionario corto · Claude Code
+  - Pendiente: que Emi lo apruebe y lo mande, y que Vicente lo conteste.
 
 ### Skills instaladas en Claude
 
