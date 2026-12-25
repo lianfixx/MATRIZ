@@ -1374,7 +1374,7 @@
           "url": "https://github.com/lianfixx/PANEL-FIRMA-",
           "visibilidad": "privado",
           "leido": true,
-          "ultimo_cambio": "2026-12-24",
+          "ultimo_cambio": "2026-12-25",
           "resumen": "",
           "skills": [],
           "protocolo": "",
@@ -1398,10 +1398,10 @@
               5,
               2,
               46,
-              17
+              18
             ],
             "actores_60d": {
-              "GitHub Actions": 11,
+              "GitHub Actions": 12,
               "Claude": 64
             }
           }
@@ -2484,11 +2484,11 @@
           5,
           2,
           46,
-          17
+          18
         ],
-        "esta_semana": 17,
+        "esta_semana": 18,
         "semana_pasada": 46,
-        "dias_sin_movimiento": 1,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2551,12 +2551,12 @@
       92,
       139,
       135,
-      115
+      116
     ],
     "actores_60d": {
       "Claude": 911,
       "Emi": 265,
-      "GitHub Actions": 92,
+      "GitHub Actions": 93,
       "ChatGPT · Codex": 36
     },
     "vencimientos": [
@@ -2803,7 +2803,7 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-25T12:47:50-0600",
+    "revisado": "2026-12-25T13:20:46-0600",
     "resumen": {
       "ok": 26,
       "pendiente": 1,
@@ -2906,7 +2906,7 @@
         "area": "INDEP",
         "nombre": "Lectura del boletín del TFCA",
         "estado": "ok",
-        "detalle": "Hoy todavía no toca; su última lectura fue hoy («sin_boletin»).",
+        "detalle": "Leyó hoy («sin_boletin»).",
         "quien": ""
       },
       {
