@@ -60,9 +60,9 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Estudio | 2 | 0 | 0 | 29 | 0 | 0 |
 | Productos | 2 | 17 | 46 | 0 | 0 | 0 |
 | Herramientas | 6 | 5 | 4 | 0 | 0 | 0 |
-| Sitios web | 3 | 14 | 0 | 0 | 0 | 0 |
+| Sitios web | 3 | 16 | 0 | 0 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 892, Emi 283, GitHub Actions 91, ChatGPT · Codex 36.
+Quién trabajó en los últimos 60 días (commits): Claude 894, Emi 283, GitHub Actions 91, ChatGPT · Codex 36.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -280,8 +280,8 @@ Sitios web de Emi ya publicados que se recuperan y mantienen: su página persona
   - Último: 25 nov 2026 · Control automático entre IA (registro y secretos) · claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)
 - **vicente-diablo** (público) · https://github.com/lianfixx/vicente-diablo · último cambio 24 dic 2026
   - Sitio de Vicente Diablo, músico de Puerto Escondido. Sirve para dejarle una propina, conocer su música y contratarlo.
-  - Último: 24 dic 2026 · Marcas, empresas y festivales, y arreglos de accesibilidad · Claude Code
-  - Pendiente: publicar. Vicente: confirmar su historia, si da CFDI, qué lleva y qué necesita en el escenario, y el permiso y crédito de sus fotos.
+  - Último: 24 dic 2026 · Publicación del sitio nuevo y correcciones de hechos · Claude Code
+  - Pendiente: lo que solo pueden dar Emi y Vicente (cuenta de cobro, precios, facturación, rider, fotos con crédito, agencia en Países Bajos).
 
 ### Skills instaladas en Claude
 

@@ -1883,6 +1883,12 @@
           "registro": [
             {
               "fecha": "2026-12-24",
+              "titulo": "Publicación del sitio nuevo y correcciones de hechos",
+              "agente": "Claude Code",
+              "pendiente": "lo que solo pueden dar Emi y Vicente (cuenta de cobro, precios, facturación, rider, fotos con crédito, agencia en Países Bajos)."
+            },
+            {
+              "fecha": "2026-12-24",
               "titulo": "Marcas, empresas y festivales, y arreglos de accesibilidad",
               "agente": "Claude Code",
               "pendiente": "publicar. Vicente: confirmar su historia, si da CFDI, qué lleva y qué necesita en el escenario, y el permiso y crédito de sus fotos."
@@ -1922,12 +1928,6 @@
               "titulo": "Los cobros pasan a la cuenta de Stripe de Emi",
               "agente": "Claude Code",
               "pendiente": "llave restringida real (Stripe pide verificación por correo del titular); activar la cuenta de Stripe; domicilio y registro de IVA; precios reales y `prueba: false`; correo de contacto; autorización para publicar el sitio nuevo en producción. No se ha hecho ningún cobro real."
-            },
-            {
-              "fecha": "2026-12-01",
-              "titulo": "Vista previa del sitio nuevo en Cloudflare",
-              "agente": "Claude Code (claude-opus-5-5)",
-              "pendiente": "precios reales, alta de Vicente en Stripe real, llaves reales en producción, autorización para publicar en producción."
             }
           ],
           "actividad": {
@@ -1949,10 +1949,10 @@
               8,
               0,
               0,
-              14
+              16
             ],
             "actores_60d": {
-              "Claude": 24,
+              "Claude": 26,
               "Emi": 27
             }
           }
@@ -2504,9 +2504,9 @@
           8,
           0,
           0,
-          14
+          16
         ],
-        "esta_semana": 14,
+        "esta_semana": 16,
         "semana_pasada": 0,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2533,10 +2533,10 @@
       92,
       139,
       135,
-      95
+      97
     ],
     "actores_60d": {
-      "Claude": 892,
+      "Claude": 894,
       "Emi": 283,
       "GitHub Actions": 91,
       "ChatGPT · Codex": 36
