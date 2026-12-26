@@ -2,8 +2,8 @@
 tipo: "repo"
 cerebro: "Castorena"
 visibilidad: "privado"
-ultimo_cambio: 2026-12-25
-commits_8_semanas: 341
+ultimo_cambio: 2026-12-26
+commits_8_semanas: 342
 github: "https://github.com/lianfixx/INDEP"
 tags:
   - "repo"
@@ -13,7 +13,7 @@ generado: "tools/generar.py · no editar a mano: se reescribe cada día"
 
 # INDEP
 
-Cerebro: [[Castorena]] · privado · último cambio: 25 dic 2026
+Cerebro: [[Castorena]] · privado · último cambio: 26 dic 2026
 
 [Abrir en GitHub](https://github.com/lianfixx/INDEP)
 
