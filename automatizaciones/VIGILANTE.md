@@ -1,6 +1,6 @@
 # Vigilante de las automatizaciones
 
-Última novedad registrada el 25/12/2026 a las 17:30 (hora de México). 25 en orden, 1 en espera, 1 con atención y 1 con falla.
+Última novedad registrada el 25/12/2026 a las 18:46 (hora de México). 25 en orden, 1 en espera, 1 con atención y 1 con falla.
 
 Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cómo funciona: `docs/VIGILANTE.md`.
 
@@ -19,7 +19,7 @@ Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cóm
 | Área | Qué | Estado | Detalle |
 | --- | --- | --- | --- |
 | Cerebro | Auditoría de hashes del Cerebro | En orden | Su última corrida terminó bien. |
-| Cerebro | Cierre diario del Cerebro | En orden | Último cierre ayer. |
+| Cerebro | Cierre diario del Cerebro | En orden | Último cierre hoy. |
 | Cerebro | Integración de tareas programadas (Cerebro) | En orden | Su última corrida terminó bien. |
 | Claude | Rutinas de Claude (suscripción) | Atención | 1 de 26 rutinas fallaron o no corrieron en su último turno («Box · aviso de renovación de la conexión con Claude»). |
 | DOF | Lector del DOF por API | En orden | Su turno del miércoles 23/12 corrió bien. |
