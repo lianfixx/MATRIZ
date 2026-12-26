@@ -2,9 +2,9 @@
 tipo: "repo"
 cerebro: "Herramientas"
 visibilidad: "público"
-ultimo_cambio: 2026-12-25
+ultimo_cambio: 2026-12-26
 skills: 0
-commits_8_semanas: 39
+commits_8_semanas: 40
 ultimo_agente: "Claude Code (sesión en la nube)"
 pendiente: "lo de Emi está en «Pendientes» de la bitácora."
 github: "https://github.com/lianfixx/cloudfare"
@@ -16,7 +16,7 @@ generado: "tools/generar.py · no editar a mano: se reescribe cada día"
 
 # cloudfare
 
-Cerebro: [[Herramientas]] · público · último cambio: 25 dic 2026
+Cerebro: [[Herramientas]] · público · último cambio: 26 dic 2026
 
 [Abrir en GitHub](https://github.com/lianfixx/cloudfare)
 
