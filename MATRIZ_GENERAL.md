@@ -56,13 +56,13 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Castorena | 5 | 59 | 65 | 0 | 0 | 0 |
 | MILLA ABOGADOS | 5 | 0 | 0 | 52 | 0 | 0 |
 | Acción Tlalnepantla | 1 | 5 | 8 | 2 | 0 | 0 |
-| Contenido y video | 8 | 7 | 12 | 1 | 0 | 0 |
+| Contenido y video | 8 | 8 | 12 | 0 | 0 | 0 |
 | Estudio | 2 | 0 | 0 | 31 | 0 | 0 |
 | Productos | 2 | 18 | 46 | 1 | 0 | 0 |
 | Herramientas | 6 | 12 | 4 | 0 | 0 | 0 |
 | Sitios web | 3 | 26 | 0 | 1 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 922, Emi 226, GitHub Actions 93, ChatGPT · Codex 36.
+Quién trabajó en los últimos 60 días (commits): Claude 922, Emi 226, GitHub Actions 94, ChatGPT · Codex 36.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -170,7 +170,7 @@ Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio,
   - Método, motor y memoria para hacer las historias de Instagram de Emi con cualquier IA: la IA pregunta, propone y dibuja; Emi decide.
   - Último: 20 dic 2026 · Revisión semanal del nicho (22 de noviembre al 20 de diciembre) · Claude Code (sesión en la nube, tarea programada)
   - Pendiente: catalogar las 11 fotos de `personal/_fotos` cuando Emi pida la primera secuencia; la box de Emi está sin saldo, así que no se pudo leer Instagram ni buscar cuentas de referencia; las revisiones del 22 y 29 de noviembre y del 13 de diciembre no se cerraron a tiempo.
-- **REDES** (público) · https://github.com/lianfixx/REDES · último cambio 25 dic 2026 · skills: matriz-redes
+- **REDES** (público) · https://github.com/lianfixx/REDES · último cambio 26 dic 2026 · skills: matriz-redes
   - La capa de decisión por encima de las skills de cada red (X, LinkedIn, TikTok, Instagram) y de video (Vox Studio, Pizarra Studio, Editor Studio, MILLA Video Studio, Historias Studio). Registra las ideas, decide en qué red y formato sale cada una, arma el calendario de todas…
   - Último: 15 dic 2026 · Revisión botón por botón y guía del panel · Claude Code (claude-opus-5-5), tarea «Llevar segundo factor y revisión completa a tus otros paneles» del canal indep-castorena
   - Pendiente: nada.
