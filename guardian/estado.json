@@ -1,14 +1,14 @@
 {
  "_doc": "Lo escribe tools/guardian.py. Público: solo puntaje, veredicto y conteos; nunca repositorios, rutas ni textos. El detalle es privado (ver docs/GUARDIAN.md).",
  "version": "1.0.0",
- "fecha": "2026-12-25",
+ "fecha": "2026-12-26",
  "puntaje": 41,
  "veredicto": "En riesgo",
  "cobertura": {
-  "repos": 35,
+  "repos": 36,
   "publicos": 21,
   "sin_lectura": 0,
-  "revisados": 35,
+  "revisados": 36,
   "sin_permiso": 0
  },
  "chequeos": {
@@ -54,7 +54,7 @@
    "resta": 8,
    "conteo": {
     "medio": 1,
-    "bajo": 5
+    "bajo": 6
    },
    "por_que": "Cada colaborador o llave de despliegue es una puerta. Y un repositorio sin los frenos de ia/ acepta commits sin registro y sin la revisión de secretos.",
    "como": "Quita colaboradores y llaves de despliegue que ya no uses (Settings → Collaborators / Deploy keys). Instala los frenos con el protocolo común (ia/ y registro-ia.yml)."

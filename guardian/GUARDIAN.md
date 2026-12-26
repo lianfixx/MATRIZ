@@ -1,12 +1,12 @@
-# Guardián de la Matriz · 2026-12-25
+# Guardián de la Matriz · 2026-12-26
 
 **41/100 · En riesgo**
 
 Auditoría de seguridad y privacidad de todos los repositorios de Emi. Solo lee y aconseja. Aquí solo hay conteos: el detalle (qué repositorio, qué archivo) es privado. Cómo funciona: [docs/GUARDIAN.md](../docs/GUARDIAN.md).
 
-Evolución: 46 → 46 → 46 → 46 → 46 → 46 → 41 → 41
+Evolución: 46 → 46 → 46 → 46 → 46 → 41 → 41 → 41
 
-Revisados: 35 repositorios (21 públicos). Acceso por API: 35 revisados, 0 sin permiso para revisar.
+Revisados: 36 repositorios (21 públicos). Acceso por API: 36 revisados, 0 sin permiso para revisar.
 
 ## 🔑 Llaves a la vista · Bien
 
@@ -31,7 +31,7 @@ Hallazgos: 1 medio, 4 bajo.
 
 ## 👥 Quién tiene acceso a qué · Revisar
 
-Hallazgos: 1 medio, 5 bajo.
+Hallazgos: 1 medio, 6 bajo.
 
 - **Por qué importa:** Cada colaborador o llave de despliegue es una puerta. Y un repositorio sin los frenos de ia/ acepta commits sin registro y sin la revisión de secretos.
 - **Cómo lo arreglas:** Quita colaboradores y llaves de despliegue que ya no uses (Settings → Collaborators / Deploy keys). Instala los frenos con el protocolo común (ia/ y registro-ia.yml).
