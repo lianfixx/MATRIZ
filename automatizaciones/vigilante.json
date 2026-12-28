@@ -1,10 +1,10 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-28T02:10:51-0600",
+ "revisado": "2026-12-28T02:19:39-0600",
  "resumen": {
-  "ok": 24,
+  "ok": 25,
   "pendiente": 1,
-  "atencion": 3,
+  "atencion": 2,
   "falla": 0
  },
  "chequeos": [
@@ -93,10 +93,10 @@
    "id": "integrar-cerebro",
    "area": "Cerebro",
    "nombre": "Integración de tareas programadas (Cerebro)",
-   "estado": "atencion",
-   "detalle": "El vigilante no pudo evaluar esto (IncompleteRead).",
-   "quien": "relevo",
-   "desde": "2026-12-28T02:10"
+   "estado": "ok",
+   "detalle": "Su última corrida terminó bien.",
+   "quien": "",
+   "desde": "2026-12-28T02:19"
   },
   {
    "id": "hashes-cerebro",
@@ -238,7 +238,7 @@
    "area": "Paneles",
    "nombre": "Panel de la firma (carga de datos)",
    "estado": "ok",
-   "detalle": "Datos cargados el sábado 26/12.",
+   "detalle": "Datos cargados ayer.",
    "quien": "",
    "desde": "2026-12-14T07:42"
   },

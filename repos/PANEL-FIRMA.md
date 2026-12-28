@@ -2,8 +2,8 @@
 tipo: "repo"
 cerebro: "Productos"
 visibilidad: "privado"
-ultimo_cambio: 2026-12-27
-commits_8_semanas: 72
+ultimo_cambio: 2026-12-28
+commits_8_semanas: 73
 github: "https://github.com/lianfixx/PANEL-FIRMA-"
 tags:
   - "repo"
@@ -13,7 +13,7 @@ generado: "tools/generar.py · no editar a mano: se reescribe cada día"
 
 # PANEL-FIRMA-
 
-Cerebro: [[Productos]] · privado · último cambio: 27 dic 2026
+Cerebro: [[Productos]] · privado · último cambio: 28 dic 2026
 
 [Abrir en GitHub](https://github.com/lianfixx/PANEL-FIRMA-)
 

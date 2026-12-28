@@ -1380,7 +1380,7 @@
           "url": "https://github.com/lianfixx/PANEL-FIRMA-",
           "visibilidad": "privado",
           "leido": true,
-          "ultimo_cambio": "2026-12-27",
+          "ultimo_cambio": "2026-12-28",
           "resumen": "",
           "skills": [],
           "protocolo": "",
@@ -1404,10 +1404,10 @@
               2,
               46,
               19,
-              0
+              1
             ],
             "actores_60d": {
-              "GitHub Actions": 13,
+              "GitHub Actions": 14,
               "Claude": 64
             }
           }
@@ -2525,11 +2525,11 @@
           2,
           46,
           19,
-          0
+          1
         ],
-        "esta_semana": 0,
+        "esta_semana": 1,
         "semana_pasada": 19,
-        "dias_sin_movimiento": 1,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2592,12 +2592,12 @@
       139,
       135,
       132,
-      2
+      3
     ],
     "actores_60d": {
       "Claude": 926,
       "Emi": 173,
-      "GitHub Actions": 96,
+      "GitHub Actions": 97,
       "ChatGPT · Codex": 36
     },
     "vencimientos": [
@@ -2844,11 +2844,11 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-28T02:10:51-0600",
+    "revisado": "2026-12-28T02:19:39-0600",
     "resumen": {
-      "ok": 24,
+      "ok": 25,
       "pendiente": 1,
-      "atencion": 3,
+      "atencion": 2,
       "falla": 0
     },
     "chequeos": [
@@ -2918,9 +2918,9 @@
       {
         "area": "Cerebro",
         "nombre": "Integración de tareas programadas (Cerebro)",
-        "estado": "atencion",
-        "detalle": "El vigilante no pudo evaluar esto (IncompleteRead).",
-        "quien": "relevo"
+        "estado": "ok",
+        "detalle": "Su última corrida terminó bien.",
+        "quien": ""
       },
       {
         "area": "Cerebro",
@@ -3031,7 +3031,7 @@
         "area": "Paneles",
         "nombre": "Panel de la firma (carga de datos)",
         "estado": "ok",
-        "detalle": "Datos cargados el sábado 26/12.",
+        "detalle": "Datos cargados ayer.",
         "quien": ""
       },
       {
