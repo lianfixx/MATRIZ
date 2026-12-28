@@ -782,7 +782,7 @@
           "url": "https://github.com/lianfixx/HISTORIAS-",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-12-21",
+          "ultimo_cambio": "2026-12-28",
           "resumen": "Método, motor y memoria para hacer las historias de Instagram de Emi con cualquier IA: la IA pregunta, propone y dibuja; Emi decide.",
           "skills": [
             {
@@ -792,6 +792,12 @@
           ],
           "protocolo": "1.1.0",
           "registro": [
+            {
+              "fecha": "2026-12-27",
+              "titulo": "Revisión semanal del nicho (21 al 27 de diciembre)",
+              "agente": "Claude Code (sesión en la nube, tarea programada)",
+              "pendiente": "catalogar las 11 fotos de `personal/_fotos` al pedirse la primera secuencia; la box de Emi sigue sin saldo; Emi no ha respondido si la revisión semanal sigue o se pausa."
+            },
             {
               "fecha": "2026-12-20",
               "titulo": "Revisión semanal del nicho (22 de noviembre al 20 de diciembre)",
@@ -857,7 +863,7 @@
               1
             ],
             "actores_60d": {
-              "Claude": 10
+              "Claude": 11
             }
           }
         },
@@ -2462,7 +2468,7 @@
         ],
         "esta_semana": 9,
         "semana_pasada": 12,
-        "dias_sin_movimiento": 0,
+        "dias_sin_movimiento": -1,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 6,
@@ -2566,7 +2572,7 @@
       132
     ],
     "actores_60d": {
-      "Claude": 925,
+      "Claude": 926,
       "Emi": 173,
       "GitHub Actions": 96,
       "ChatGPT · Codex": 36
