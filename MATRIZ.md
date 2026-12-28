@@ -54,14 +54,13 @@ La revisión semanal los asigna a su cerebro; si alguno es dudoso, le pregunta a
 
 ## Automatizaciones y skills
 
-24 tareas programadas activas y 21 skills instaladas en Claude · inventario revisado el 20 dic 2026.
+25 tareas programadas activas y 22 skills instaladas en Claude · inventario revisado el 27 dic 2026.
 
 Fallaron en su última corrida:
 
 - Vigilante · relevo (anterior, reemplazada el 14/12) · Diario 07:50 y 19:50 · pausada (la reemplaza la nueva) · última: 14 dic 2026, falló: corría sin alcanzar los repositorios y nunca dejó su latido
-- Radar semanal de tendencias de video · Domingos 21:23 · última: 14 dic 2026, falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio; su turno de hoy es a las 21:23, después de esta revisión
 
-Skills instaladas sin repositorio: `correo-castorena`, `paginas-de-venta`.
+Skills instaladas sin repositorio: `correo-castorena`, `canal-emi`, `paginas-de-venta`.
 
 Skills en un repositorio pero no instaladas en Claude: `historias-studio`, `instagram-studio`, `linkedin-pro`, `matriz-redes`, `pizarra-studio`, `tiktok-studio`, `video-vox`.
 

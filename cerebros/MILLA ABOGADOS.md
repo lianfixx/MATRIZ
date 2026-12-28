@@ -21,6 +21,10 @@ Parte de la [[MATRIZ]].
 - [[impulso-libre|impulso-libre]] · privado · 4 nov 2026
 - [[meta-ads-client-onboarding|meta-ads-client-onboarding]] · privado · 4 nov 2026
 
+## Tareas programadas
+
+- Bandeja de MILLA · Lunes a viernes 07:13 y 16:13 · última: 25 dic 2026, bien (corrida al crearla el 25/12; su primer turno normal es el 28/12) · repo `millabogados`
+
 ## Skills instaladas en Claude
 
 - `milla-asesoria-juridica` · [[ASESORIAS-JURIDICAS|ASESORIAS-JURIDICAS-]]

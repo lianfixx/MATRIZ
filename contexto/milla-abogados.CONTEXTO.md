@@ -55,6 +55,10 @@ https://github.com/lianfixx/meta-ads-client-onboarding · último cambio: 4 nov 
 
 Privado: pide acceso a Emi o usa un conector de GitHub con su sesión.
 
+## Tareas programadas
+
+- Bandeja de MILLA · Lunes a viernes 07:13 y 16:13 · última: 25 dic 2026, bien (corrida al crearla el 25/12; su primer turno normal es el 28/12) · repo `millabogados`
+
 ## Skills instaladas en Claude
 
 - `milla-asesoria-juridica` · `ASESORIAS-JURIDICAS-`
