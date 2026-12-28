@@ -1,5 +1,5 @@
 {
-  "actualizada": "2026-12-27",
+  "actualizada": "2026-12-28",
   "propietario": "lianfixx",
   "panel": "https://matriz.milla-abogados.workers.dev",
   "cerebros": [
@@ -25,24 +25,24 @@
           "registro": [],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              15,
               14,
               10,
               14,
               13,
               27,
               10,
-              7
+              7,
+              1
             ],
             "actores_60d": {
               "Claude": 104,
@@ -64,24 +64,24 @@
           "registro": [],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              72,
               12,
               9,
               22,
               45,
               92,
               46,
-              45
+              45,
+              0
             ],
             "actores_60d": {
               "Claude": 293,
@@ -107,17 +107,17 @@
           "registro": [],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              16,
+              0,
               0,
               0,
               0,
@@ -151,24 +151,24 @@
           "registro": [],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              10,
               3,
               0,
               24,
               6,
               1,
               2,
-              1
+              1,
+              0
             ],
             "actores_60d": {
               "Claude": 46,
@@ -189,24 +189,24 @@
           "registro": [],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              0,
               0,
               0,
               18,
               4,
               7,
               7,
-              7
+              7,
+              0
             ],
             "actores_60d": {
               "Claude": 22,
@@ -268,17 +268,17 @@
           ],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              5,
+              0,
               0,
               0,
               0,
@@ -340,17 +340,17 @@
           ],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              8,
+              0,
               0,
               0,
               0,
@@ -377,17 +377,17 @@
           "registro": [],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              5,
+              0,
               0,
               0,
               0,
@@ -413,17 +413,17 @@
           "registro": [],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              5,
+              0,
               0,
               0,
               0,
@@ -449,17 +449,17 @@
           "registro": [],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              8,
+              0,
               0,
               0,
               0,
@@ -546,24 +546,24 @@
           ],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              9,
               21,
               10,
               1,
               2,
               0,
               8,
-              5
+              5,
+              0
             ],
             "actores_60d": {
               "Claude": 54,
@@ -661,22 +661,22 @@
           ],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              9,
               33,
               1,
               4,
               0,
               1,
+              0,
               0,
               0
             ],
@@ -752,24 +752,24 @@
           ],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              0,
               16,
               12,
               1,
               0,
               2,
               1,
-              1
+              1,
+              0
             ],
             "actores_60d": {
               "GitHub Actions": 3,
@@ -843,23 +843,23 @@
           ],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              0,
               7,
               1,
               1,
               0,
               0,
               0,
+              1,
               1
             ],
             "actores_60d": {
@@ -933,24 +933,24 @@
           ],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              0,
               46,
               28,
               8,
               6,
               5,
               10,
-              7
+              7,
+              0
             ],
             "actores_60d": {
               "GitHub Actions": 57,
@@ -989,18 +989,18 @@
           ],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              0,
               4,
+              0,
               0,
               0,
               0,
@@ -1080,21 +1080,21 @@
           ],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              0,
               1,
               17,
               4,
               1,
+              0,
               0,
               0,
               0
@@ -1172,23 +1172,23 @@
           ],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              0,
               21,
               5,
               0,
               0,
               0,
               1,
+              0,
               0
             ],
             "actores_60d": {
@@ -1214,14 +1214,14 @@
           "registro": [],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
               0,
@@ -1259,17 +1259,17 @@
           "registro": [],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              16,
+              0,
               0,
               0,
               0,
@@ -1339,20 +1339,20 @@
           ],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              8,
               0,
               1,
               1,
+              0,
               0,
               0,
               0,
@@ -1387,24 +1387,24 @@
           "registro": [],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              5,
               0,
               0,
               0,
               5,
               2,
               46,
-              19
+              19,
+              0
             ],
             "actores_60d": {
               "GitHub Actions": 13,
@@ -1431,20 +1431,20 @@
           ],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
               0,
               0,
-              0,
               1,
+              0,
               0,
               0,
               0,
@@ -1478,18 +1478,18 @@
           "registro": [],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              5,
               3,
+              0,
               0,
               0,
               0,
@@ -1515,24 +1515,24 @@
           "registro": [],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              0,
               8,
               4,
               2,
               0,
               0,
               4,
-              1
+              1,
+              0
             ],
             "actores_60d": {
               "Claude": 12,
@@ -1602,24 +1602,24 @@
           ],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              0,
               20,
               2,
               2,
               2,
               2,
               0,
-              12
+              12,
+              0
             ],
             "actores_60d": {
               "Claude": 36,
@@ -1640,18 +1640,18 @@
           "registro": [],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              0,
               1,
+              0,
               0,
               0,
               0,
@@ -1676,18 +1676,18 @@
           "registro": [],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              0,
               1,
+              0,
               0,
               0,
               0,
@@ -1712,20 +1712,20 @@
           "registro": [],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
               0,
               0,
-              0,
               8,
+              0,
               0,
               0,
               0,
@@ -1796,20 +1796,20 @@
           ],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              0,
               14,
               0,
               1,
+              0,
               0,
               0,
               0,
@@ -1882,20 +1882,20 @@
           ],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              0,
               24,
               0,
               1,
+              0,
               0,
               0,
               0,
@@ -1968,24 +1968,24 @@
           ],
           "actividad": {
             "semanas": [
-              "2026-11-02",
               "2026-11-09",
               "2026-11-16",
               "2026-11-23",
               "2026-11-30",
               "2026-12-07",
               "2026-12-14",
-              "2026-12-21"
+              "2026-12-21",
+              "2026-12-28"
             ],
             "commits": [
-              0,
               27,
               1,
               1,
               8,
               0,
               0,
-              26
+              26,
+              0
             ],
             "actores_60d": {
               "Claude": 36,
@@ -2423,18 +2423,18 @@
     "cerebros": {
       "castorena": {
         "semanas": [
-          113,
           29,
           19,
           78,
           68,
           127,
           65,
-          60
+          60,
+          1
         ],
-        "esta_semana": 60,
-        "semana_pasada": 65,
-        "dias_sin_movimiento": -1,
+        "esta_semana": 1,
+        "semana_pasada": 60,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2442,7 +2442,7 @@
       },
       "milla-abogados": {
         "semanas": [
-          31,
+          0,
           0,
           0,
           0,
@@ -2453,7 +2453,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 0,
-        "dias_sin_movimiento": 53,
+        "dias_sin_movimiento": 54,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2461,18 +2461,18 @@
       },
       "accion-tlalnepantla": {
         "semanas": [
-          9,
           21,
           10,
           1,
           2,
           0,
           8,
-          5
+          5,
+          0
         ],
-        "esta_semana": 5,
-        "semana_pasada": 8,
-        "dias_sin_movimiento": 3,
+        "esta_semana": 0,
+        "semana_pasada": 5,
+        "dias_sin_movimiento": 4,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 1,
@@ -2480,18 +2480,18 @@
       },
       "contenido-y-video": {
         "semanas": [
-          9,
           128,
           64,
           18,
           7,
           8,
           12,
-          9
+          9,
+          1
         ],
-        "esta_semana": 9,
-        "semana_pasada": 12,
-        "dias_sin_movimiento": -1,
+        "esta_semana": 1,
+        "semana_pasada": 9,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 6,
@@ -2499,10 +2499,10 @@
       },
       "estudio": {
         "semanas": [
-          24,
           0,
           1,
           1,
+          0,
           0,
           0,
           0,
@@ -2510,7 +2510,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 0,
-        "dias_sin_movimiento": 32,
+        "dias_sin_movimiento": 33,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2518,18 +2518,18 @@
       },
       "productos": {
         "semanas": [
-          5,
           0,
           0,
           1,
           5,
           2,
           46,
-          19
+          19,
+          0
         ],
-        "esta_semana": 19,
-        "semana_pasada": 46,
-        "dias_sin_movimiento": 0,
+        "esta_semana": 0,
+        "semana_pasada": 19,
+        "dias_sin_movimiento": 1,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2537,18 +2537,18 @@
       },
       "herramientas": {
         "semanas": [
-          5,
           33,
           6,
           12,
           2,
           2,
           4,
-          13
+          13,
+          0
         ],
-        "esta_semana": 13,
-        "semana_pasada": 4,
-        "dias_sin_movimiento": 0,
+        "esta_semana": 0,
+        "semana_pasada": 13,
+        "dias_sin_movimiento": 1,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 1,
@@ -2556,18 +2556,18 @@
       },
       "sitios-web": {
         "semanas": [
-          0,
           65,
           1,
           3,
           8,
           0,
           0,
-          26
+          26,
+          0
         ],
-        "esta_semana": 26,
-        "semana_pasada": 0,
-        "dias_sin_movimiento": 2,
+        "esta_semana": 0,
+        "semana_pasada": 26,
+        "dias_sin_movimiento": 3,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 1,
@@ -2575,24 +2575,24 @@
       }
     },
     "semanas": [
-      "2026-11-02",
       "2026-11-09",
       "2026-11-16",
       "2026-11-23",
       "2026-11-30",
       "2026-12-07",
       "2026-12-14",
-      "2026-12-21"
+      "2026-12-21",
+      "2026-12-28"
     ],
     "commits_por_semana": [
-      196,
       276,
       101,
       114,
       92,
       139,
       135,
-      132
+      132,
+      2
     ],
     "actores_60d": {
       "Claude": 926,
@@ -2605,36 +2605,36 @@
         "nombre": "Renovación de la conexión Claude–box",
         "fecha": "2027-01-07",
         "nota": "Intento automático mensual; si Google pide verificación, Emi la aprueba en el iPhone.",
-        "dias": 11
+        "dias": 10
       },
       {
         "nombre": "Token de GitHub «MATRIZ lectura»",
         "fecha": "2027-02-09",
         "nota": "Regenerarlo y guardarlo en el secreto MATRIZ_TOKEN.",
-        "dias": 44
+        "dias": 43
       },
       {
         "nombre": "Token de GitHub «MATRIZ escritura» (edición desde el panel)",
         "fecha": "2027-11-12",
         "nota": "Solo lianfixx/MATRIZ, Contents lectura y escritura. Regenerarlo y guardarlo en el secreto MATRIZ_ESCRITURA; si vence, el panel se ve pero no edita.",
-        "dias": 320
+        "dias": 319
       },
       {
         "nombre": "Llave de GitHub «Matriz administración (Claude)»",
         "fecha": "2027-11-12",
         "nota": "En la computadora virtual (~/.config/matriz/github-admin). Secretos, variables y workflows de los repositorios de Emi; no lee código. Regenerarla en GitHub con los mismos permisos.",
-        "dias": 320
+        "dias": 319
       },
       {
         "nombre": "Llave de Cloudflare «Matriz administración (Claude)»",
         "fecha": "2027-11-12",
         "nota": "En la computadora virtual (~/.config/matriz/cloudflare-admin). Solo «Tokens de API: Editar». Regenerarla con la plantilla «Crear tokens adicionales».",
-        "dias": 320
+        "dias": 319
       }
     ]
   },
   "guardian": {
-    "fecha": "2026-12-27",
+    "fecha": "2026-12-28",
     "puntaje": 41,
     "veredicto": "En riesgo",
     "chequeos": {
@@ -2721,10 +2721,6 @@
       }
     },
     "historial": [
-      {
-        "fecha": "2026-11-28",
-        "puntaje": 41
-      },
       {
         "fecha": "2026-11-29",
         "puntaje": 41
@@ -2840,15 +2836,19 @@
       {
         "fecha": "2026-12-27",
         "puntaje": 41
+      },
+      {
+        "fecha": "2026-12-28",
+        "puntaje": 41
       }
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-27T21:50:50-0600",
+    "revisado": "2026-12-28T00:03:33-0600",
     "resumen": {
-      "ok": 26,
+      "ok": 25,
       "pendiente": 1,
-      "atencion": 1,
+      "atencion": 2,
       "falla": 0
     },
     "chequeos": [
@@ -2884,7 +2884,7 @@
         "area": "Matriz",
         "nombre": "Inteligencia semanal (API)",
         "estado": "ok",
-        "detalle": "Su turno de hoy corrió bien.",
+        "detalle": "Su turno de ayer corrió bien.",
         "quien": ""
       },
       {
@@ -2975,7 +2975,7 @@
         "area": "Cerebro",
         "nombre": "Cierre diario del Cerebro",
         "estado": "ok",
-        "detalle": "Último cierre hoy.",
+        "detalle": "Último cierre ayer.",
         "quien": ""
       },
       {
@@ -3031,15 +3031,15 @@
         "area": "Paneles",
         "nombre": "Panel de la firma (carga de datos)",
         "estado": "ok",
-        "detalle": "Datos cargados ayer.",
+        "detalle": "Datos cargados el sábado 26/12.",
         "quien": ""
       },
       {
         "area": "Vencimientos",
-        "nombre": "Llaves y conexiones",
-        "estado": "ok",
-        "detalle": "Nada vence en los próximos 10 días.",
-        "quien": ""
+        "nombre": "Renovación de la conexión Claude–box",
+        "estado": "atencion",
+        "detalle": "Vence en 10 día(s), el 07/01/2027.",
+        "quien": "emi"
       },
       {
         "area": "Claude",

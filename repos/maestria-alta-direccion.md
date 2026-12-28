@@ -3,7 +3,6 @@ tipo: "repo"
 cerebro: "Estudio"
 visibilidad: "privado"
 ultimo_cambio: 2026-11-07
-commits_8_semanas: 16
 github: "https://github.com/lianfixx/maestria-alta-direccion"
 tags:
   - "repo"

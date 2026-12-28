@@ -4,7 +4,7 @@ cerebro: "Castorena"
 visibilidad: "público"
 ultimo_cambio: 2026-12-22
 skills: 1
-commits_8_semanas: 47
+commits_8_semanas: 37
 github: "https://github.com/lianfixx/dof-juridico-monitor"
 tags:
   - "repo"

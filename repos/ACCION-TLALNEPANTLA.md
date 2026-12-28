@@ -4,7 +4,7 @@ cerebro: "Acción Tlalnepantla"
 visibilidad: "público"
 ultimo_cambio: 2026-12-24
 skills: 0
-commits_8_semanas: 56
+commits_8_semanas: 47
 ultimo_agente: "Claude (claude-opus-5-6)"
 pendiente: "los documentos originales de La ruta no se suben porque este repositorio es público. Emi decide si lo vuelve privado o si les da un lugar aparte. No se publicó nada nuevo en los sitios."
 github: "https://github.com/lianfixx/ACCION-TLALNEPANTLA-"

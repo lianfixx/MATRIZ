@@ -3,7 +3,6 @@ tipo: "repo"
 cerebro: "MILLA ABOGADOS"
 visibilidad: "privado"
 ultimo_cambio: 2026-11-04
-commits_8_semanas: 5
 github: "https://github.com/lianfixx/impulso-libre"
 tags:
   - "repo"

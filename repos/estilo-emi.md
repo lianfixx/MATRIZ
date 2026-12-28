@@ -3,7 +3,7 @@ tipo: "repo"
 cerebro: "Herramientas"
 visibilidad: "privado"
 ultimo_cambio: 2026-11-12
-commits_8_semanas: 8
+commits_8_semanas: 3
 github: "https://github.com/lianfixx/estilo-emi"
 tags:
   - "repo"

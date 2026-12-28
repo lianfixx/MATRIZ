@@ -1,10 +1,10 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-27T21:50:50-0600",
+ "revisado": "2026-12-28T00:03:33-0600",
  "resumen": {
-  "ok": 26,
+  "ok": 25,
   "pendiente": 1,
-  "atencion": 1,
+  "atencion": 2,
   "falla": 0
  },
  "chequeos": [
@@ -49,7 +49,7 @@
    "area": "Matriz",
    "nombre": "Inteligencia semanal (API)",
    "estado": "ok",
-   "detalle": "Su turno de hoy corrió bien.",
+   "detalle": "Su turno de ayer corrió bien.",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
@@ -166,7 +166,7 @@
    "area": "Cerebro",
    "nombre": "Cierre diario del Cerebro",
    "estado": "ok",
-   "detalle": "Último cierre hoy.",
+   "detalle": "Último cierre ayer.",
    "quien": "",
    "desde": "2026-12-14T07:09"
   },
@@ -238,18 +238,18 @@
    "area": "Paneles",
    "nombre": "Panel de la firma (carga de datos)",
    "estado": "ok",
-   "detalle": "Datos cargados ayer.",
+   "detalle": "Datos cargados el sábado 26/12.",
    "quien": "",
    "desde": "2026-12-14T07:42"
   },
   {
-   "id": "vencimientos",
+   "id": "vence-0",
    "area": "Vencimientos",
-   "nombre": "Llaves y conexiones",
-   "estado": "ok",
-   "detalle": "Nada vence en los próximos 10 días.",
-   "quien": "",
-   "desde": "2026-12-10T17:34"
+   "nombre": "Renovación de la conexión Claude–box",
+   "estado": "atencion",
+   "detalle": "Vence en 10 día(s), el 07/01/2027.",
+   "quien": "emi",
+   "desde": "2026-12-28T00:03"
   },
   {
    "id": "rutinas",
@@ -271,9 +271,10 @@
  "aviso": {
   "numero": 11,
   "ids": [
-   "rutinas"
+   "rutinas",
+   "vence-0"
   ],
-  "huella": "47084c2b7655bbb2"
+  "huella": "98e17c6316024dce"
  },
  "decisiones": [
   {

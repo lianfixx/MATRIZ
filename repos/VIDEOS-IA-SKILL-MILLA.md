@@ -4,7 +4,7 @@ cerebro: "Contenido y video"
 visibilidad: "público"
 ultimo_cambio: 2026-12-11
 skills: 4
-commits_8_semanas: 48
+commits_8_semanas: 39
 ultimo_agente: "Claude Code (subagente en una sesión en la nube; modelo Claude Opus 5.5)"
 pendiente: "Emi agrega los secretos `ANTHROPIC_API_KEY` y `APIFY_TOKEN`; activa «Allow GitHub Actions to create and approve pull requests» si quiere que el PR lo abra Actions; agrega este repositorio con escritura a las fuentes de la tarea programada (el 30/11/2026 no pudo subir `radar/2026-S49`: 403); pega el párrafo de `docs/relevo-api.md` en la tarea y, de preferencia, la mueve a una hora después de la API. Primera prueba: correr el workflow en modo seco."
 github: "https://github.com/lianfixx/VIDEOS-IA-SKILL-MILLA"

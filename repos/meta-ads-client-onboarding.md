@@ -3,7 +3,6 @@ tipo: "repo"
 cerebro: "MILLA ABOGADOS"
 visibilidad: "privado"
 ultimo_cambio: 2026-11-04
-commits_8_semanas: 8
 github: "https://github.com/lianfixx/meta-ads-client-onboarding"
 tags:
   - "repo"
