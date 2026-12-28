@@ -1,5 +1,13 @@
 # Cambios
 
+## 2026-12-27 · Revisión semanal de la IA (API)
+
+- Agente: GitHub Actions · API de Claude (claude-sonnet-5-5)
+- Solicitud: Emi, 23/11/2026: retroalimentación semanal y propuesta de clasificación con la API.
+- Cambios: `revisiones/2026-12-27-ia.md` y `.json`. Solo propone; no cambia la configuración.
+- Verificación: 7 puntos comprobados contra la bitácora, 0 descartados. Costo: USD 0.0273.
+- Pendiente: la revisión semanal de Claude decide qué aplicar.
+
 ## 2026-12-21 · El vigilante dice en su bitácora dónde no pudo ver los PR
 
 - Agente: Claude Code (hilo de auditoría técnica en Claude Duet, canal indep-castorena)
