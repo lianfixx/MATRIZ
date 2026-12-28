@@ -1,6 +1,6 @@
 {
  "formato": "rutinas-v1",
- "revisado": "2026-12-27T19:52:06-0600",
+ "revisado": "2026-12-28T07:52:07-0600",
  "rutinas": [
   {
    "nombre": "Actualizar entorno Cloudflare",
@@ -17,7 +17,7 @@
   {
    "nombre": "Bandeja de MILLA",
    "horario": "L-V 07:13 y 16:13",
-   "ultima": "2026-12-25",
+   "ultima": "2026-12-28",
    "resultado": "ok"
   },
   {
@@ -59,7 +59,7 @@
   {
    "nombre": "Radar semanal de tendencias de video",
    "horario": "Dom 21:23",
-   "ultima": "2026-12-20",
+   "ultima": "2026-12-27",
    "resultado": "ok"
   },
   {
@@ -71,7 +71,7 @@
   {
    "nombre": "Revisión semanal de la Matriz",
    "horario": "Dom 20:13",
-   "ultima": "2026-12-20",
+   "ultima": "2026-12-27",
    "resultado": "ok"
   },
   {
@@ -155,7 +155,7 @@
   {
    "nombre": "Vigilante · relevo",
    "horario": "Diario 07:50 y 19:50",
-   "ultima": "2026-12-27",
+   "ultima": "2026-12-28",
    "resultado": "ok"
   },
   {
