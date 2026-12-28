@@ -1404,10 +1404,10 @@
               2,
               46,
               19,
-              1
+              2
             ],
             "actores_60d": {
-              "GitHub Actions": 14,
+              "GitHub Actions": 15,
               "Claude": 64
             }
           }
@@ -2525,9 +2525,9 @@
           2,
           46,
           19,
-          1
+          2
         ],
-        "esta_semana": 1,
+        "esta_semana": 2,
         "semana_pasada": 19,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2592,12 +2592,12 @@
       139,
       135,
       132,
-      9
+      10
     ],
     "actores_60d": {
       "Claude": 931,
       "Emi": 151,
-      "GitHub Actions": 98,
+      "GitHub Actions": 99,
       "ChatGPT · Codex": 36
     },
     "vencimientos": [
@@ -2844,7 +2844,7 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-28T13:20:50-0600",
+    "revisado": "2026-12-28T17:24:46-0600",
     "resumen": {
       "ok": 25,
       "pendiente": 1,
@@ -3031,7 +3031,7 @@
         "area": "Paneles",
         "nombre": "Panel de la firma (carga de datos)",
         "estado": "ok",
-        "detalle": "Datos cargados ayer.",
+        "detalle": "Datos cargados hoy.",
         "quien": ""
       },
       {
