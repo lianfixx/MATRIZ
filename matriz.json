@@ -2844,11 +2844,11 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-28T00:03:33-0600",
+    "revisado": "2026-12-28T02:10:51-0600",
     "resumen": {
-      "ok": 25,
+      "ok": 24,
       "pendiente": 1,
-      "atencion": 2,
+      "atencion": 3,
       "falla": 0
     },
     "chequeos": [
@@ -2918,9 +2918,9 @@
       {
         "area": "Cerebro",
         "nombre": "Integración de tareas programadas (Cerebro)",
-        "estado": "ok",
-        "detalle": "Su última corrida terminó bien.",
-        "quien": ""
+        "estado": "atencion",
+        "detalle": "El vigilante no pudo evaluar esto (IncompleteRead).",
+        "quien": "relevo"
       },
       {
         "area": "Cerebro",
