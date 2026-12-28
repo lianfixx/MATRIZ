@@ -1,5 +1,13 @@
 # Cambios
 
+## 2026-12-27 · Revisión semanal de la Matriz
+
+- Agente: Claude Code (ejecución programada)
+- Solicitud: Emi, 11/11/2026: revisar la Matriz todas las semanas (docs/REVISION_SEMANAL.md).
+- Cambios: `revisiones/2026-12-27.md`; `inventario.json` con la última corrida y el resultado de cada tarea programada, la tarea nueva «Bandeja de MILLA», la copia pausada de «Vigilante · relevo», la skill `canal-emi` (sin repositorio) y `revisado` al 27/12. Sin cambios en `matriz.config.json`: los dos repositorios privados nuevos siguen sin cerebro hasta que Emi lo diga.
+- Verificación: tareas contra el latido de «Vigilante · relevo» de hoy (19:52) y `list_triggers`; skills instaladas contra los repositorios a los que llega esta sesión; corridas de «Actualizar la Matriz» desde el 21/12; saldo del box en su facturación.
+- Pendiente: decisiones de Emi en el informe (cerebro de dos repositorios, rehacer tres tareas que no dejan cambios, reinstalar tres skills, repositorio de `canal-emi`, saldo del box).
+
 ## 2026-12-27 · Revisión semanal de la IA (API)
 
 - Agente: GitHub Actions · API de Claude (claude-sonnet-5-5)

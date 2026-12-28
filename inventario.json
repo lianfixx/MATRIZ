@@ -1,6 +1,6 @@
 {
   "_doc": "Inventario que no vive en los repositorios: tareas programadas y skills instaladas en Claude. Lo actualiza la revisión semanal (docs/REVISION_SEMANAL.md). Solo nombres, horarios y resultados: nunca el texto de las tareas, datos de clientes ni secretos. Horarios en hora del centro de México.",
-  "revisado": "2026-12-20",
+  "revisado": "2026-12-27",
   "tareas": [
     {
       "nombre": "Actualizar la Matriz (GitHub Actions)",
@@ -22,7 +22,7 @@
       "repo": "MATRIZ",
       "horario": "Domingos 20:13",
       "estado": "activa",
-      "ultima_corrida": "2026-12-20",
+      "ultima_corrida": "2026-12-27",
       "resultado": "bien"
     },
     {
@@ -31,8 +31,8 @@
       "repo": "MATRIZ",
       "horario": "Diario 07:50 y 19:50",
       "estado": "activa",
-      "resultado": "bien: deja su latido dos veces al día desde el 14/12",
-      "ultima_corrida": "2026-12-20"
+      "resultado": "bien: deja su latido dos veces al día",
+      "ultima_corrida": "2026-12-27"
     },
     {
       "nombre": "Vigilante · relevo (anterior, reemplazada el 14/12)",
@@ -44,12 +44,21 @@
       "resultado": "falló: corría sin alcanzar los repositorios y nunca dejó su latido"
     },
     {
+      "nombre": "Vigilante · relevo (copia pausada del 14/12)",
+      "cerebro": "matriz",
+      "repo": "MATRIZ",
+      "horario": "Diario 07:50 y 19:50",
+      "estado": "pausada (la reemplaza la activa del 14/12)",
+      "ultima_corrida": "2026-12-15",
+      "resultado": "bien; se pausó el 15/12"
+    },
+    {
       "nombre": "Guardián · relevo si falla la API (suscripción)",
       "cerebro": "matriz",
       "repo": "MATRIZ",
       "horario": "Diario 12:53",
       "estado": "activa",
-      "ultima_corrida": "2026-12-20",
+      "ultima_corrida": "2026-12-27",
       "resultado": "bien"
     },
     {
@@ -58,7 +67,7 @@
       "repo": "Cerebro-Castorena-",
       "horario": "Diario 18:43",
       "estado": "activa",
-      "ultima_corrida": "2026-12-20",
+      "ultima_corrida": "2026-12-27",
       "resultado": "bien"
     },
     {
@@ -67,7 +76,7 @@
       "repo": "INDEP",
       "horario": "Lunes a viernes, cada hora de 09:04 a 17:04",
       "estado": "activa",
-      "ultima_corrida": "2026-12-18",
+      "ultima_corrida": "2026-12-25",
       "resultado": "bien"
     },
     {
@@ -76,7 +85,7 @@
       "repo": "INDEP",
       "horario": "Lunes a viernes 10:41",
       "estado": "activa",
-      "ultima_corrida": "2026-12-18",
+      "ultima_corrida": "2026-12-25",
       "resultado": "bien"
     },
     {
@@ -85,7 +94,7 @@
       "repo": "INDEP",
       "horario": "Lunes a viernes 12:47 y 18:47",
       "estado": "activa",
-      "ultima_corrida": "2026-12-18",
+      "ultima_corrida": "2026-12-25",
       "resultado": "bien"
     },
     {
@@ -94,7 +103,7 @@
       "repo": "dof-juridico-monitor",
       "horario": "Lunes y miércoles 19:17 y 20:17",
       "estado": "activa",
-      "ultima_corrida": "2026-12-16",
+      "ultima_corrida": "2026-12-23",
       "resultado": "bien"
     },
     {
@@ -103,7 +112,7 @@
       "repo": "dof-juridico-monitor",
       "horario": "Lunes y miércoles 21:41",
       "estado": "activa",
-      "ultima_corrida": "2026-12-16",
+      "ultima_corrida": "2026-12-23",
       "resultado": "bien"
     },
     {
@@ -112,7 +121,7 @@
       "repo": "dof-juridico-monitor",
       "horario": "Martes 05:50",
       "estado": "activa",
-      "ultima_corrida": "2026-12-15",
+      "ultima_corrida": "2026-12-22",
       "resultado": "bien"
     },
     {
@@ -121,7 +130,7 @@
       "repo": "dof-juridico-monitor",
       "horario": "Jueves 06:05",
       "estado": "activa",
-      "ultima_corrida": "2026-12-17",
+      "ultima_corrida": "2026-12-24",
       "resultado": "bien"
     },
     {
@@ -130,7 +139,7 @@
       "repo": "dof-juridico-monitor",
       "horario": "Martes y jueves 11:23",
       "estado": "activa",
-      "ultima_corrida": "2026-12-17",
+      "ultima_corrida": "2026-12-24",
       "resultado": "bien"
     },
     {
@@ -139,7 +148,7 @@
       "repo": "dof-juridico-monitor",
       "horario": "Viernes 15:37",
       "estado": "activa",
-      "ultima_corrida": "2026-12-18",
+      "ultima_corrida": "2026-12-25",
       "resultado": "bien"
     },
     {
@@ -170,12 +179,21 @@
       "resultado": "bien"
     },
     {
+      "nombre": "Bandeja de MILLA",
+      "cerebro": "milla-abogados",
+      "repo": "millabogados",
+      "horario": "Lunes a viernes 07:13 y 16:13",
+      "estado": "activa",
+      "ultima_corrida": "2026-12-25",
+      "resultado": "bien (corrida al crearla el 25/12; su primer turno normal es el 28/12)"
+    },
+    {
       "nombre": "Revisión semanal del algoritmo de X (x-viral)",
       "cerebro": "contenido-y-video",
       "repo": "X",
       "horario": "Lunes 12:47",
       "estado": "activa",
-      "ultima_corrida": "2026-12-14",
+      "ultima_corrida": "2026-12-21",
       "resultado": "bien"
     },
     {
@@ -184,7 +202,7 @@
       "repo": "HISTORIAS-",
       "horario": "Domingos 18:47",
       "estado": "activa",
-      "ultima_corrida": "2026-12-20",
+      "ultima_corrida": "2026-12-27",
       "resultado": "bien"
     },
     {
@@ -193,8 +211,8 @@
       "repo": "VIDEOS-IA-SKILL-MILLA",
       "horario": "Domingos 21:23",
       "estado": "activa",
-      "ultima_corrida": "2026-12-14",
-      "resultado": "falló: corrió a mano el 14/12 y terminó, pero no dejó cambios en su repositorio; su turno de hoy es a las 21:23, después de esta revisión"
+      "ultima_corrida": "2026-12-20",
+      "resultado": "bien según el latido; esta revisión no alcanza su repositorio para comprobar que dejó cambios. Su turno de hoy (21:23) es posterior"
     },
     {
       "nombre": "Matriz de Redes · paquete semanal (y revisión mensual el primer domingo)",
@@ -202,8 +220,8 @@
       "repo": "REDES",
       "horario": "Domingos 19:47",
       "estado": "activa",
-      "ultima_corrida": "2026-12-20",
-      "resultado": "terminó, pero otra vez sin cambios en su repositorio (como el 14/12); revisar si su texto aún depende de add_repo"
+      "ultima_corrida": "2026-12-27",
+      "resultado": "terminó, pero por tercera semana sin cambios en su repositorio (14, 20 y 27/12); revisar si su texto aún depende de add_repo"
     },
     {
       "nombre": "Redes: analizar inspiración del panel",
@@ -211,7 +229,7 @@
       "repo": "REDES",
       "horario": "Diario 13:17 y 21:17",
       "estado": "activa",
-      "ultima_corrida": "2026-12-20",
+      "ultima_corrida": "2026-12-27",
       "resultado": "bien"
     },
     {
@@ -220,7 +238,7 @@
       "repo": "LinkedIn",
       "horario": "Lunes 13:19",
       "estado": "activa",
-      "ultima_corrida": "2026-12-14",
+      "ultima_corrida": "2026-12-21",
       "resultado": "bien"
     },
     {
@@ -229,7 +247,7 @@
       "repo": "selector-modelos",
       "horario": "Domingos 18:23",
       "estado": "activa",
-      "ultima_corrida": "2026-12-20",
+      "ultima_corrida": "2026-12-27",
       "resultado": "bien"
     },
     {
@@ -238,8 +256,8 @@
       "repo": "cloudfare",
       "horario": "Domingos 11:58",
       "estado": "activa",
-      "ultima_corrida": "2026-12-20",
-      "resultado": "terminó, pero sin cambios en su repositorio desde el 11/12 (como el 14/12); revisar si su texto aún depende de add_repo"
+      "ultima_corrida": "2026-12-27",
+      "resultado": "terminó, pero por tercera semana sin cambios propios en su repositorio (14, 20 y 27/12); lo del 25 y 26/12 lo escribió otra sesión; revisar si su texto aún depende de add_repo"
     },
     {
       "nombre": "Box · aviso de renovación de la conexión con Claude",
@@ -248,7 +266,7 @@
       "horario": "Días 5 y 8 de cada mes, 12:37",
       "estado": "activa",
       "ultima_corrida": "2026-12-08",
-      "resultado": "recuperada: el 8/12 se detuvo por el límite de uso; el box sí responde. Su próximo turno es el 5/1"
+      "resultado": "recuperada: el 8/12 se detuvo por el límite de uso; el box sí respondía. Su próximo turno es el 5/1"
     }
   ],
   "skills_instaladas": [
@@ -306,6 +324,11 @@
       "nombre": "x-viral",
       "cerebro": "contenido-y-video",
       "repo": "X"
+    },
+    {
+      "nombre": "canal-emi",
+      "cerebro": "contenido-y-video",
+      "repo": ""
     },
     {
       "nombre": "pizarras-de-estudio",
