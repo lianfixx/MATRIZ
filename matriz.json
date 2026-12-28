@@ -1502,7 +1502,7 @@
           "url": "https://github.com/lianfixx/selector-modelos",
           "visibilidad": "privado",
           "leido": true,
-          "ultimo_cambio": "2026-12-20",
+          "ultimo_cambio": "2026-12-27",
           "resumen": "",
           "skills": [],
           "protocolo": "",
@@ -1526,10 +1526,10 @@
               0,
               0,
               4,
-              0
+              1
             ],
             "actores_60d": {
-              "Claude": 11,
+              "Claude": 12,
               "Emi": 6,
               "ChatGPT · Codex": 1
             }
@@ -2515,11 +2515,11 @@
           2,
           2,
           4,
-          12
+          13
         ],
-        "esta_semana": 12,
+        "esta_semana": 13,
         "semana_pasada": 4,
-        "dias_sin_movimiento": 1,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 1,
@@ -2563,10 +2563,10 @@
       92,
       139,
       135,
-      131
+      132
     ],
     "actores_60d": {
-      "Claude": 923,
+      "Claude": 924,
       "Emi": 173,
       "GitHub Actions": 96,
       "ChatGPT · Codex": 36
