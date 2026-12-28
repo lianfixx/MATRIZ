@@ -57,7 +57,7 @@
           "url": "https://github.com/lianfixx/INDEP",
           "visibilidad": "privado",
           "leido": true,
-          "ultimo_cambio": "2026-12-26",
+          "ultimo_cambio": "2026-12-28",
           "resumen": "",
           "skills": [],
           "protocolo": "",
@@ -81,10 +81,10 @@
               92,
               46,
               45,
-              0
+              1
             ],
             "actores_60d": {
-              "Claude": 293,
+              "Claude": 294,
               "Emi": 62,
               "ChatGPT · Codex": 30
             }
@@ -2430,9 +2430,9 @@
           127,
           65,
           60,
-          1
+          2
         ],
-        "esta_semana": 1,
+        "esta_semana": 2,
         "semana_pasada": 60,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2592,10 +2592,10 @@
       139,
       135,
       132,
-      3
+      4
     ],
     "actores_60d": {
-      "Claude": 926,
+      "Claude": 927,
       "Emi": 171,
       "GitHub Actions": 97,
       "ChatGPT · Codex": 36
@@ -2844,7 +2844,7 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-28T02:19:39-0600",
+    "revisado": "2026-12-28T08:42:02-0600",
     "resumen": {
       "ok": 25,
       "pendiente": 1,
@@ -2933,7 +2933,7 @@
         "area": "INDEP",
         "nombre": "Lectura del boletín de la Junta (INDEP)",
         "estado": "ok",
-        "detalle": "Hoy todavía no toca; su última lectura fue el viernes 25/12 («sin_novedades»).",
+        "detalle": "Hoy todavía no toca; su última lectura fue hoy («sin_novedades»).",
         "quien": ""
       },
       {
