@@ -1,5 +1,5 @@
 {
-  "actualizada": "2026-12-28",
+  "actualizada": "2026-12-29",
   "propietario": "lianfixx",
   "panel": "https://matriz.milla-abogados.workers.dev",
   "cerebros": [
@@ -139,7 +139,7 @@
           "url": "https://github.com/lianfixx/dof-juridico-monitor",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-12-22",
+          "ultimo_cambio": "2026-12-29",
           "resumen": "",
           "skills": [
             {
@@ -168,10 +168,10 @@
               1,
               2,
               1,
-              0
+              1
             ],
             "actores_60d": {
-              "Claude": 46,
+              "Claude": 47,
               "ChatGPT · Codex": 1
             }
           },
@@ -2430,9 +2430,9 @@
           127,
           65,
           60,
-          14
+          15
         ],
-        "esta_semana": 14,
+        "esta_semana": 15,
         "semana_pasada": 60,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2453,7 +2453,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 0,
-        "dias_sin_movimiento": 54,
+        "dias_sin_movimiento": 55,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2472,7 +2472,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 5,
-        "dias_sin_movimiento": 4,
+        "dias_sin_movimiento": 5,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 1,
@@ -2491,7 +2491,7 @@
         ],
         "esta_semana": 3,
         "semana_pasada": 9,
-        "dias_sin_movimiento": -1,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 6,
@@ -2510,7 +2510,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 0,
-        "dias_sin_movimiento": 33,
+        "dias_sin_movimiento": 34,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2529,7 +2529,7 @@
         ],
         "esta_semana": 3,
         "semana_pasada": 20,
-        "dias_sin_movimiento": 0,
+        "dias_sin_movimiento": 1,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2548,7 +2548,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 13,
-        "dias_sin_movimiento": 1,
+        "dias_sin_movimiento": 2,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 1,
@@ -2567,7 +2567,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 26,
-        "dias_sin_movimiento": 3,
+        "dias_sin_movimiento": 4,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 1,
@@ -2592,10 +2592,10 @@
       139,
       135,
       133,
-      20
+      21
     ],
     "actores_60d": {
-      "Claude": 938,
+      "Claude": 939,
       "Emi": 151,
       "GitHub Actions": 103,
       "ChatGPT · Codex": 36
@@ -2605,36 +2605,36 @@
         "nombre": "Renovación de la conexión Claude–box",
         "fecha": "2027-01-07",
         "nota": "Intento automático mensual; si Google pide verificación, Emi la aprueba en el iPhone.",
-        "dias": 10
+        "dias": 9
       },
       {
         "nombre": "Token de GitHub «MATRIZ lectura»",
         "fecha": "2027-02-09",
         "nota": "Regenerarlo y guardarlo en el secreto MATRIZ_TOKEN.",
-        "dias": 43
+        "dias": 42
       },
       {
         "nombre": "Token de GitHub «MATRIZ escritura» (edición desde el panel)",
         "fecha": "2027-11-12",
         "nota": "Solo lianfixx/MATRIZ, Contents lectura y escritura. Regenerarlo y guardarlo en el secreto MATRIZ_ESCRITURA; si vence, el panel se ve pero no edita.",
-        "dias": 319
+        "dias": 318
       },
       {
         "nombre": "Llave de GitHub «Matriz administración (Claude)»",
         "fecha": "2027-11-12",
         "nota": "En la computadora virtual (~/.config/matriz/github-admin). Secretos, variables y workflows de los repositorios de Emi; no lee código. Regenerarla en GitHub con los mismos permisos.",
-        "dias": 319
+        "dias": 318
       },
       {
         "nombre": "Llave de Cloudflare «Matriz administración (Claude)»",
         "fecha": "2027-11-12",
         "nota": "En la computadora virtual (~/.config/matriz/cloudflare-admin). Solo «Tokens de API: Editar». Regenerarla con la plantilla «Crear tokens adicionales».",
-        "dias": 319
+        "dias": 318
       }
     ]
   },
   "guardian": {
-    "fecha": "2026-12-28",
+    "fecha": "2026-12-29",
     "puntaje": 41,
     "veredicto": "En riesgo",
     "chequeos": {
@@ -2698,7 +2698,7 @@
         "conteo": {
           "critico": 101,
           "alto": 183,
-          "bajo": 42
+          "bajo": 43
         },
         "por_que": "Expedientes, CURP, RFC, teléfonos o nombres de clientes en un repositorio público violan el secreto profesional y la protección de datos personales, aunque sea en un archivo viejo.",
         "como": "Saca el dato del archivo (o vuelve privado el repositorio) y agrega el nombre del cliente al secreto MATRIZ_RESERVADOS. Si estuvo en el historial de un repositorio público, considéralo visto."
@@ -2721,10 +2721,6 @@
       }
     },
     "historial": [
-      {
-        "fecha": "2026-11-29",
-        "puntaje": 41
-      },
       {
         "fecha": "2026-11-30",
         "puntaje": 41
@@ -2840,11 +2836,15 @@
       {
         "fecha": "2026-12-28",
         "puntaje": 41
+      },
+      {
+        "fecha": "2026-12-29",
+        "puntaje": 41
       }
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-28T22:38:37-0600",
+    "revisado": "2026-12-29T00:04:16-0600",
     "resumen": {
       "ok": 11,
       "pendiente": 1,
@@ -2863,14 +2863,14 @@
         "area": "DOF",
         "nombre": "Lector del DOF por API",
         "estado": "ok",
-        "detalle": "En su turno de hoy la API no corrió bien, pero el trabajo sí quedó hecho.",
+        "detalle": "En su turno de ayer la API no corrió bien, pero el trabajo sí quedó hecho.",
         "quien": ""
       },
       {
         "area": "Matriz",
         "nombre": "Inteligencia semanal (API)",
         "estado": "ok",
-        "detalle": "Su turno de ayer corrió bien.",
+        "detalle": "Su turno del domingo 27/12 corrió bien.",
         "quien": ""
       },
       {
@@ -2940,7 +2940,7 @@
         "area": "Vencimientos",
         "nombre": "Renovación de la conexión Claude–box",
         "estado": "atencion",
-        "detalle": "Vence en 10 día(s), el 07/01/2027.",
+        "detalle": "Vence en 9 día(s), el 07/01/2027.",
         "quien": "emi"
       },
       {
