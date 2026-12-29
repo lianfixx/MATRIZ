@@ -61,9 +61,9 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Estudio | 2 | 0 | 0 | 34 | 0 | 0 |
 | Productos | 2 | 3 | 20 | 1 | 0 | 0 |
 | Herramientas | 6 | 2 | 13 | 0 | 0 | 0 |
-| Sitios web | 3 | 3 | 26 | 0 | 0 | 0 |
+| Sitios web | 3 | 4 | 26 | 0 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 947, Emi 135, GitHub Actions 105, ChatGPT · Codex 36.
+Quién trabajó en los últimos 60 días (commits): Claude 948, Emi 135, GitHub Actions 105, ChatGPT · Codex 36.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -286,8 +286,8 @@ Sitios web de Emi ya publicados que se recuperan y mantienen: su página persona
   - Último: 25 nov 2026 · Control automático entre IA (registro y secretos) · claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)
 - **vicente-diablo** (público) · https://github.com/lianfixx/vicente-diablo · último cambio 29 dic 2026
   - Sitio de Vicente Diablo, músico de Puerto Escondido. Sirve para dejarle una propina, conocer su música y contratarlo.
-  - Último: 29 dic 2026 · Página para negocios, cobros completos y cuestionario · Claude Code
-  - Pendiente: que Stripe confirme por escrito que acepta cobrar por encargo del músico, o una cuenta a nombre de Vicente; sus respuestas, sus precios, su domicilio y quién pone el sonido; y encender los cobros. Las noches fijas necesitan otro modelo de contrato.
+  - Último: 29 dic 2026 · Segunda revisión: arreglos después de publicar · Claude Code
+  - Pendiente: si una devolución falla en el banco del cliente, el panel no lo dice; se ve en Stripe. Es poco frecuente. Lo demás, en las entradas siguientes.
 
 ### Skills instaladas en Claude
 
