@@ -168,10 +168,10 @@
               1,
               2,
               1,
-              1
+              2
             ],
             "actores_60d": {
-              "Claude": 47,
+              "Claude": 48,
               "ChatGPT · Codex": 1
             }
           },
@@ -2430,9 +2430,9 @@
           127,
           65,
           60,
-          15
+          16
         ],
-        "esta_semana": 15,
+        "esta_semana": 16,
         "semana_pasada": 60,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2592,10 +2592,10 @@
       139,
       135,
       133,
-      23
+      24
     ],
     "actores_60d": {
-      "Claude": 941,
+      "Claude": 942,
       "Emi": 145,
       "GitHub Actions": 103,
       "ChatGPT · Codex": 36
