@@ -1,6 +1,6 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-28T17:24:46-0600",
+ "revisado": "2026-12-28T18:46:50-0600",
  "resumen": {
   "ok": 25,
   "pendiente": 1,
@@ -166,7 +166,7 @@
    "area": "Cerebro",
    "nombre": "Cierre diario del Cerebro",
    "estado": "ok",
-   "detalle": "Último cierre ayer.",
+   "detalle": "Último cierre hoy.",
    "quien": "",
    "desde": "2026-12-14T07:09"
   },
