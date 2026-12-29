@@ -24,13 +24,14 @@ La pausa vive en un solo lugar: el bloque `pausa` del cerebro en `matriz.config.
 3. **Interruptor de la Matriz.** Agregar `pausa` al cerebro.
 4. **Candado del repositorio.** En INDEP, `CONFIGURACION.json` → participantes en «pausado». En el Cerebro, `ESTADO.json` → `executor_current: null`. Así ninguna IA trabaja aunque alguien encienda la tarea por error.
 5. **Skill.** Bloque «Estado» al inicio de su `SKILL.md`: en pausa, desde cuándo y qué no hacer.
-6. **Ficha e inventario.** `cierres/<trabajo>.cierre.json` e `inventario.json` al día, y entrada en `CHANGELOG.md`.
+6. **Puentes y conectores propios.** Un puente de correo o de datos que solo servía a ese trabajo se despublica sin borrarlo (en un Worker, `workers_dev = false` y volver a desplegar). Se comprueba que su dirección ya no responde y que los demás siguen bien.
+7. **Ficha e inventario.** `cierres/<trabajo>.cierre.json` e `inventario.json` al día, y entrada en `CHANGELOG.md`.
 
 Las llaves y los topes de la API no se tocan: sin corridas no gastan.
 
 ## Reactivar
 
-Los mismos seis pasos al revés, empezando por el candado y terminando con las tareas programadas. Antes de encender, comprobar el hueco: qué boletines, tablas o fechas pasaron durante la pausa. Lo que no se vigiló se dice como tal; nunca se presenta como revisado.
+Los mismos siete pasos al revés, empezando por el candado y terminando con las tareas programadas. Antes de encender, comprobar el hueco: qué boletines, tablas o fechas pasaron durante la pausa. Lo que no se vigiló se dice como tal; nunca se presenta como revisado.
 
 ## Pasarlo a un trabajo nuevo
 
@@ -50,4 +51,4 @@ La skill no se hace de nuevo: cambia de nombre y de datos.
 | `panel-firma` | Panel de asuntos del despacho nuevo |
 | `correo-castorena` | Correo del trabajo nuevo |
 | `escritos-juridicos-castorena` | No corre sola ni gasta; sigue disponible y cambia de estilo con los modelos del lugar nuevo |
-| `dof-castorena` | Sigue activa; solo cambia el destinatario y las materias |
+| `dof-castorena` | Sigue activa, desde el 28/12/2026 solo para Emi. Para volver a escribirle a alguien se agrega `destinatario` y se ajustan las materias |

@@ -252,7 +252,7 @@
       "donde": "Correo del despacho; conector en tu IA",
       "accion": "entregar",
       "quien_puede": "solo tu",
-      "nota": "La cuenta es del despacho. El conector ya no aparecia en tu cuenta de Claude el 28 dic 2026; falta apagar su puente en Cloudflare."
+      "nota": "La cuenta es del despacho. El conector ya no aparecia en tu cuenta de Claude el 28 dic 2026; su puente en Cloudflare quedo apagado el 28 dic 2026, sin borrarse."
     },
     {
       "grupo": "correo",

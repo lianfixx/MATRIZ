@@ -1,5 +1,14 @@
 # Cambios
 
+## 2026-12-29 · Pausa de Castorena, segunda parte: puente de correo apagado y DOF solo para Emi
+
+- Agente: Claude Code (sesión en la nube con Emi, claude-opus-5-6)
+- Solicitud: Emi, 28/12/2026, en chat: que la IA apagara por su cuenta el puente de correo del despacho y que el DOF es «solo para mí justamente».
+- Cambios: la ficha `cierres/castorena.cierre.json` y la guía `PAUSAR_UN_TRABAJO.md` recogen el puente apagado; la guía suma el paso de puentes y conectores propios y dice para quién es hoy el DOF.
+- Fuera de este repositorio: el puente de correo quedó sin dirección pública en Cloudflare, sin borrarse; los demás sitios siguen respondiendo. La skill `dof-castorena` 1.7.0 ya no redacta nada para el Licenciado y las dos tareas de cierre tienen el texto nuevo.
+- Verificación: el puente responde 404 en sus tres rutas; el correo del DOF del 29/12/2026 llegó solo a Emi con el formato nuevo; `python3 -m unittest discover -s tools -p 'test_*.py'` y `python3 ia/test_guard.py`.
+- Pendiente: decisión de Emi sobre la visibilidad de los repositorios públicos del trabajo.
+
 ## 2026-12-29 · Estándar de páginas, segunda vuelta: la idea, los textos, la seguridad y el revisor
 
 - Agente: Claude Code (sesión en la nube con Emi)
