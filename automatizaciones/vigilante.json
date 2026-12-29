@@ -1,8 +1,8 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-28T21:20:44-0600",
+ "revisado": "2026-12-28T22:38:37-0600",
  "resumen": {
-  "ok": 25,
+  "ok": 11,
   "pendiente": 1,
   "atencion": 2,
   "falla": 0
@@ -23,24 +23,6 @@
    "nombre": "Lector del DOF por API",
    "estado": "ok",
    "detalle": "En su turno de hoy la API no corrió bien, pero el trabajo sí quedó hecho.",
-   "quien": "",
-   "desde": "2026-12-10T17:34"
-  },
-  {
-   "id": "indep-seguimiento",
-   "area": "INDEP",
-   "nombre": "Seguimiento INDEP por API",
-   "estado": "ok",
-   "detalle": "Su turno de hoy corrió bien.",
-   "quien": "",
-   "desde": "2026-12-10T17:34"
-  },
-  {
-   "id": "tfca",
-   "area": "INDEP",
-   "nombre": "Boletín TFCA por API",
-   "estado": "ok",
-   "detalle": "Su turno de hoy corrió bien.",
    "quien": "",
    "desde": "2026-12-10T17:34"
   },
@@ -70,105 +52,6 @@
    "detalle": "Sin corridas todavía.",
    "quien": "",
    "desde": "2026-12-22T10:50"
-  },
-  {
-   "id": "integrar-indep",
-   "area": "INDEP",
-   "nombre": "Integración de tareas programadas (INDEP)",
-   "estado": "ok",
-   "detalle": "Su última corrida terminó bien.",
-   "quien": "",
-   "desde": "2026-12-10T17:34"
-  },
-  {
-   "id": "precotejo",
-   "area": "INDEP",
-   "nombre": "Pre-cotejo de boletines",
-   "estado": "ok",
-   "detalle": "Su última corrida terminó bien.",
-   "quien": "",
-   "desde": "2026-12-10T17:34"
-  },
-  {
-   "id": "integrar-cerebro",
-   "area": "Cerebro",
-   "nombre": "Integración de tareas programadas (Cerebro)",
-   "estado": "ok",
-   "detalle": "Su última corrida terminó bien.",
-   "quien": "",
-   "desde": "2026-12-28T02:19"
-  },
-  {
-   "id": "hashes-cerebro",
-   "area": "Cerebro",
-   "nombre": "Auditoría de hashes del Cerebro",
-   "estado": "ok",
-   "detalle": "Su última corrida terminó bien.",
-   "quien": "",
-   "desde": "2026-12-16T19:54"
-  },
-  {
-   "id": "indep-estado",
-   "area": "INDEP",
-   "nombre": "Lectura del boletín de la Junta (INDEP)",
-   "estado": "ok",
-   "detalle": "Leyó hoy («sin_novedades»).",
-   "quien": "",
-   "desde": "2026-12-10T17:34"
-  },
-  {
-   "id": "indep-boletin",
-   "area": "INDEP",
-   "nombre": "Boletín de la Junta al corriente",
-   "estado": "ok",
-   "detalle": "Cotejado hasta la edición 219.",
-   "quien": "",
-   "desde": "2026-12-15T09:41"
-  },
-  {
-   "id": "tfca-estado",
-   "area": "INDEP",
-   "nombre": "Lectura del boletín del TFCA",
-   "estado": "ok",
-   "detalle": "Leyó hoy («sin_boletin»).",
-   "quien": "",
-   "desde": "2026-12-22T23:56"
-  },
-  {
-   "id": "indep-tablas",
-   "area": "INDEP",
-   "nombre": "Tablas de INDEP",
-   "estado": "ok",
-   "detalle": "Entrega 83 completa y sincronizada.",
-   "quien": "",
-   "desde": "2026-12-10T17:34"
-  },
-  {
-   "id": "indep-correo",
-   "area": "INDEP",
-   "nombre": "Correo diario de INDEP",
-   "estado": "ok",
-   "detalle": "El correo de la entrega del martes 15/12 consta como enviado y verificado.",
-   "quien": "",
-   "desde": "2026-12-10T17:34"
-  },
-  {
-   "id": "indep-reporte",
-   "area": "INDEP",
-   "nombre": "Reporte de expedientes INDEP",
-   "estado": "ok",
-   "detalle": "Regenerado hoy.",
-   "quien": "",
-   "desde": "2026-12-26T00:03"
-  },
-  {
-   "id": "cerebro-cierre",
-   "area": "Cerebro",
-   "nombre": "Cierre diario del Cerebro",
-   "estado": "ok",
-   "detalle": "Último cierre hoy.",
-   "quien": "",
-   "desde": "2026-12-14T07:09"
   },
   {
    "id": "guardian",
@@ -234,15 +117,6 @@
    "desde": "2026-12-16T17:33"
   },
   {
-   "id": "panel-firma",
-   "area": "Paneles",
-   "nombre": "Panel de la firma (carga de datos)",
-   "estado": "ok",
-   "detalle": "Datos cargados hoy.",
-   "quien": "",
-   "desde": "2026-12-14T07:42"
-  },
-  {
    "id": "vence-0",
    "area": "Vencimientos",
    "nombre": "Renovación de la conexión Claude–box",
@@ -278,12 +152,6 @@
  },
  "decisiones": [
   {
-   "id": "agenda-vencida",
-   "area": "INDEP",
-   "texto": "1 renglón de la agenda del reporte INDEP ya pasó su fecha. Falta confirmar si se hizo para actualizarlo o quitarlo.",
-   "desde": "2026-12-22"
-  },
-  {
    "id": "pr-dof-juridico-monitor",
    "area": "DOF · monitor",
    "texto": "3 propuestas de cambio (PR) abiertas esperan que las revises, las unas o las cierres.",
@@ -293,9 +161,15 @@
  "aviso_decisiones": {
   "numero": 12,
   "ids": [
-   "agenda-vencida",
    "pr-dof-juridico-monitor"
   ],
-  "huella": "178b1c47366b5a56"
- }
+  "huella": "622cbabe9e8e5369"
+ },
+ "en_pausa": [
+  {
+   "nombre": "Castorena",
+   "desde": "2026-12-28",
+   "detalle": "INDEP, boletines de la Junta y del TFCA, Cerebro y carga de datos del Panel de la firma. El DOF y el Semanario siguen activos."
+  }
+ ]
 }

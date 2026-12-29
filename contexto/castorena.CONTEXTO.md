@@ -6,7 +6,7 @@ generado: "tools/generar.py · no editar a mano: se reescribe cada día"
 
 # Contexto para cualquier IA · Castorena
 
-Soy Emi (Yohualli Emiliano García Milla). Este es el cerebro «Castorena» de mi Matriz General (https://github.com/lianfixx/MATRIZ · https://matriz.milla-abogados.workers.dev). Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP, escritos y monitor del DOF.
+Soy Emi (Yohualli Emiliano García Milla). Este es el cerebro «Castorena» de mi Matriz General (https://github.com/lianfixx/MATRIZ · https://matriz.milla-abogados.workers.dev). Castorena Abogados: matriz de expedientes, INDEP, escritos y monitor del DOF. En pausa desde el 28/12/2026; el monitor del DOF sigue activo.
 
 ## Cómo trabajar
 
@@ -51,10 +51,10 @@ Privado: pide acceso a Emi o usa un conector de GitHub con su sesión.
 
 ## Tareas programadas
 
-- Cierre diario matriz Castorena (Claude) · Diario 18:43 · última: 27 dic 2026, bien · repo `Cerebro-Castorena-`
-- INDEP seguimiento diario (Claude) · Lunes a viernes, cada hora de 09:04 a 17:04 · última: 25 dic 2026, bien · repo `INDEP`
-- Aviso boletines JFCA · Lunes a viernes 10:41 · última: 25 dic 2026, bien · repo `INDEP`
-- Boletín TFCA · reporte diario (INDEP Castorena) · Lunes a viernes 12:47 y 18:47 · última: 25 dic 2026, bien · repo `INDEP`
+- Cierre diario matriz Castorena (Claude) · Diario 18:43 · pausada (decisión de Emi, 28/12/2026) · última: 27 dic 2026, bien · repo `Cerebro-Castorena-`
+- INDEP seguimiento diario (Claude) · Lunes a viernes, cada hora de 09:04 a 17:04 · pausada (decisión de Emi, 28/12/2026) · última: 25 dic 2026, bien · repo `INDEP`
+- Aviso boletines JFCA · Lunes a viernes 10:41 · pausada (decisión de Emi, 28/12/2026) · última: 25 dic 2026, bien · repo `INDEP`
+- Boletín TFCA · reporte diario (INDEP Castorena) · Lunes a viernes 12:47 y 18:47 · pausada (decisión de Emi, 28/12/2026) · última: 25 dic 2026, bien · repo `INDEP`
 - DOF · lanzar el lector por API · Lunes y miércoles 19:17 y 20:17 · última: 23 dic 2026, bien · repo `dof-juridico-monitor`
 - DOF Castorena · lector nocturno (con relevo) · Lunes y miércoles 21:41 · última: 23 dic 2026, bien · repo `dof-juridico-monitor`
 - DOF Castorena · cierre martes (con relevo) · Martes 05:50 · última: 22 dic 2026, bien · repo `dof-juridico-monitor`

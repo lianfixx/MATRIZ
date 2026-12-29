@@ -16,7 +16,7 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 
 | Cerebro | Repos | Esta semana | Sin movimiento | Pendientes | Qué es |
 |---|---|---|---|---|---|
-| [[Castorena]] | 5 | 12 commits | -1 días | 0 | Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP, escritos y monitor del DOF. |
+| [[Castorena]] | 5 | 12 commits | -1 días | 0 | Castorena Abogados: matriz de expedientes, INDEP, escritos y monitor del DOF. En pausa desde el 28/12/2026; el monitor del DOF sigue activo. |
 | [[MILLA ABOGADOS]] | 5 | 0 commits | 54 días | 0 | El despacho de Emi: sitio, asesorías, monitoreo de expedientes, captación e Impulso Libre. |
 | [[Acción Tlalnepantla]] | 1 | 0 commits | 4 días | 0 | Acción Política Juvenil Tlalnepantla (PAN): sitio, formatos, eventos y materiales. |
 | [[Contenido y video]] | 8 | 3 commits | -1 días | 0 | Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio, X, Instagram, TikTok, LinkedIn, la matriz de redes (REDES) e historias de Instagram. |
@@ -54,7 +54,7 @@ La revisión semanal los asigna a su cerebro; si alguno es dudoso, le pregunta a
 
 ## Automatizaciones y skills
 
-25 tareas programadas activas y 22 skills instaladas en Claude · inventario revisado el 27 dic 2026.
+21 tareas programadas activas y 22 skills instaladas en Claude · inventario revisado el 27 dic 2026.
 
 Fallaron en su última corrida:
 

@@ -24,7 +24,7 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 
 | Cerebro | Qué es |
 |---|---|
-| Castorena | Castorena Abogados, el despacho donde trabaja. Matriz de expedientes, INDEP, escritos y monitor del DOF para el Lic. Castorena. |
+| Castorena | Castorena Abogados. Matriz de expedientes, INDEP, escritos y monitor del DOF. En pausa desde el 28/12/2026, salvo el monitor del DOF. |
 | MILLA ABOGADOS | Su propio despacho: sitio, asesorías, monitoreo de expedientes, captación e Impulso Libre. |
 | Acción Tlalnepantla | Acción Política Juvenil Tlalnepantla (PAN). |
 | Contenido y video | Videos estilo documental (Vox Studio), Pizarra Studio, MILLA Video Studio, X (@emilianomilla_) e historias de Instagram. |
@@ -83,7 +83,7 @@ Avisos: falló «Vigilante · relevo (anterior, reemplazada el 14/12)» (falló:
 
 ## Cerebro: Castorena
 
-Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP, escritos y monitor del DOF.
+Castorena Abogados: matriz de expedientes, INDEP, escritos y monitor del DOF. En pausa desde el 28/12/2026; el monitor del DOF sigue activo.
 
 ### Repositorios
 
@@ -95,10 +95,10 @@ Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP,
 
 ### Tareas programadas
 
-- Cierre diario matriz Castorena (Claude) · Diario 18:43 · última: 27 dic 2026, bien · repo `Cerebro-Castorena-`
-- INDEP seguimiento diario (Claude) · Lunes a viernes, cada hora de 09:04 a 17:04 · última: 25 dic 2026, bien · repo `INDEP`
-- Aviso boletines JFCA · Lunes a viernes 10:41 · última: 25 dic 2026, bien · repo `INDEP`
-- Boletín TFCA · reporte diario (INDEP Castorena) · Lunes a viernes 12:47 y 18:47 · última: 25 dic 2026, bien · repo `INDEP`
+- Cierre diario matriz Castorena (Claude) · Diario 18:43 · pausada (decisión de Emi, 28/12/2026) · última: 27 dic 2026, bien · repo `Cerebro-Castorena-`
+- INDEP seguimiento diario (Claude) · Lunes a viernes, cada hora de 09:04 a 17:04 · pausada (decisión de Emi, 28/12/2026) · última: 25 dic 2026, bien · repo `INDEP`
+- Aviso boletines JFCA · Lunes a viernes 10:41 · pausada (decisión de Emi, 28/12/2026) · última: 25 dic 2026, bien · repo `INDEP`
+- Boletín TFCA · reporte diario (INDEP Castorena) · Lunes a viernes 12:47 y 18:47 · pausada (decisión de Emi, 28/12/2026) · última: 25 dic 2026, bien · repo `INDEP`
 - DOF · lanzar el lector por API · Lunes y miércoles 19:17 y 20:17 · última: 23 dic 2026, bien · repo `dof-juridico-monitor`
 - DOF Castorena · lector nocturno (con relevo) · Lunes y miércoles 21:41 · última: 23 dic 2026, bien · repo `dof-juridico-monitor`
 - DOF Castorena · cierre martes (con relevo) · Martes 05:50 · última: 22 dic 2026, bien · repo `dof-juridico-monitor`

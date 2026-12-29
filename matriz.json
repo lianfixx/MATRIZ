@@ -6,7 +6,7 @@
     {
       "id": "castorena",
       "nombre": "Castorena",
-      "descripcion": "Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP, escritos y monitor del DOF.",
+      "descripcion": "Castorena Abogados: matriz de expedientes, INDEP, escritos y monitor del DOF. En pausa desde el 28/12/2026; el monitor del DOF sigue activo.",
       "repos": [
         {
           "nombre": "Cerebro-Castorena-",
@@ -2068,7 +2068,7 @@
         "cerebro": "castorena",
         "repo": "Cerebro-Castorena-",
         "horario": "Diario 18:43",
-        "estado": "activa",
+        "estado": "pausada (decisión de Emi, 28/12/2026)",
         "ultima_corrida": "2026-12-27",
         "resultado": "bien"
       },
@@ -2077,7 +2077,7 @@
         "cerebro": "castorena",
         "repo": "INDEP",
         "horario": "Lunes a viernes, cada hora de 09:04 a 17:04",
-        "estado": "activa",
+        "estado": "pausada (decisión de Emi, 28/12/2026)",
         "ultima_corrida": "2026-12-25",
         "resultado": "bien"
       },
@@ -2086,7 +2086,7 @@
         "cerebro": "castorena",
         "repo": "INDEP",
         "horario": "Lunes a viernes 10:41",
-        "estado": "activa",
+        "estado": "pausada (decisión de Emi, 28/12/2026)",
         "ultima_corrida": "2026-12-25",
         "resultado": "bien"
       },
@@ -2095,7 +2095,7 @@
         "cerebro": "castorena",
         "repo": "INDEP",
         "horario": "Lunes a viernes 12:47 y 18:47",
-        "estado": "activa",
+        "estado": "pausada (decisión de Emi, 28/12/2026)",
         "ultima_corrida": "2026-12-25",
         "resultado": "bien"
       },
@@ -2844,9 +2844,9 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-28T21:20:44-0600",
+    "revisado": "2026-12-28T22:38:37-0600",
     "resumen": {
-      "ok": 25,
+      "ok": 11,
       "pendiente": 1,
       "atencion": 2,
       "falla": 0
@@ -2864,20 +2864,6 @@
         "nombre": "Lector del DOF por API",
         "estado": "ok",
         "detalle": "En su turno de hoy la API no corrió bien, pero el trabajo sí quedó hecho.",
-        "quien": ""
-      },
-      {
-        "area": "INDEP",
-        "nombre": "Seguimiento INDEP por API",
-        "estado": "ok",
-        "detalle": "Su turno de hoy corrió bien.",
-        "quien": ""
-      },
-      {
-        "area": "INDEP",
-        "nombre": "Boletín TFCA por API",
-        "estado": "ok",
-        "detalle": "Su turno de hoy corrió bien.",
         "quien": ""
       },
       {
@@ -2899,83 +2885,6 @@
         "nombre": "Integración de tareas programadas (Matriz)",
         "estado": "pendiente",
         "detalle": "Sin corridas todavía.",
-        "quien": ""
-      },
-      {
-        "area": "INDEP",
-        "nombre": "Integración de tareas programadas (INDEP)",
-        "estado": "ok",
-        "detalle": "Su última corrida terminó bien.",
-        "quien": ""
-      },
-      {
-        "area": "INDEP",
-        "nombre": "Pre-cotejo de boletines",
-        "estado": "ok",
-        "detalle": "Su última corrida terminó bien.",
-        "quien": ""
-      },
-      {
-        "area": "Cerebro",
-        "nombre": "Integración de tareas programadas (Cerebro)",
-        "estado": "ok",
-        "detalle": "Su última corrida terminó bien.",
-        "quien": ""
-      },
-      {
-        "area": "Cerebro",
-        "nombre": "Auditoría de hashes del Cerebro",
-        "estado": "ok",
-        "detalle": "Su última corrida terminó bien.",
-        "quien": ""
-      },
-      {
-        "area": "INDEP",
-        "nombre": "Lectura del boletín de la Junta (INDEP)",
-        "estado": "ok",
-        "detalle": "Leyó hoy («sin_novedades»).",
-        "quien": ""
-      },
-      {
-        "area": "INDEP",
-        "nombre": "Boletín de la Junta al corriente",
-        "estado": "ok",
-        "detalle": "Cotejado hasta la edición 219.",
-        "quien": ""
-      },
-      {
-        "area": "INDEP",
-        "nombre": "Lectura del boletín del TFCA",
-        "estado": "ok",
-        "detalle": "Leyó hoy («sin_boletin»).",
-        "quien": ""
-      },
-      {
-        "area": "INDEP",
-        "nombre": "Tablas de INDEP",
-        "estado": "ok",
-        "detalle": "Entrega 83 completa y sincronizada.",
-        "quien": ""
-      },
-      {
-        "area": "INDEP",
-        "nombre": "Correo diario de INDEP",
-        "estado": "ok",
-        "detalle": "El correo de la entrega del martes 15/12 consta como enviado y verificado.",
-        "quien": ""
-      },
-      {
-        "area": "INDEP",
-        "nombre": "Reporte de expedientes INDEP",
-        "estado": "ok",
-        "detalle": "Regenerado hoy.",
-        "quien": ""
-      },
-      {
-        "area": "Cerebro",
-        "nombre": "Cierre diario del Cerebro",
-        "estado": "ok",
-        "detalle": "Último cierre hoy.",
         "quien": ""
       },
       {
@@ -3025,13 +2934,6 @@
         "nombre": "Sitio de Acción Política Juvenil",
         "estado": "ok",
         "detalle": "Responde.",
-        "quien": ""
-      },
-      {
-        "area": "Paneles",
-        "nombre": "Panel de la firma (carga de datos)",
-        "estado": "ok",
-        "detalle": "Datos cargados hoy.",
         "quien": ""
       },
       {
