@@ -1,5 +1,14 @@
 # Cambios
 
+## 2026-12-29 · Estándar de páginas, segunda vuelta: la idea, los textos, la seguridad y el revisor
+
+- Agente: Claude Code (sesión en la nube con Emi)
+- Solicitud: Emi, 29/12/2026, en chat: guardar «en donde va cómo llegaste a darle al clavo», con seguridad y servidor fuerte, «para que sea un tipo check en cada página que haga y pase todas las pruebas».
+- Cambios: `docs/ESTANDAR_PAGINAS.md` gana los apartados «Cómo encontrar la idea», «Textos», «Seguridad, en cada página» y «El revisor», dos renglones en la revisión final y seis en la bitácora con sus correcciones. `EMI.md` resume lo nuevo en la regla que ya existía.
+- Archivos: `docs/ESTANDAR_PAGINAS.md`, `EMI.md`, `CHANGELOG.md`.
+- Verificación: `python3 ia/test_guard.py` y `python3 -m unittest discover -s tools -p 'test_*.py'` → aprobado. El revisor se probó contra una página rota a propósito y detectó sus fallas.
+- Pendiente: cuando la rama de Sistemas Digitales llegue a `main`, cambiar los dos enlaces a esa rama.
+
 ## 2026-12-29 · Estándar de Emi para páginas y todo lo que se ve
 
 - Agente: Claude Code (sesión en la nube con Emi)
