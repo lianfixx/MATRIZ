@@ -54,7 +54,7 @@ Pendiente: catalogar las 11 fotos de `personal/_fotos` al pedirse la primera sec
 
 ### REDES (público)
 
-https://github.com/lianfixx/REDES · último cambio: 28 dic 2026
+https://github.com/lianfixx/REDES · último cambio: 29 dic 2026
 
 La capa de decisión por encima de las skills de cada red (X, LinkedIn, TikTok, Instagram) y de video (Vox Studio, Pizarra Studio, Editor Studio, MILLA Video Studio, Historias Studio). Registra las ideas, decide en qué red y formato sale cada una, arma el calendario de todas…
 
