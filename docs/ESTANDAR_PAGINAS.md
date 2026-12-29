@@ -49,12 +49,30 @@ Es el camino que llevó a «Dos trazos», la dirección de Sistemas Digitales. E
 
 Lo que se repite en otra marca es el camino. Los cables son de Sistemas Digitales y no se prestan.
 
+### Cuando la marca ya tiene su esencia
+
+Es el camino de MILLA ABOGADOS. Emi dijo «le diste en el punto exacto, realmente me encanta la página, literal tienes todo lo que quería» y pidió guardarlo. Aquí no se buscó una idea nueva: se encontró la que ya estaba y se le quitó lo que estorbaba.
+
+1. **Volver al original.** La portada que Emi quería era la suya, la del sitio anterior. Una versión con la agenda metida en la portada resolvía más cosas y le quitó la esencia. Antes de rediseñar se escribe qué no se toca.
+2. **El objeto sale del logotipo.** La escultura es la M y la balanza de la firma, llevada a 3D con la misma silueta. Marfil y oro cepillado, luz de estudio, una sola pieza.
+3. **La portada dice una cosa.** Nombre del oficio, una frase, dos botones y la escultura. Lo útil va después, en su propio lugar.
+4. **Quitar la mitad del texto.** El inicio pasó de unas 650 palabras a menos de 420 y una prueba automática no deja que vuelva a crecer. El detalle vive en su página.
+5. **Títulos con el nombre de la cosa.** «Áreas de atención», «Nuestro equipo», «Asesoría virtual». Los que intentaban sonar cálidos («Las personas que te atienden», «¿Quieres proponernos una alianza?») fueron los que Emi quitó.
+6. **Enseñar sin amontonar.** Las áreas son cinco nombres. En computadora, al señalar uno, su descripción aparece al lado; en teléfono quedan solo los nombres. Cada uno lleva a su página. Fue el apartado que más le gustó.
+7. **Un solo acento.** Oro en pocas palabras y en la escultura. Todo lo que se lee arranca en las mismas dos líneas verticales.
+8. **La acción principal habla del problema de la persona,** no de la firma. «¿De qué trata tu asunto?» y tres pasos.
+
+Para saber si toca este camino o el de «Dos trazos», la pregunta es si a Emi le gusta lo que ya hay. Si le gusta, se depura. Si no hay nada que cuidar, se inventa.
+
 ## Textos
 
 - Título de sección con la palabra que cualquiera usaría para encontrarla. «Planes», «Preguntas», «Contacto». Los lemas partidos en dos frases, los «no es X, es Y» y los títulos con dos puntos se leen como plantilla de IA.
 - Sin dos puntos de adorno ni rayas largas.
 - Habla quien hace el trabajo, en primera persona, si es una persona.
 - Se lee en voz alta. Si nadie lo diría así, se cambia.
+- Ni frío ni meloso. Una pregunta que se contesta sola o un rodeo para decir «equipo» suena a plantilla igual que un lema.
+- El inicio tiene un tope de palabras y una prueba que lo cuida. Si entra una frase, sale otra.
+- Lo que se ofrece y su límite van juntos y del mismo tamaño. «Agenda los 365 días del año. Te atendemos en días hábiles.»
 
 ## Seguridad, en cada página
 
@@ -66,16 +84,23 @@ Lo que se repite en otra marca es el camino. Los cables son de Sistemas Digitale
 - Se guarda lo mínimo, con fecha de borrado escrita en el aviso de privacidad y cumplida por el servidor.
 - Un botón que todavía no puede funcionar no aparece.
 - Primero se guarda, luego se avisa. Si el correo falla, el mensaje no se pierde.
+- Un formulario público tiene dos topes, por conexión y para todo el sitio. El repetido se reconoce antes de contar, para no castigar a quien reintenta.
+- La respuesta no revela si un correo ya tiene citas, cuenta o mensajes.
+- Los nombres y correos que se buscan viajan en el cuerpo de la petición, nunca en la dirección, porque la dirección queda en los registros.
+- Cambiar la contraseña cierra todas las sesiones y abre una nueva.
+- Si el servidor va a escribirle a una dirección que mandó el navegador, solo se aceptan destinos de una lista cerrada.
+- Un aviso en el teléfono dice que hay algo nuevo, sin nombres ni asuntos.
+- Una función nueva nace apagada donde nadie la pidió.
 
 ## El revisor
 
-[`revisar-pagina.mjs`](https://github.com/lianfixx/sistemas-digitales/blob/claude/rediseno-dos-trazos/herramientas/revisar-pagina.mjs) es el check de toda página. Sirve para un sitio local o publicado y tarda menos de un minuto.
+[`revisar-pagina.mjs`](../tools/revisar-pagina.mjs) es el check de toda página. Sirve para un sitio local o publicado y tarda menos de un minuto.
 
 ```bash
 node revisar-pagina.mjs https://la-pagina.mx/
 ```
 
-Abre la página en siete tamaños, aprieta cada botón, prueba cada enlace, la recorre con teclado, la abre sin JavaScript, le quita la tarjeta gráfica y revisa seguridad, accesibilidad, muletillas en los textos y cuántas líneas de arranque hay. Lo marcado con ✗ se arregla antes de publicar. No sustituye mirar las capturas ni probar en un teléfono real, y cada formulario y pago necesita además su propia prueba de principio a fin.
+Abre la página en ocho tamaños, aprieta cada botón, prueba cada enlace, la recorre con teclado, la abre sin JavaScript, le quita la tarjeta gráfica y revisa seguridad, accesibilidad, muletillas en los textos y cuántas líneas de arranque hay. Lo marcado con ✗ se arregla antes de publicar. No sustituye mirar las capturas ni probar en un teléfono real, y cada formulario y pago necesita además su propia prueba de principio a fin.
 
 ## Movimiento y 3D
 
@@ -111,6 +136,15 @@ Una marca puede pedir algo de esta lista: MILLA ABOGADOS usa marfil y Vicente Di
 - [ ] Anchos intermedios medidos uno por uno, no solo los conocidos. Las fallas viven entre un corte y otro.
 - [ ] Letra agrandada al 130, 160 y 200 % sin palabras partidas. Así abre los enlaces mucha gente desde WhatsApp.
 - [ ] Abierta en los tres motores, Chrome, Firefox y el de Safari.
+- [ ] Áreas de toque de 44 px medidas donde cae el dedo, no solo en la caja del enlace.
+- [ ] Lo que Emi dijo que le encanta sigue igual, comparado con una captura anterior.
+- [ ] La prueba del tope de palabras del inicio pasa sin mover el tope.
+- [ ] El aviso de privacidad y los términos dicen lo que el código hace ese día.
+- [ ] Pruebas automáticas en verde.
+- [ ] Dos personas piden lo mismo a la vez y solo una lo obtiene. Los límites responden.
+- [ ] Copia de la base y migración antes que el código, con una restauración probada.
+- [ ] Se sabe quién atiende lo que llega y el aviso ya le llegó una vez.
+- [ ] Lo publicado es igual al repositorio, archivo por archivo.
 - [ ] Teclado, zoom al 200 %, contraste 4.5:1 en texto y axe sin fallas.
 - [ ] Sin 3D, sin JavaScript y con movimiento reducido se sigue entendiendo.
 - [ ] Teléfono real y Safari, o dicho con claridad que no se probó.
@@ -122,7 +156,7 @@ Una marca puede pedir algo de esta lista: MILLA ABOGADOS usa marfil y Vicente Di
 
 - **Este archivo:** el gusto de Emi y el método. Para todo.
 - **Skill `paginas-de-venta`:** lo específico de vender, con ley mexicana, cobro, SEO y publicación.
-- **`DESIGN.md` de cada repositorio:** las decisiones de esa marca. Primer ejemplo: [Sistemas Digitales](https://github.com/lianfixx/sistemas-digitales/blob/claude/rediseno-dos-trazos/DESIGN.md).
+- **`DESIGN.md` de cada repositorio:** las decisiones de esa marca. Ejemplos: [Sistemas Digitales](https://github.com/lianfixx/sistemas-digitales/blob/claude/rediseno-dos-trazos/DESIGN.md) y [MILLA ABOGADOS](https://github.com/lianfixx/millabogados/blob/claude/gallant-knuth-m2wp1y/DESIGN.md), con las capturas de la versión que Emi aprobó.
 
 ## Bitácora de mejoras
 
@@ -145,3 +179,10 @@ Cuando Emi corrige, aprueba o rechaza algo visual, la IA agrega un renglón aqu�
 | 29/12/2026 | Sistemas Digitales | La página nueva había perdido lo que incluye el mantenimiento, que sí estaba en la anterior | Antes de publicar se compara con el sitio vigente, dato por dato |
 | 29/12/2026 | Sistemas Digitales | El dibujo 3D salía cortado abajo en desplazamientos intermedios | Se miran capturas a medio camino entre secciones, no solo al inicio de cada una |
 | 29/12/2026 | Sistemas Digitales | «Audítame a fondo de manera perfecta el responsive». Los siete tamaños de siempre salían bien y aun así fallaba acostado, con letra grande y entre cortes | El responsive se mide en cientos de pantallas con cada estado abierto. Las piezas bajan de renglón solas y los cortes van en `em` |
+| 29/12/2026 | MILLA ABOGADOS | «Odio el inicio, me gustaba la portada, se pierde demasiado así. […] Pierde demasiado la esencia de la página original, además veo mucho texto» | Primero se escribe qué no se toca. La agenda sale de la portada y el inicio lleva tope de palabras |
+| 29/12/2026 | MILLA ABOGADOS | «Le diste en el punto exacto, realmente me encanta la página, literal tienes todo lo que quería» | Nace «Cuando la marca ya tiene su esencia» |
+| 29/12/2026 | MILLA ABOGADOS | «Me gustó mucho el apartado o el área de atención» | Cinco nombres y una sola descripción al lado, en vez de tarjetas |
+| 29/12/2026 | MILLA ABOGADOS | «Las personas que te atienden» y «¿Quieres proponernos una alianza?»: «no suena profesional, claro, humano, natural, fluido» | «Nuestro equipo» y una frase directa con su enlace. Lo cálido de más también suena a plantilla |
+| 29/12/2026 | MILLA ABOGADOS | Una línea nueva pasó el tope de palabras y la prueba la detuvo | Se acorta el texto, no se mueve el tope |
+| 29/12/2026 | MILLA ABOGADOS | El revisor marcaba enlaces «difíciles de tocar» que sí medían 44 px, porque medía la caja y no donde cae el dedo | El revisor mide punto por punto. Vive en este repositorio, en `tools/`, y desde ahí se copia |
+| 29/12/2026 | MILLA ABOGADOS | Con la letra del navegador al doble, el encabezado se salía a 1000 px de ancho | Los cortes en `em` se comprueban con el tamaño de letra del navegador, no solo con zoom |

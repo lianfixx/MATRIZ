@@ -1,5 +1,15 @@
 # Cambios
 
+## 2026-12-29 · Estándar de páginas: el camino de MILLA ABOGADOS
+
+- Agente: Claude Code (sesión en la nube con Emi)
+- Solicitud: Emi, 29/12/2026, en chat: «Le diste en el punto exacto, realmente me encanta la página, […] guarda en donde va cómo llegaste a darle al clavo», «para que sea un tipo check en cada página que haga y pase todas las pruebas».
+- Cambios en `docs/ESTANDAR_PAGINAS.md`: apartado «Cuando la marca ya tiene su esencia», con lo que funcionó y lo que Emi quitó; tres reglas en «Textos»; ocho en «Seguridad», salidas de la auditoría del sitio y del Panel; nueve puntos en «Antes de decir listo», y siete renglones en la bitácora. No se borró ninguna línea.
+- `tools/revisar-pagina.mjs`: el revisor vive ahora aquí. Parte de la última versión de Sistemas Digitales y corrige dos falsas alarmas, el área de toque (se mide donde cae el dedo) y las imágenes que se pasan menos de 2 px. El de Sistemas Digitales no se tocó.
+- Archivos: `docs/ESTANDAR_PAGINAS.md`, `tools/revisar-pagina.mjs` (nuevo), `CHANGELOG.md`.
+- Verificación: `python3 ia/test_guard.py` y `python3 -m unittest discover -s tools -p 'test_*.py'` → aprobado. El revisor, en las páginas de MILLA → nada por arreglar.
+- Pendiente: ninguno.
+
 ## 2026-12-29 · Estándar de páginas: responsive medido de verdad
 
 - Agente: Claude Code (sesión en la nube con Emi)
