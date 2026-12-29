@@ -33,11 +33,11 @@ Privado: pide acceso a Emi o usa un conector de GitHub con su sesión.
 
 ### cloudfare (público)
 
-https://github.com/lianfixx/cloudfare · último cambio: 26 dic 2026
+https://github.com/lianfixx/cloudfare · último cambio: 29 dic 2026
 
 Entorno para que Claude Code, Codex y Muse trabajen con Cloudflare a través del CLI oficial cf. Solo la conexión, las reglas y el registro; no incluye proyectos.
 
-Último registro: 25 dic 2026 · Bitácora: Panel y sitio de MILLA publicados desde la nube, y aviso diario de la bandeja · Agente: Claude Code (sesión en la nube)
+Último registro: 29 dic 2026 · Bitácora: sitio de MILLA publicado sin Buzón y arreglo de Castorena en `main` · Agente: Claude Code (sesión en la nube)
 Pendiente: lo de Emi está en «Pendientes» de la bitácora.
 
 ### box-simular (privado)

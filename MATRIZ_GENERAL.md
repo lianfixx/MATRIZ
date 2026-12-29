@@ -60,10 +60,10 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Contenido y video | 8 | 3 | 9 | 0 | 0 | 0 |
 | Estudio | 2 | 0 | 0 | 34 | 0 | 0 |
 | Productos | 2 | 3 | 20 | 1 | 0 | 0 |
-| Herramientas | 6 | 0 | 13 | 2 | 0 | 0 |
+| Herramientas | 6 | 1 | 13 | 0 | 0 | 0 |
 | Sitios web | 3 | 0 | 26 | 4 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 939, Emi 151, GitHub Actions 103, ChatGPT · Codex 36.
+Quién trabajó en los últimos 60 días (commits): Claude 940, Emi 151, GitHub Actions 103, ChatGPT · Codex 36.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -250,9 +250,9 @@ Piezas que sirven a todos los cerebros: estilo de Emi, selector de modelo, entor
 
 - **estilo-emi** (privado) · https://github.com/lianfixx/estilo-emi · último cambio 12 nov 2026
 - **selector-modelos** (privado) · https://github.com/lianfixx/selector-modelos · último cambio 27 dic 2026
-- **cloudfare** (público) · https://github.com/lianfixx/cloudfare · último cambio 26 dic 2026
+- **cloudfare** (público) · https://github.com/lianfixx/cloudfare · último cambio 29 dic 2026
   - Entorno para que Claude Code, Codex y Muse trabajen con Cloudflare a través del CLI oficial cf. Solo la conexión, las reglas y el registro; no incluye proyectos.
-  - Último: 25 dic 2026 · Bitácora: Panel y sitio de MILLA publicados desde la nube, y aviso diario de la bandeja · Claude Code (sesión en la nube)
+  - Último: 29 dic 2026 · Bitácora: sitio de MILLA publicado sin Buzón y arreglo de Castorena en `main` · Claude Code (sesión en la nube)
   - Pendiente: lo de Emi está en «Pendientes» de la bitácora.
 - **box-simular** (privado) · https://github.com/lianfixx/box-simular · último cambio 11 nov 2026
 - **rea-ingenieria-inversa** (privado) · https://github.com/lianfixx/rea-ingenieria-inversa · último cambio 11 nov 2026

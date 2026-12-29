@@ -2,9 +2,9 @@
 tipo: "repo"
 cerebro: "Herramientas"
 visibilidad: "público"
-ultimo_cambio: 2026-12-26
+ultimo_cambio: 2026-12-29
 skills: 0
-commits_8_semanas: 40
+commits_8_semanas: 41
 ultimo_agente: "Claude Code (sesión en la nube)"
 pendiente: "lo de Emi está en «Pendientes» de la bitácora."
 github: "https://github.com/lianfixx/cloudfare"
@@ -16,7 +16,7 @@ generado: "tools/generar.py · no editar a mano: se reescribe cada día"
 
 # cloudfare
 
-Cerebro: [[Herramientas]] · público · último cambio: 26 dic 2026
+Cerebro: [[Herramientas]] · público · último cambio: 29 dic 2026
 
 [Abrir en GitHub](https://github.com/lianfixx/cloudfare)
 
@@ -24,11 +24,11 @@ Entorno para que Claude Code, Codex y Muse trabajen con Cloudflare a través del
 
 ## Últimos registros
 
+- 29 dic 2026 · Bitácora: sitio de MILLA publicado sin Buzón y arreglo de Castorena en `main` · Agente: Claude Code (sesión en la nube)
 - 25 dic 2026 · Bitácora: Panel y sitio de MILLA publicados desde la nube, y aviso diario de la bandeja · Agente: Claude Code (sesión en la nube)
 - 25 dic 2026 · Bitácora: npm de Workers Builds y nombre del Worker conectado · Agente: Claude Code (sesión en la nube)
 - 25 dic 2026 · Bitácora: migración 0007 aplicada, conexión con GitHub pendiente de Emi y versión de wrangler · Agente: Claude Code (sesión en la nube)
 - 25 dic 2026 · Bitácora: Worker que no arrancaba, Workers Builds como vía sin Box y dos commits sin registrar · Agente: Claude Code (sesión en la nube)
-- 25 dic 2026 · Bitácora: sitio de MILLA sin publicar por el Box sin saldo, límite de la nube y control en rojo · Agente: Claude Code (sesión en la nube)
 
 ## Pendiente más reciente
 
