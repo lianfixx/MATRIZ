@@ -32,13 +32,13 @@ Pendiente: Emi agrega los secretos `ANTHROPIC_API_KEY` y `APIFY_TOKEN`; activa �
 
 ### X (público)
 
-https://github.com/lianfixx/X · último cambio: 22 dic 2026
+https://github.com/lianfixx/X · último cambio: 29 dic 2026
 
 Skill para planear, redactar, revisar, publicar con aprobación (API oficial de X) y medir las publicaciones de @emilianomilla en X, apoyada en el código público del algoritmo de X (xai-org/x-algorithm).
 
 Skills: `x-viral`
 
-Último registro: 21 dic 2026 · Algoritmo de X por la API: el commit de X ya está en un pull request abierto · Agente: GitHub Actions (workflow «algoritmo-api.yml», corrida [teléfono]), sin modelo
+Último registro: 28 dic 2026 · Algoritmo de X por la API: el commit de X ya está en un pull request abierto · Agente: GitHub Actions (workflow «algoritmo-api.yml», corrida [teléfono]), sin modelo
 Pendiente: que Emi revise y fusione el pull request abierto.
 
 ### HISTORIAS- (público)
