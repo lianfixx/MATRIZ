@@ -1,5 +1,13 @@
 # Cambios
 
+## 2026-12-29 · Estándar de páginas: lo que enseñaron dos auditorías
+
+- Agente: Claude Code (sesión en la nube con Emi)
+- Solicitud: Emi, 28/12/2026, en chat: guardar sus instrucciones para cualquier página «y vayamos mejorándolas»; y el 29/12/2026, auditar a fondo Sistemas Digitales.
+- Cambios: cuatro puntos nuevos en «Antes de decir listo» y tres renglones en la bitácora de `docs/ESTANDAR_PAGINAS.md`.
+- Verificación: `python3 -m unittest discover -s tools -p 'test_*.py'` y `python3 ia/test_guard.py`.
+- Pendiente: ninguno.
+
 ## 2026-12-29 · Pausa de Castorena, segunda parte: puente de correo apagado y DOF solo para Emi
 
 - Agente: Claude Code (sesión en la nube con Emi, claude-opus-5-6)

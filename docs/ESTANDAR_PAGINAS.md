@@ -103,6 +103,10 @@ Una marca puede pedir algo de esta lista: MILLA ABOGADOS usa marfil y Vicente Di
 - [ ] Prueba del logotipo tapado.
 - [ ] `revisar-pagina.mjs` sin ningún ✗ en cada página.
 - [ ] Formulario y pago recorridos de principio a fin, también con datos malos y con el servicio caído.
+- [ ] Formulario mandado con la tecla Enter, con triple clic y perdiendo la conexión a la mitad.
+- [ ] Cada trabajo que se enseña, abierto ese día, y su texto dice solo lo que hoy hace.
+- [ ] Comparada con el sitio anterior, para no perder información que el cliente ya tenía.
+- [ ] Auditada por alguien que no la construyó, una vez en seguridad y otra en diseño y textos.
 - [ ] Capturas miradas en 320, 390, 768, 1024, 1440 y 1920 px, sin desbordes.
 - [ ] Teclado, zoom al 200 %, contraste 4.5:1 en texto y axe sin fallas.
 - [ ] Sin 3D, sin JavaScript y con movimiento reducido se sigue entendiendo.
@@ -134,3 +138,6 @@ Cuando Emi corrige, aprueba o rechaza algo visual, la IA agrega un renglón aqu�
 | 29/12/2026 | Sistemas Digitales | «Que sea simétrico, versión limpia, con alineaciones regulares» | Dos mitades iguales. Los objetos en reposo miran de frente |
 | 29/12/2026 | Sistemas Digitales | «Un tipo check en cada página que haga y pase todas las pruebas» | Nace el revisor y el apartado de seguridad |
 | 29/12/2026 | Sistemas Digitales | La sombra del 3D dibujaba dos rayas casi invisibles sobre el texto | Las capturas también se miran con el contraste al máximo |
+| 29/12/2026 | Sistemas Digitales | Con todo en verde, una auditoría ajena encontró que la tecla Enter no mandaba el mensaje | Quien construye no se audita solo. Dos revisiones independientes antes de decir «listo» |
+| 29/12/2026 | Sistemas Digitales | La página nueva había perdido lo que incluye el mantenimiento, que sí estaba en la anterior | Antes de publicar se compara con el sitio vigente, dato por dato |
+| 29/12/2026 | Sistemas Digitales | El dibujo 3D salía cortado abajo en desplazamientos intermedios | Se miran capturas a medio camino entre secciones, no solo al inicio de cada una |
