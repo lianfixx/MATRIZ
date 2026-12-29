@@ -1,6 +1,6 @@
 {
  "formato": "rutinas-v1",
- "revisado": "2026-12-28T07:52:07-0600",
+ "revisado": "2026-12-28T19:51:54-0600",
  "rutinas": [
   {
    "nombre": "Actualizar entorno Cloudflare",
@@ -11,7 +11,7 @@
   {
    "nombre": "Aviso boletines JFCA",
    "horario": "L-V 10:41",
-   "ultima": "2026-12-25",
+   "ultima": "2026-12-28",
    "resultado": "ok"
   },
   {
@@ -35,19 +35,19 @@
   {
    "nombre": "DOF · lanzar el lector por API",
    "horario": "Lun y Mié 19:17 y 20:17",
-   "ultima": "2026-12-23",
+   "ultima": "2026-12-28",
    "resultado": "ok"
   },
   {
    "nombre": "Guardián · relevo si falla la API (suscripción)",
    "horario": "Diario 12:53",
-   "ultima": "2026-12-27",
+   "ultima": "2026-12-28",
    "resultado": "ok"
   },
   {
    "nombre": "LinkedIn · revisión semanal de fuentes",
    "horario": "Lun 13:19",
-   "ultima": "2026-12-21",
+   "ultima": "2026-12-28",
    "resultado": "ok"
   },
   {
@@ -65,7 +65,7 @@
   {
    "nombre": "Redes: analizar inspiración del panel",
    "horario": "Diario 13:17 y 21:17",
-   "ultima": "2026-12-27",
+   "ultima": "2026-12-28",
    "resultado": "ok"
   },
   {
@@ -77,7 +77,7 @@
   {
    "nombre": "Revisión semanal del algoritmo de X (x-viral)",
    "horario": "Lun 12:47",
-   "ultima": "2026-12-21",
+   "ultima": "2026-12-28",
    "resultado": "ok"
   },
   {
@@ -89,7 +89,7 @@
   {
    "nombre": "Rutina reservada",
    "horario": "L-V 12:47 y 18:47",
-   "ultima": "2026-12-25",
+   "ultima": "2026-12-28",
    "resultado": "ok"
   },
   {
@@ -137,13 +137,13 @@
   {
    "nombre": "Rutina reservada",
    "horario": "L-V 09:04 a 17:04 cada hora",
-   "ultima": "2026-12-25",
+   "ultima": "2026-12-28",
    "resultado": "ok"
   },
   {
    "nombre": "Rutina reservada",
    "horario": "Diario 18:43",
-   "ultima": "2026-12-27",
+   "ultima": "2026-12-28",
    "resultado": "ok"
   },
   {
