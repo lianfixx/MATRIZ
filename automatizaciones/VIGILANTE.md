@@ -1,6 +1,6 @@
 # Vigilante de las automatizaciones
 
-Última novedad registrada el 29/12/2026 a las 00:04 (hora de México). 11 en orden, 1 en espera, 2 con atención y 0 con falla.
+Última novedad registrada el 29/12/2026 a las 02:30 (hora de México). 11 en orden, 1 en espera, 2 con atención y 0 con falla.
 
 Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cómo funciona: `docs/VIGILANTE.md`.
 
@@ -24,7 +24,7 @@ No se vigila ni se relanza. Cómo reactivarlo: `docs/continuidad/PAUSAR_UN_TRABA
 | Área | Qué | Estado | Detalle |
 | --- | --- | --- | --- |
 | Claude | Rutinas de Claude (suscripción) | Atención | 1 de 27 rutinas fallaron o no corrieron en su último turno («Box · aviso de renovación de la conexión con Claude»). |
-| DOF | Lector del DOF por API | En orden | En su turno de ayer la API no corrió bien, pero el trabajo sí quedó hecho. |
+| DOF | Lector del DOF por API | En orden | Su turno de ayer corrió bien. |
 | Matriz | Bucle de la Matriz (cada 10 minutos) | En orden | Corre sin huecos. |
 | Matriz | Guardián (revisión diaria de seguridad) | En orden | Revisó hoy. |
 | Matriz | Integración de tareas programadas (Matriz) | En espera | Sin corridas todavía. |
