@@ -1553,6 +1553,12 @@
           "registro": [
             {
               "fecha": "2026-12-29",
+              "titulo": "Bitácora: portada original del sitio de MILLA publicada",
+              "agente": "Claude Code (sesión en la nube)",
+              "pendiente": "lo de Emi está en «Pendientes» de la bitácora."
+            },
+            {
+              "fecha": "2026-12-29",
               "titulo": "Bitácora: sitio de MILLA publicado sin Buzón y arreglo de Castorena en `main`",
               "agente": "Claude Code (sesión en la nube)",
               "pendiente": "lo de Emi está en «Pendientes» de la bitácora."
@@ -1592,12 +1598,6 @@
               "titulo": "Entorno Cloudflare por API: no_configurado",
               "agente": "GitHub Actions (scripts/entorno_api.py)",
               "pendiente": "relevo de la suscripción"
-            },
-            {
-              "fecha": "2026-12-10",
-              "titulo": "Vía API de la revisión semanal de Cloudflare",
-              "agente": "Claude Code (subagente, claude-opus-5-5)",
-              "pendiente": "secreto `ANTHROPIC_API_KEY`, agregar el repositorio a la tarea y pegar el párrafo (ver «Pendientes» de `docs/bitacora.md`)."
             }
           ],
           "actividad": {
@@ -1619,10 +1619,10 @@
               2,
               0,
               12,
-              1
+              2
             ],
             "actores_60d": {
-              "Claude": 37,
+              "Claude": 38,
               "GitHub Actions": 1,
               "Emi": 3
             }
@@ -2544,9 +2544,9 @@
           2,
           4,
           13,
-          1
+          2
         ],
-        "esta_semana": 1,
+        "esta_semana": 2,
         "semana_pasada": 13,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2592,10 +2592,10 @@
       139,
       135,
       133,
-      22
+      23
     ],
     "actores_60d": {
-      "Claude": 940,
+      "Claude": 941,
       "Emi": 151,
       "GitHub Actions": 103,
       "ChatGPT · Codex": 36
