@@ -21,7 +21,7 @@ Soy Emi (Yohualli Emiliano García Milla). Este es el cerebro «Productos» de m
 
 ### PANEL-FIRMA- (privado)
 
-https://github.com/lianfixx/PANEL-FIRMA- · último cambio: 29 dic 2026
+https://github.com/lianfixx/PANEL-FIRMA- · último cambio: 28 dic 2026
 
 Privado: pide acceso a Emi o usa un conector de GitHub con su sesión.
 

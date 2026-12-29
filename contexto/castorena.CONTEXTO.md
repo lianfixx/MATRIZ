@@ -21,13 +21,13 @@ Soy Emi (Yohualli Emiliano García Milla). Este es el cerebro «Castorena» de m
 
 ### Cerebro-Castorena- (público)
 
-https://github.com/lianfixx/Cerebro-Castorena- · último cambio: 29 dic 2026
+https://github.com/lianfixx/Cerebro-Castorena- · último cambio: 28 dic 2026
 
 Skills: `matriz-castorena`
 
 ### INDEP (privado)
 
-https://github.com/lianfixx/INDEP · último cambio: 29 dic 2026
+https://github.com/lianfixx/INDEP · último cambio: 28 dic 2026
 
 Privado: pide acceso a Emi o usa un conector de GitHub con su sesión.
 

@@ -13,7 +13,7 @@
           "url": "https://github.com/lianfixx/Cerebro-Castorena-",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-12-29",
+          "ultimo_cambio": "2026-12-28",
           "resumen": "",
           "skills": [
             {
@@ -42,10 +42,10 @@
               27,
               10,
               7,
-              2
+              3
             ],
             "actores_60d": {
-              "Claude": 105,
+              "Claude": 106,
               "Emi": 6,
               "ChatGPT · Codex": 1
             }
@@ -57,7 +57,7 @@
           "url": "https://github.com/lianfixx/INDEP",
           "visibilidad": "privado",
           "leido": true,
-          "ultimo_cambio": "2026-12-29",
+          "ultimo_cambio": "2026-12-28",
           "resumen": "",
           "skills": [],
           "protocolo": "",
@@ -81,10 +81,10 @@
               92,
               46,
               45,
-              7
+              8
             ],
             "actores_60d": {
-              "Claude": 300,
+              "Claude": 301,
               "Emi": 42,
               "ChatGPT · Codex": 30
             }
@@ -1380,7 +1380,7 @@
           "url": "https://github.com/lianfixx/PANEL-FIRMA-",
           "visibilidad": "privado",
           "leido": true,
-          "ultimo_cambio": "2026-12-29",
+          "ultimo_cambio": "2026-12-28",
           "resumen": "",
           "skills": [],
           "protocolo": "",
@@ -1404,11 +1404,11 @@
               2,
               46,
               20,
-              2
+              3
             ],
             "actores_60d": {
-              "GitHub Actions": 15,
-              "Claude": 65
+              "Claude": 66,
+              "GitHub Actions": 15
             }
           }
         },
@@ -2430,11 +2430,11 @@
           127,
           65,
           60,
-          12
+          14
         ],
-        "esta_semana": 12,
+        "esta_semana": 14,
         "semana_pasada": 60,
-        "dias_sin_movimiento": -1,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2525,11 +2525,11 @@
           2,
           46,
           20,
-          2
+          3
         ],
-        "esta_semana": 2,
+        "esta_semana": 3,
         "semana_pasada": 20,
-        "dias_sin_movimiento": -1,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2592,10 +2592,10 @@
       139,
       135,
       133,
-      17
+      20
     ],
     "actores_60d": {
-      "Claude": 935,
+      "Claude": 938,
       "Emi": 151,
       "GitHub Actions": 103,
       "ChatGPT · Codex": 36
