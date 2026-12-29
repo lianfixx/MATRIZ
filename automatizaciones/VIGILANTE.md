@@ -1,12 +1,13 @@
 # Vigilante de las automatizaciones
 
-Última novedad registrada el 29/12/2026 a las 02:30 (hora de México). 11 en orden, 1 en espera, 2 con atención y 0 con falla.
+Última novedad registrada el 29/12/2026 a las 03:20 (hora de México). 10 en orden, 1 en espera, 3 con atención y 0 con falla.
 
 Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cómo funciona: `docs/VIGILANTE.md`.
 
 ## Qué necesita atención
 
 - **Rutinas de Claude (suscripción)** · Atención (lo toma el relevo de Claude). 1 de 27 rutinas fallaron o no corrieron en su último turno («Box · aviso de renovación de la conexión con Claude»). Desde 14/12 a las 19:51.
+- **Bucle de la Matriz (cada 10 minutos)** · Atención (lo toma el relevo de Claude). El vigilante no pudo evaluar esto (IncompleteRead). Desde 29/12 a las 03:20.
 - **Renovación de la conexión Claude–box** · Atención (necesita a Emi). Vence en 9 día(s), el 07/01/2027. Desde 28/12 a las 00:03.
 
 ## Decisiones que esperan a Emi
@@ -25,7 +26,7 @@ No se vigila ni se relanza. Cómo reactivarlo: `docs/continuidad/PAUSAR_UN_TRABA
 | --- | --- | --- | --- |
 | Claude | Rutinas de Claude (suscripción) | Atención | 1 de 27 rutinas fallaron o no corrieron en su último turno («Box · aviso de renovación de la conexión con Claude»). |
 | DOF | Lector del DOF por API | En orden | Su turno de ayer corrió bien. |
-| Matriz | Bucle de la Matriz (cada 10 minutos) | En orden | Corre sin huecos. |
+| Matriz | Bucle de la Matriz (cada 10 minutos) | Atención | El vigilante no pudo evaluar esto (IncompleteRead). |
 | Matriz | Guardián (revisión diaria de seguridad) | En orden | Revisó hoy. |
 | Matriz | Integración de tareas programadas (Matriz) | En espera | Sin corridas todavía. |
 | Matriz | Inteligencia semanal (API) | En orden | Su turno del domingo 27/12 corrió bien. |

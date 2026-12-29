@@ -2844,20 +2844,20 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-29T02:30:53-0600",
+    "revisado": "2026-12-29T03:20:47-0600",
     "resumen": {
-      "ok": 11,
+      "ok": 10,
       "pendiente": 1,
-      "atencion": 2,
+      "atencion": 3,
       "falla": 0
     },
     "chequeos": [
       {
         "area": "Matriz",
         "nombre": "Bucle de la Matriz (cada 10 minutos)",
-        "estado": "ok",
-        "detalle": "Corre sin huecos.",
-        "quien": ""
+        "estado": "atencion",
+        "detalle": "El vigilante no pudo evaluar esto (IncompleteRead).",
+        "quien": "relevo"
       },
       {
         "area": "DOF",
