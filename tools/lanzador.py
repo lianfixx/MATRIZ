@@ -14,6 +14,7 @@ Reglas:
   `max_fallas` veces, tampoco (entra el relevo de la suscripción, como siempre). Las canceladas no cuentan.
 - Los workflows de otros repositorios necesitan el secreto LANZADOR_TOKEN (token de grano fino de Emi con
   «Actions: Read and write» solo en esos repositorios). Sin él, esas tareas se saltan y lo dice.
+- Lo que Emi tiene en pausa (`pausa` en matriz.config.json) no se lanza.
 - MATRIZ es público: aquí solo van nombres de repositorios, workflows y horarios.
 
 Uso:
@@ -134,6 +135,28 @@ TAREAS_SEMANALES = [
 ]
 
 
+def pausas(raiz: Path = RAIZ) -> dict:
+    """Lo que Emi tiene en pausa: `pausa` de cada cerebro en matriz.config.json (28/12/2026).
+
+    Devuelve {"piezas": ids de tareas o chequeos, "areas": áreas del vigilante, "trabajos": [{nombre, desde, detalle}]}.
+    Un solo interruptor para el lanzador y el vigilante: para reactivar, se quita `pausa` de ese cerebro
+    (docs/continuidad/PAUSAR_UN_TRABAJO.md). Si el archivo no se puede leer, no hay nada en pausa."""
+    salida = {"piezas": set(), "areas": set(), "trabajos": []}
+    try:
+        cerebros = json.loads((raiz / "matriz.config.json").read_text(encoding="utf-8")).get("cerebros") or []
+    except (OSError, ValueError, AttributeError):
+        return salida
+    for c in cerebros:
+        p = c.get("pausa") if isinstance(c, dict) else None
+        if not isinstance(p, dict):
+            continue
+        salida["piezas"] |= {str(x) for x in p.get("piezas") or []}
+        salida["areas"] |= {str(x) for x in p.get("areas") or []}
+        salida["trabajos"].append({"nombre": str(c.get("nombre", "")), "desde": str(p.get("desde", "")),
+                                   "detalle": str(p.get("detalle", ""))})
+    return salida
+
+
 def _hm(texto: str) -> tuple[int, int]:
     h, m = texto.split(":")
     return int(h), int(m)
@@ -221,8 +244,13 @@ def lanzar(tarea: dict, token: str) -> bool:
 
 def correr(ahora: datetime, seco: bool, env=os.environ, raiz: Path = RAIZ) -> list[dict]:
     resultado = []
+    en_pausa = pausas(raiz)["piezas"]
     for t in TAREAS + TAREAS_SEMANALES:
         fila = {"id": t["id"], "nombre": t["nombre"]}
+        if t["id"] in en_pausa:
+            fila.update(accion="nada", motivo="en pausa por decisión de Emi")
+            resultado.append(fila)
+            continue
         if ventana_actual(t, ahora) is None:
             fila.update(accion="nada", motivo="fuera de su ventana")
             resultado.append(fila)

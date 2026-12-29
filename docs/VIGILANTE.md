@@ -41,6 +41,10 @@ Un workflow que termina «en verde» no basta: el vigilante lee el archivo de es
 
 Lo demás (una lectura que falló, un correo que no salió, un cierre que falta) lo toma el relevo de Claude. El vigilante no envía correos, no llama a la API de Claude y no toca llaves, secretos ni topes.
 
+## Lo que está en pausa
+
+Pedido de Emi del 28/12/2026. Un cerebro con el bloque `pausa` en `matriz.config.json` no se lanza, no se revisa, no se repara y no avisa. El estado lo dice en su propio apartado, «En pausa». Cómo se pausa y se reactiva: [`docs/continuidad/PAUSAR_UN_TRABAJO.md`](continuidad/PAUSAR_UN_TRABAJO.md).
+
 ## Cómo avisa
 
 Un único Issue en este repositorio, «Vigilante: algo necesita atención». Se abre cuando algo necesita a Emi o cuando un problema lleva horas sin resolverse, se actualiza en silencio, comenta solo si aparece algo nuevo y se cierra solo cuando todo vuelve a estar en orden.

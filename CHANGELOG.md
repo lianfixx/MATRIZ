@@ -1,5 +1,14 @@
 # Cambios
 
+## 2026-12-28 · Pausa del trabajo de Castorena, con un solo interruptor
+
+- Agente: Claude Code (sesión en la nube con Emi, claude-opus-5-6)
+- Solicitud: Emi, 28/12/2026: pausar, no eliminar, lo que ya no necesita de Castorena, dejar el DOF, que la pausa quede dentro de las mismas skills y que después cambien de nombre para el trabajo siguiente.
+- Cambios: `matriz.config.json` estrena el bloque `pausa` en el cerebro Castorena; `tools/lanzador.py` no lanza lo pausado y `tools/vigilante.py` no lo revisa, no lo repara, no avisa y lo muestra en su apartado «En pausa». Guía nueva `docs/continuidad/PAUSAR_UN_TRABAJO.md` (pausar, reactivar y pasar una skill al trabajo siguiente). Al día `docs/continuidad/README.md`, `docs/VIGILANTE.md`, `EMI.md`, `inventario.json` y `cierres/castorena.cierre.json`, donde lo que decía «borrar» pasa a «pausar» o «conservar».
+- Fuera de este repositorio: cuatro tareas programadas de Claude apagadas (INDEP seguimiento, Aviso boletines JFCA, Boletín TFCA y Cierre diario de la matriz) y seis flujos de GitHub desactivados sin tocar sus archivos (en INDEP, `seguimiento-api.yml`, `boletin-tfca.yml`, `precotejo.yml` y `panel.yml`; en Cerebro-Castorena-, `auditoria-hashes.yml`; en PANEL-FIRMA-, `estado-panel.yml`). El lector del DOF y sus tareas siguen activos.
+- Verificación: `python3 -m unittest discover -s tools -p 'test_*.py'` con cuatro pruebas nuevas, `python3 ia/test_guard.py` y `tools/lanzador.py --seco` en las ventanas de INDEP, TFCA y DOF.
+- Pendiente: decisiones de Emi sobre la visibilidad de los repositorios públicos del trabajo, el puente de correo en Cloudflare y los avisos de una sola vez.
+
 ## 2026-12-27 · Revisión semanal de la Matriz
 
 - Agente: Claude Code (ejecución programada)

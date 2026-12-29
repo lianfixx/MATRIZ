@@ -1,5 +1,7 @@
 """Pruebas de tools/lanzador.py sin red ni tokens."""
+import json
 import sys
+import tempfile
 import unittest
 from datetime import datetime, timezone
 from pathlib import Path
@@ -94,6 +96,31 @@ class Correr(unittest.TestCase):
              mock.patch.object(la, "lanzar", side_effect=AssertionError("no debía lanzar")):
             filas = la.correr(mx("2026-12-14T19:40"), seco=True, env={"LANZADOR_TOKEN": "x"})
         self.assertEqual(next(f for f in filas if f["id"] == "dof-lector")["accion"], "lanzaría")
+
+    def test_lo_que_emi_pauso_no_se_consulta_ni_se_lanza(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            raiz = Path(tmp)
+            (raiz / "matriz.config.json").write_text(json.dumps({"cerebros": [
+                {"id": "x", "nombre": "X", "pausa": {"desde": "2026-12-28", "piezas": ["tfca"]}}, {"id": "y"}]}), encoding="utf-8")
+            vistos = []
+            with mock.patch.object(la, "corridas", side_effect=lambda t, _: vistos.append(t["id"]) or []), \
+                 mock.patch.object(la, "lanzar", return_value=True):
+                filas = la.correr(mx("2026-12-14T12:20"), seco=False, env={"LANZADOR_TOKEN": "x"}, raiz=raiz)
+        tfca = next(f for f in filas if f["id"] == "tfca")
+        self.assertEqual(tfca["accion"], "nada")
+        self.assertIn("en pausa", tfca["motivo"])
+        self.assertNotIn("tfca", vistos)
+
+    def test_sin_configuracion_no_hay_pausa(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertEqual(la.pausas(Path(tmp)), {"piezas": set(), "areas": set(), "trabajos": []})
+
+    def test_la_pausa_vigente_nombra_piezas_que_existen_y_no_toca_el_dof(self):
+        p = la.pausas()
+        conocidas = {t["id"] for t in la.TAREAS + la.TAREAS_SEMANALES} | {"panel-firma", "panel-carga"}
+        self.assertLessEqual(p["piezas"], conocidas)
+        self.assertNotIn("dof-lector", p["piezas"])
+        self.assertNotIn("DOF", p["areas"])
 
     def test_lanza_con_sus_entradas(self):
         llamadas = []

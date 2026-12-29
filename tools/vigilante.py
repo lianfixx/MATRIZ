@@ -692,9 +692,15 @@ def dec_propuestas(nombre: str, repo_id: str, prs: list[dict] | None, ahora: dat
                f"revises, la{'' if n == 1 else 's'} unas o la{'' if n == 1 else 's'} cierres.", viejas[0])
 
 
-def decisiones(gh, ahora: datetime) -> list[dict]:
+def en_pausa(pausa: dict | None, id_: str, area: str) -> bool:
+    """¿Emi tiene en pausa este chequeo? Por su id o por su área (matriz.config.json, `pausa` del cerebro)."""
+    return bool(pausa) and (id_ in pausa["piezas"] or area in pausa["areas"])
+
+
+def decisiones(gh, ahora: datetime, pausa: dict | None = None) -> list[dict]:
     """Junta las decisiones pendientes. Una fuente que no responde simplemente no aporta nada,
-    pero se dice en la bitácora (solo el nombre del repositorio) para saber que no se pudo mirar."""
+    pero se dice en la bitácora (solo el nombre del repositorio) para saber que no se pudo mirar.
+    Lo que está en pausa no se le pide a Emi."""
     salida: list[dict] = []
     sin_ver: list[str] = []
 
@@ -711,7 +717,7 @@ def decisiones(gh, ahora: datetime) -> list[dict]:
             d = fn()
         except Exception:  # noqa: BLE001  (nunca tumba el bucle)
             d = None
-        if d:
+        if d and not en_pausa(pausa, d["id"], d["area"]):
             salida.append(d)
     print(f"Vigilante: {len(salida)} decisión(es) esperan a Emi."
           + (f" No pude consultar los PR de: {', '.join(sin_ver)}." if sin_ver else ""))
@@ -876,6 +882,14 @@ def armar_md(estado: dict) -> str:
             desde = _dia(d.get("desde"))
             lineas.append(f"- **{d['area']}.** {d['texto']}" + (f" Desde el {desde.day:02d}/{desde.month:02d}." if desde else ""))
         lineas.append("")
+    pausados = estado.get("en_pausa") or []
+    if pausados:
+        lineas += ["## En pausa", ""]
+        for p in pausados:
+            d = _dia(p.get("desde"))
+            lineas.append(f"- **{p.get('nombre', '')}**" + (f", desde el {d.day:02d}/{d.month:02d}/{d.year}" if d else "")
+                          + f". {p.get('detalle', '')}".rstrip())
+        lineas += ["", "No se vigila ni se relanza. Cómo reactivarlo: `docs/continuidad/PAUSAR_UN_TRABAJO.md`.", ""]
     lineas += ["## Todo lo que se vigila", "", "| Área | Qué | Estado | Detalle |", "| --- | --- | --- | --- |"]
     for c in sorted(estado["chequeos"], key=lambda c: (c["area"], c["nombre"])):
         lineas.append(f"| {c['area']} | {c['nombre']} | {ROTULO[c['estado']]} | {c['detalle'].replace('|', '/')} |")
@@ -895,8 +909,11 @@ def revisar(gh, ahora: datetime, raiz: Path, previo: dict | None, env: dict) -> 
     acciones: list[dict] = []
     reps = (previo or {}).get("reparaciones") or {}
     antes = {c["id"]: c for c in (previo or {}).get("chequeos", []) if isinstance(c, dict) and "id" in c}
+    pausa = la.pausas(raiz)
 
     def intento(id_: str, area: str, nombre: str, fn):
+        if en_pausa(pausa, id_, area):  # lo que Emi pausó no se consulta, no se repara y no avisa
+            return
         try:
             salida = fn()
         except Exception as e:  # noqa: BLE001  (el vigilante nunca debe tumbar el bucle)
@@ -1030,7 +1047,8 @@ def correr(ahora: datetime, modo: str, env: dict, raiz: Path, gh=None) -> dict:
         aviso = previo_aviso
 
     # 5. Decisiones que esperan a Emi: su propio aviso, que solo comenta (y notifica) cuando se suma algo.
-    decs = decisiones(gh, ahora) if hasattr(gh, "propuestas") else []
+    pausa = la.pausas(raiz)
+    decs = decisiones(gh, ahora, pausa) if hasattr(gh, "propuestas") else []
     previo_dec = (previo or {}).get("aviso_decisiones") or {}
     cuerpo_dec = cuerpo_decisiones(decs) if decs else ""
     plan_dec = plan_aviso(decs, previo_dec, cuerpo_dec)
@@ -1043,6 +1061,8 @@ def correr(ahora: datetime, modo: str, env: dict, raiz: Path, gh=None) -> dict:
 
     # 6. Salidas.
     estado = armar_estado(resultados, reparaciones, aviso, ahora, decs, aviso_dec)
+    if pausa["trabajos"]:
+        estado["en_pausa"] = pausa["trabajos"]
     if modo == "real" and not igual_sin_hora(previo, estado):
         (raiz / SALIDA_JSON).parent.mkdir(exist_ok=True)
         (raiz / SALIDA_JSON).write_text(json.dumps(estado, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

@@ -6,7 +6,7 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 
 | Cerebro | Qué es |
 |---|---|
-| Castorena | Castorena Abogados, el despacho donde trabaja. Matriz de expedientes, INDEP, escritos y monitor del DOF para el Lic. Castorena. |
+| Castorena | Castorena Abogados. Matriz de expedientes, INDEP, escritos y monitor del DOF. En pausa desde el 28/12/2026, salvo el monitor del DOF. |
 | MILLA ABOGADOS | Su propio despacho: sitio, asesorías, monitoreo de expedientes, captación e Impulso Libre. |
 | Acción Tlalnepantla | Acción Política Juvenil Tlalnepantla (PAN). |
 | Contenido y video | Videos estilo documental (Vox Studio), Pizarra Studio, MILLA Video Studio, X (@emilianomilla_) e historias de Instagram. |

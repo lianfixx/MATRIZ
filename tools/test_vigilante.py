@@ -428,6 +428,22 @@ class VueltaCompleta(unittest.TestCase):
         self._salida.__enter__()
         self.addCleanup(self._salida.__exit__, None, None, None)
 
+    def test_lo_que_esta_en_pausa_no_se_revisa_ni_avisa(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            raiz, gh = raiz_de_prueba(tmp), mundo_sano()
+            (raiz / "matriz.config.json").write_text(json.dumps({"cerebros": [{"id": "c", "nombre": "Castorena", "pausa": {
+                "desde": "2026-12-28", "detalle": "INDEP y Cerebro.", "piezas": ["indep-seguimiento", "tfca", "panel-firma"],
+                "areas": ["INDEP", "Cerebro"]}}]}), encoding="utf-8")
+            for clave in [k for k in gh.c if k[0] in (v.INDEP, v.CEREBRO)]:  # nada corre: tampoco debe quejarse
+                gh.c[clave] = []
+            e = v.correr(mx("2026-12-21T20:30"), "real", {}, raiz, gh=gh)
+            self.assertEqual([c["id"] for c in e["chequeos"] if c["area"] in ("INDEP", "Cerebro") or c["id"] == "panel-firma"], [])
+            self.assertIn("dof-lector", [c["id"] for c in e["chequeos"]])
+            self.assertFalse([l for l in gh.lanzadas if v.INDEP in str(l)])
+            md = (raiz / v.SALIDA_MD).read_text(encoding="utf-8")
+            self.assertIn("## En pausa", md)
+            self.assertIn("desde el 28/12/2026", md)
+
     def test_todo_en_orden_no_avisa_y_no_reescribe_sin_cambios(self):
         with tempfile.TemporaryDirectory() as tmp:
             raiz, gh = raiz_de_prueba(tmp), mundo_sano()

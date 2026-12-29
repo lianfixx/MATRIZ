@@ -2,11 +2,12 @@
 
 Hecho el 10 de diciembre de 2026 a petición de Emi y completado el 11 con el núcleo jurídico. No se borró ni se cambió nada en ninguna cuenta: esto es el análisis, el procedimiento y el método.
 
-## Tres instrucciones
+## Cuatro instrucciones
 
 | Quieres | Dile a tu IA | Guía |
 |---|---|---|
 | Empezar un empleo, proyecto o espacio político | «Abre el trabajo NOMBRE» | `ABRIR_UN_TRABAJO.md` |
+| Ponerlo en pausa, reactivarlo o pasarlo al siguiente | «Pausa el trabajo NOMBRE» · «Reactiva…» · «Pasa lo pausado al trabajo NUEVO» | `PAUSAR_UN_TRABAJO.md` |
 | Dejar uno | «Cierra el trabajo NOMBRE. Primero en seco.» | `CERRAR_UN_TRABAJO.md` |
 | Pasarte a otra IA | «Lee MATRIZ_GENERAL.md y continúa el cerebro NOMBRE» | `CAMBIAR_DE_IA.md` |
 
@@ -16,6 +17,7 @@ Hecho el 10 de diciembre de 2026 a petición de Emi y completado el 11 con el n�
 - Versión privada de Castorena · un archivo de datos por método, la ficha del trabajo y la ficha de cierre completa. Está fuera de GitHub hasta que exista el repositorio privado `lianfixx/matriz-privada` (ver pendientes).
 - `MAPA_DE_SKILLS.md` · qué es método (se va contigo) y qué es de cada trabajo, skill por skill.
 - `ABRIR_UN_TRABAJO.md` · cómo nace un trabajo para que cerrarlo sea fácil.
+- `PAUSAR_UN_TRABAJO.md` · cómo se apaga sin borrar, cómo vuelve y cómo una skill cambia de nombre para el trabajo siguiente (28 de diciembre de 2026).
 - `CERRAR_UN_TRABAJO.md` · el cierre con una instrucción y cuatro destinos (conservar, entregar, archivar, borrar).
 - `CAMBIAR_DE_IA.md` · qué viaja solo y qué hay que rehacer.
 - `plantillas/ficha-trabajo.ejemplo.json` · lo único que cambia entre un trabajo y otro.

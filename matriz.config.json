@@ -6,7 +6,13 @@
     {
       "id": "castorena",
       "nombre": "Castorena",
-      "descripcion": "Castorena Abogados, el despacho donde trabaja Emi: matriz de expedientes, INDEP, escritos y monitor del DOF.",
+      "descripcion": "Castorena Abogados: matriz de expedientes, INDEP, escritos y monitor del DOF. En pausa desde el 28/12/2026; el monitor del DOF sigue activo.",
+      "pausa": {
+        "desde": "2026-12-28",
+        "detalle": "INDEP, boletines de la Junta y del TFCA, Cerebro y carga de datos del Panel de la firma. El DOF y el Semanario siguen activos.",
+        "piezas": ["indep-seguimiento", "tfca", "panel-firma", "panel-carga"],
+        "areas": ["INDEP", "Cerebro"]
+      },
       "repos": [
         "Cerebro-Castorena-",
         "INDEP",
