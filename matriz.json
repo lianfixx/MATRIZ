@@ -1553,6 +1553,12 @@
           "registro": [
             {
               "fecha": "2026-12-29",
+              "titulo": "Bitácora: Panel de MILLA con avisos y sitio publicados",
+              "agente": "Claude Code (sesión en la nube)",
+              "pendiente": "lo de Emi está en «Pendientes» de la bitácora."
+            },
+            {
+              "fecha": "2026-12-29",
               "titulo": "Bitácora: portada original del sitio de MILLA publicada",
               "agente": "Claude Code (sesión en la nube)",
               "pendiente": "lo de Emi está en «Pendientes» de la bitácora."
@@ -1592,12 +1598,6 @@
               "titulo": "Bitácora: sitio de MILLA sin publicar por el Box sin saldo, límite de la nube y control en rojo",
               "agente": "Claude Code (sesión en la nube)",
               "pendiente": "Emi recarga el Box o decide otra vía para publicar; después Claude publica el sitio de MILLA."
-            },
-            {
-              "fecha": "2026-12-10",
-              "titulo": "Entorno Cloudflare por API: no_configurado",
-              "agente": "GitHub Actions (scripts/entorno_api.py)",
-              "pendiente": "relevo de la suscripción"
             }
           ],
           "actividad": {
@@ -1619,10 +1619,10 @@
               2,
               0,
               12,
-              2
+              3
             ],
             "actores_60d": {
-              "Claude": 38,
+              "Claude": 39,
               "GitHub Actions": 1,
               "Emi": 3
             }
@@ -2544,9 +2544,9 @@
           2,
           4,
           13,
-          2
+          3
         ],
-        "esta_semana": 2,
+        "esta_semana": 3,
         "semana_pasada": 13,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2592,10 +2592,10 @@
       139,
       135,
       133,
-      32
+      33
     ],
     "actores_60d": {
-      "Claude": 948,
+      "Claude": 949,
       "Emi": 129,
       "GitHub Actions": 105,
       "ChatGPT · Codex": 36
