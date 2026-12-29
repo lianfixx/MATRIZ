@@ -1,5 +1,14 @@
 # Cambios
 
+## 2026-12-29 · Estándar de Emi para páginas y todo lo que se ve
+
+- Agente: Claude Code (sesión en la nube con Emi)
+- Solicitud: Emi, 28/12/2026, en chat: «estas instrucciones, guárdalas, por favor, en tu memoria para cualquier página o cosa que hagamos y vayamos mejorándolas».
+- Cambios: `docs/ESTANDAR_PAGINAS.md` guarda sus instrucciones, qué significa cada una al trabajar, el método, lo que se rechaza, la revisión final y una bitácora que crece con cada corrección. `EMI.md` gana una regla que lo resume, para que la lea cualquier IA y el conector de la Matriz.
+- Archivos: `docs/ESTANDAR_PAGINAS.md`, `EMI.md`, `CHANGELOG.md`.
+- Verificación: `python3 ia/test_guard.py` y `python3 -m unittest discover -s tools -p 'test_*.py'` → aprobado. `MATRIZ_GENERAL.md` y el panel la recogen en la siguiente actualización automática; no se editaron a mano.
+- Pendiente: ninguno.
+
 ## 2026-12-28 · Pausa del trabajo de Castorena, con un solo interruptor
 
 - Agente: Claude Code (sesión en la nube con Emi, claude-opus-5-6)
