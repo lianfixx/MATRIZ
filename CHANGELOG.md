@@ -1,5 +1,13 @@
 # Cambios
 
+## 2026-12-29 · Estándar de páginas: responsive medido de verdad
+
+- Agente: Claude Code (sesión en la nube con Emi)
+- Solicitud: Emi, 29/12/2026, en chat, auditar a fondo el responsive de Sistemas Digitales; y 28/12/2026, guardar sus instrucciones para cualquier página «y vayamos mejorándolas».
+- Cambios: tres puntos nuevos y uno ampliado en «Antes de decir listo», y un renglón en la bitácora de `docs/ESTANDAR_PAGINAS.md`.
+- Verificación: `python3 -m unittest discover -s tools -p 'test_*.py'` y `python3 ia/test_guard.py`.
+- Pendiente: ninguno.
+
 ## 2026-12-29 · Estándar de páginas: lo que enseñaron dos auditorías
 
 - Agente: Claude Code (sesión en la nube con Emi)

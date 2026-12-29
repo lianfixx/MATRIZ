@@ -107,7 +107,10 @@ Una marca puede pedir algo de esta lista: MILLA ABOGADOS usa marfil y Vicente Di
 - [ ] Cada trabajo que se enseña, abierto ese día, y su texto dice solo lo que hoy hace.
 - [ ] Comparada con el sitio anterior, para no perder información que el cliente ya tenía.
 - [ ] Auditada por alguien que no la construyó, una vez en seguridad y otra en diseño y textos.
-- [ ] Capturas miradas en 320, 390, 768, 1024, 1440 y 1920 px, sin desbordes.
+- [ ] Capturas miradas en 320, 390, 768, 1024, 1440 y 1920 px, sin desbordes, y también con el teléfono acostado y en pantallas bajas.
+- [ ] Anchos intermedios medidos uno por uno, no solo los conocidos. Las fallas viven entre un corte y otro.
+- [ ] Letra agrandada al 130, 160 y 200 % sin palabras partidas. Así abre los enlaces mucha gente desde WhatsApp.
+- [ ] Abierta en los tres motores, Chrome, Firefox y el de Safari.
 - [ ] Teclado, zoom al 200 %, contraste 4.5:1 en texto y axe sin fallas.
 - [ ] Sin 3D, sin JavaScript y con movimiento reducido se sigue entendiendo.
 - [ ] Teléfono real y Safari, o dicho con claridad que no se probó.
@@ -141,3 +144,4 @@ Cuando Emi corrige, aprueba o rechaza algo visual, la IA agrega un renglón aqu�
 | 29/12/2026 | Sistemas Digitales | Con todo en verde, una auditoría ajena encontró que la tecla Enter no mandaba el mensaje | Quien construye no se audita solo. Dos revisiones independientes antes de decir «listo» |
 | 29/12/2026 | Sistemas Digitales | La página nueva había perdido lo que incluye el mantenimiento, que sí estaba en la anterior | Antes de publicar se compara con el sitio vigente, dato por dato |
 | 29/12/2026 | Sistemas Digitales | El dibujo 3D salía cortado abajo en desplazamientos intermedios | Se miran capturas a medio camino entre secciones, no solo al inicio de cada una |
+| 29/12/2026 | Sistemas Digitales | «Audítame a fondo de manera perfecta el responsive». Los siete tamaños de siempre salían bien y aun así fallaba acostado, con letra grande y entre cortes | El responsive se mide en cientos de pantallas con cada estado abierto. Las piezas bajan de renglón solas y los cortes van en `em` |
