@@ -4,9 +4,9 @@ cerebro: "Sitios web"
 visibilidad: "público"
 ultimo_cambio: 2026-12-30
 skills: 0
-commits_8_semanas: 68
+commits_8_semanas: 69
 ultimo_agente: "Claude Code"
-pendiente: "un teléfono y un correo de trabajo para aclaraciones, que la ley pide mostrar antes de cobrar; las respuestas de Vicente; y fotos y diseño, que van en la siguiente entrada."
+pendiente: "que Vicente conteste, diga quién tomó cada foto y si se pueden usar, y confirme lo de Ámsterdam; poner en las condiciones a qué dice que no, cuando lo conteste; una revisión de las traducciones por alguien que hable cada idioma."
 github: "https://github.com/lianfixx/vicente-diablo"
 tags:
   - "repo"
@@ -24,12 +24,12 @@ Sitio de Vicente Diablo, músico de Puerto Escondido. Sirve para dejarle una pro
 
 ## Últimos registros
 
+- 30 dic 2026 · Página de empresas nueva, fotos enteras y cuestionario completo · Agente: Claude Code
 - 30 dic 2026 · Cuestionario para fiestas y negocios, y todo se pide por la página · Agente: Claude Code
 - 29 dic 2026 · Segunda revisión: arreglos después de publicar · Agente: Claude Code
 - 29 dic 2026 · Publicación de la página para negocios y los cobros · Agente: Claude Code
 - 29 dic 2026 · Página para negocios, cobros completos y cuestionario · Agente: Claude Code
-- 25 dic 2026 · Cuenta de Stripe activa y permisos de Cloudflare · Agente: Claude Code
 
 ## Pendiente más reciente
 
-un teléfono y un correo de trabajo para aclaraciones, que la ley pide mostrar antes de cobrar; las respuestas de Vicente; y fotos y diseño, que van en la siguiente entrada.
+que Vicente conteste, diga quién tomó cada foto y si se pueden usar, y confirme lo de Ámsterdam; poner en las condiciones a qué dice que no, cuando lo conteste; una revisión de las traducciones por alguien que hable cada idioma.

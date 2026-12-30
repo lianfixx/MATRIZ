@@ -1919,6 +1919,12 @@
           "registro": [
             {
               "fecha": "2026-12-30",
+              "titulo": "Página de empresas nueva, fotos enteras y cuestionario completo",
+              "agente": "Claude Code",
+              "pendiente": "que Vicente conteste, diga quién tomó cada foto y si se pueden usar, y confirme lo de Ámsterdam; poner en las condiciones a qué dice que no, cuando lo conteste; una revisión de las traducciones por alguien que hable cada idioma."
+            },
+            {
+              "fecha": "2026-12-30",
               "titulo": "Cuestionario para fiestas y negocios, y todo se pide por la página",
               "agente": "Claude Code",
               "pendiente": "un teléfono y un correo de trabajo para aclaraciones, que la ley pide mostrar antes de cobrar; las respuestas de Vicente; y fotos y diseño, que van en la siguiente entrada."
@@ -1958,12 +1964,6 @@
               "titulo": "Auditoría de fondo y arreglos",
               "agente": "Claude Code",
               "pendiente": "antes de encender los cobros, decir en el sitio quién pone el sonido, con lo que Vicente conteste (README, «Qué falta para cobrar»)."
-            },
-            {
-              "fecha": "2026-12-25",
-              "titulo": "Cuestionario corto",
-              "agente": "Claude Code",
-              "pendiente": "que Emi lo apruebe y lo mande, y que Vicente lo conteste."
             }
           ],
           "actividad": {
@@ -1985,11 +1985,11 @@
               0,
               0,
               26,
-              5
+              6
             ],
             "actores_60d": {
-              "Emi": 28,
-              "Claude": 40
+              "Claude": 41,
+              "Emi": 28
             }
           }
         }
@@ -2563,9 +2563,9 @@
           0,
           0,
           26,
-          5
+          6
         ],
-        "esta_semana": 5,
+        "esta_semana": 6,
         "semana_pasada": 26,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2592,10 +2592,10 @@
       139,
       135,
       133,
-      37
+      38
     ],
     "actores_60d": {
-      "Claude": 951,
+      "Claude": 952,
       "Emi": 130,
       "GitHub Actions": 106,
       "ChatGPT · Codex": 36
