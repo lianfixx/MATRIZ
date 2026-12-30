@@ -22,14 +22,14 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 | [[Contenido y video]] | 8 | 4 commits | 0 días | 0 | Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio, X, Instagram, TikTok, LinkedIn, la matriz de redes (REDES) e historias de Instagram. |
 | [[Estudio]] | 2 | 0 commits | 34 días | 0 | Maestría en Alta Dirección y pizarras de estudio. |
 | [[Productos]] | 2 | 3 commits | 1 días | 0 | Productos propios de Emi: PANEL FIRMA (gestión jurídica) y Mes (finanzas personales). |
-| [[Herramientas]] | 6 | 3 commits | 0 días | 0 | Piezas que sirven a todos los cerebros: estilo de Emi, selector de modelo, entorno de Cloudflare, computadora virtual (Simular Box), ingeniería inversa y biblioteca de templates web de Imperio (PRIVADO-IMPERIO). |
+| [[Herramientas]] | 6 | 4 commits | -1 días | 0 | Piezas que sirven a todos los cerebros: estilo de Emi, selector de modelo, entorno de Cloudflare, computadora virtual (Simular Box), ingeniería inversa y biblioteca de templates web de Imperio (PRIVADO-IMPERIO). |
 | [[Sitios web]] | 3 | 4 commits | 0 días | 0 | Sitios web de Emi ya publicados que se recuperan y mantienen: su página personal (emilianomilla.site), Sistemas Digitales y Vicente Diablo (música en vivo). |
 
 ## Lo último que se hizo
 
+- 30 dic 2026 · **cloudfare** · Bitácora: DNS del dominio de MILLA, en curso · Agente: Claude Code (sesión en la nube)
 - 29 dic 2026 · **cloudfare** · Bitácora: Panel de MILLA con avisos y sitio publicados · Agente: Claude Code (sesión en la nube)
 - 29 dic 2026 · **cloudfare** · Bitácora: portada original del sitio de MILLA publicada · Agente: Claude Code (sesión en la nube)
-- 29 dic 2026 · **cloudfare** · Bitácora: sitio de MILLA publicado sin Buzón y arreglo de Castorena en `main` · Agente: Claude Code (sesión en la nube)
 - 29 dic 2026 · **vicente-diablo** · Segunda revisión: arreglos después de publicar · Agente: Claude Code
 - 29 dic 2026 · **vicente-diablo** · Publicación de la página para negocios y los cobros · Agente: Claude Code
 - 29 dic 2026 · **vicente-diablo** · Página para negocios, cobros completos y cuestionario · Agente: Claude Code

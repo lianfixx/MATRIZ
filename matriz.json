@@ -1546,11 +1546,17 @@
           "url": "https://github.com/lianfixx/cloudfare",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-12-29",
+          "ultimo_cambio": "2026-12-30",
           "resumen": "Entorno para que Claude Code, Codex y Muse trabajen con Cloudflare a través del CLI oficial cf. Solo la conexión, las reglas y el registro; no incluye proyectos.",
           "skills": [],
           "protocolo": "1.1.0",
           "registro": [
+            {
+              "fecha": "2026-12-30",
+              "titulo": "Bitácora: DNS del dominio de MILLA, en curso",
+              "agente": "Claude Code (sesión en la nube)",
+              "pendiente": "lo de Emi está en «Pendientes» de la bitácora."
+            },
             {
               "fecha": "2026-12-29",
               "titulo": "Bitácora: Panel de MILLA con avisos y sitio publicados",
@@ -1592,12 +1598,6 @@
               "titulo": "Bitácora: Worker que no arrancaba, Workers Builds como vía sin Box y dos commits sin registrar",
               "agente": "Claude Code (sesión en la nube)",
               "pendiente": "Emi conecta los dos Workers con GitHub o recarga el Box; después Claude publica y comprueba."
-            },
-            {
-              "fecha": "2026-12-25",
-              "titulo": "Bitácora: sitio de MILLA sin publicar por el Box sin saldo, límite de la nube y control en rojo",
-              "agente": "Claude Code (sesión en la nube)",
-              "pendiente": "Emi recarga el Box o decide otra vía para publicar; después Claude publica el sitio de MILLA."
             }
           ],
           "actividad": {
@@ -1619,10 +1619,10 @@
               2,
               0,
               12,
-              3
+              4
             ],
             "actores_60d": {
-              "Claude": 39,
+              "Claude": 40,
               "GitHub Actions": 1,
               "Emi": 3
             }
@@ -2544,11 +2544,11 @@
           2,
           4,
           13,
-          3
+          4
         ],
-        "esta_semana": 3,
+        "esta_semana": 4,
         "semana_pasada": 13,
-        "dias_sin_movimiento": 0,
+        "dias_sin_movimiento": -1,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 1,
@@ -2592,10 +2592,10 @@
       139,
       135,
       133,
-      33
+      34
     ],
     "actores_60d": {
-      "Claude": 949,
+      "Claude": 950,
       "Emi": 129,
       "GitHub Actions": 105,
       "ChatGPT · Codex": 36
