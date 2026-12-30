@@ -1,5 +1,14 @@
 # Cambios
 
+## 2026-12-30 · Estándar de páginas: fluidez medida
+
+- Agente: Claude Code (sesión en la nube con Emi)
+- Solicitud: Emi, 30/12/2026, en chat: «Sin quitar calidad ni nada, hazme más fluida la página por favor»; y 28/12/2026, guardar sus instrucciones para cualquier página «y vayamos mejorándolas».
+- Cambios: cuatro reglas en «Movimiento y 3D» y un renglón en la bitácora de `docs/ESTANDAR_PAGINAS.md`.
+- Archivos: `docs/ESTANDAR_PAGINAS.md`, `CHANGELOG.md`.
+- Verificación: `python3 -m unittest discover -s tools -p 'test_*.py'` y `python3 ia/test_guard.py`.
+- Pendiente: ninguno.
+
 ## 2026-12-29 · Estándar de páginas: el camino de MILLA ABOGADOS
 
 - Agente: Claude Code (sesión en la nube con Emi)

@@ -109,6 +109,10 @@ Abre la página en ocho tamaños, aprieta cada botón, prueba cada enlace, la re
 - Si el dispositivo no puede con el 3D, queda un dibujo digno. Nunca un hueco.
 - Se dibuja solo cuando algo se mueve. Se respeta la preferencia de movimiento reducido.
 - El texto se lee sin esperar animaciones y nadie secuestra el desplazamiento.
+- La fluidez se mide, no se supone. Con el procesador frenado cuatro veces, se suma el trabajo que hace la página al bajarla completa, antes y después de cada cambio, y se comparan fotos para comprobar que se ve igual.
+- Lo que baja con el texto vive dentro de su sección. Un dibujo fijo que persigue al texto con cálculos en cada cuadro siempre llega tarde.
+- Si nada cambió, no se dibuja. La preparación del 3D es pesada, así que se parte en pasos y empieza cuando la página ya se pintó.
+- Lo que se abre y se cierra se prueba también en Safari y Firefox, porque a veces ahí la animación no existe y el contenido salta.
 
 ## Lo que se rechaza de entrada
 
@@ -186,3 +190,4 @@ Cuando Emi corrige, aprueba o rechaza algo visual, la IA agrega un renglón aqu�
 | 29/12/2026 | MILLA ABOGADOS | Una línea nueva pasó el tope de palabras y la prueba la detuvo | Se acorta el texto, no se mueve el tope |
 | 29/12/2026 | MILLA ABOGADOS | El revisor marcaba enlaces «difíciles de tocar» que sí medían 44 px, porque medía la caja y no donde cae el dedo | El revisor mide punto por punto. Vive en este repositorio, en `tools/`, y desde ahí se copia |
 | 29/12/2026 | MILLA ABOGADOS | Con la letra del navegador al doble, el encabezado se salía a 1000 px de ancho | Los cortes en `em` se comprueban con el tamaño de letra del navegador, no solo con zoom |
+| 30/12/2026 | Sistemas Digitales | «Sin quitar calidad ni nada, hazme más fluida la página» | El dibujo vive dentro de su sección, el 3D se prepara por pasos y solo se dibuja lo que cambia. El trabajo al bajar la página quedó en cerca de la cuarta parte y se ve igual |
