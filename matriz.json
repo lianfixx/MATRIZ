@@ -1912,11 +1912,17 @@
           "url": "https://github.com/lianfixx/vicente-diablo",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-12-29",
+          "ultimo_cambio": "2026-12-30",
           "resumen": "Sitio de Vicente Diablo, músico de Puerto Escondido. Sirve para dejarle una propina, conocer su música y contratarlo.",
           "skills": [],
           "protocolo": "1.1.0",
           "registro": [
+            {
+              "fecha": "2026-12-30",
+              "titulo": "Cuestionario para fiestas y negocios, y todo se pide por la página",
+              "agente": "Claude Code",
+              "pendiente": "un teléfono y un correo de trabajo para aclaraciones, que la ley pide mostrar antes de cobrar; las respuestas de Vicente; y fotos y diseño, que van en la siguiente entrada."
+            },
             {
               "fecha": "2026-12-29",
               "titulo": "Segunda revisión: arreglos después de publicar",
@@ -1958,12 +1964,6 @@
               "titulo": "Cuestionario corto",
               "agente": "Claude Code",
               "pendiente": "que Emi lo apruebe y lo mande, y que Vicente lo conteste."
-            },
-            {
-              "fecha": "2026-12-24",
-              "titulo": "Publicación del sitio nuevo y correcciones de hechos",
-              "agente": "Claude Code",
-              "pendiente": "lo que solo pueden dar Emi y Vicente (cuenta de cobro, precios, facturación, rider, fotos con crédito, agencia en Países Bajos)."
             }
           ],
           "actividad": {
@@ -1985,11 +1985,11 @@
               0,
               0,
               26,
-              4
+              5
             ],
             "actores_60d": {
-              "Claude": 40,
-              "Emi": 27
+              "Emi": 28,
+              "Claude": 40
             }
           }
         }
@@ -2563,11 +2563,11 @@
           0,
           0,
           26,
-          4
+          5
         ],
-        "esta_semana": 4,
+        "esta_semana": 5,
         "semana_pasada": 26,
-        "dias_sin_movimiento": 0,
+        "dias_sin_movimiento": -1,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 1,
@@ -2592,11 +2592,11 @@
       139,
       135,
       133,
-      34
+      35
     ],
     "actores_60d": {
       "Claude": 950,
-      "Emi": 129,
+      "Emi": 130,
       "GitHub Actions": 105,
       "ChatGPT · Codex": 36
     },

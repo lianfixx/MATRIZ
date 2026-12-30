@@ -23,16 +23,16 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 | [[Estudio]] | 2 | 0 commits | 34 días | 0 | Maestría en Alta Dirección y pizarras de estudio. |
 | [[Productos]] | 2 | 3 commits | 1 días | 0 | Productos propios de Emi: PANEL FIRMA (gestión jurídica) y Mes (finanzas personales). |
 | [[Herramientas]] | 6 | 4 commits | -1 días | 0 | Piezas que sirven a todos los cerebros: estilo de Emi, selector de modelo, entorno de Cloudflare, computadora virtual (Simular Box), ingeniería inversa y biblioteca de templates web de Imperio (PRIVADO-IMPERIO). |
-| [[Sitios web]] | 3 | 4 commits | 0 días | 0 | Sitios web de Emi ya publicados que se recuperan y mantienen: su página personal (emilianomilla.site), Sistemas Digitales y Vicente Diablo (música en vivo). |
+| [[Sitios web]] | 3 | 5 commits | -1 días | 0 | Sitios web de Emi ya publicados que se recuperan y mantienen: su página personal (emilianomilla.site), Sistemas Digitales y Vicente Diablo (música en vivo). |
 
 ## Lo último que se hizo
 
 - 30 dic 2026 · **cloudfare** · Bitácora: DNS del dominio de MILLA, en curso · Agente: Claude Code (sesión en la nube)
+- 30 dic 2026 · **vicente-diablo** · Cuestionario para fiestas y negocios, y todo se pide por la página · Agente: Claude Code
 - 29 dic 2026 · **cloudfare** · Bitácora: Panel de MILLA con avisos y sitio publicados · Agente: Claude Code (sesión en la nube)
 - 29 dic 2026 · **cloudfare** · Bitácora: portada original del sitio de MILLA publicada · Agente: Claude Code (sesión en la nube)
 - 29 dic 2026 · **vicente-diablo** · Segunda revisión: arreglos después de publicar · Agente: Claude Code
 - 29 dic 2026 · **vicente-diablo** · Publicación de la página para negocios y los cobros · Agente: Claude Code
-- 29 dic 2026 · **vicente-diablo** · Página para negocios, cobros completos y cuestionario · Agente: Claude Code
 - 28 dic 2026 · **X** · Algoritmo de X por la API: el commit de X ya está en un pull request abierto · Agente: GitHub Actions (workflow «algoritmo-api.yml», corrida [teléfono]), sin modelo
 - 27 dic 2026 · **HISTORIAS-** · Revisión semanal del nicho (21 al 27 de diciembre) · Agente: Claude Code (sesión en la nube, tarea programada)
 - 24 dic 2026 · **ACCION-TLALNEPANTLA-** · El código de La ruta y del panel, y guía de entrega · Agente: Claude (claude-opus-5-6)

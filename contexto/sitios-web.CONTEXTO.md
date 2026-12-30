@@ -37,12 +37,12 @@ Sitio público: https://emiliano-milla.emilianomilla.chatgpt.site
 
 ### vicente-diablo (público)
 
-https://github.com/lianfixx/vicente-diablo · último cambio: 29 dic 2026
+https://github.com/lianfixx/vicente-diablo · último cambio: 30 dic 2026
 
 Sitio de Vicente Diablo, músico de Puerto Escondido. Sirve para dejarle una propina, conocer su música y contratarlo.
 
-Último registro: 29 dic 2026 · Segunda revisión: arreglos después de publicar · Agente: Claude Code
-Pendiente: si una devolución falla en el banco del cliente, el panel no lo dice; se ve en Stripe. Es poco frecuente. Lo demás, en las entradas siguientes.
+Último registro: 30 dic 2026 · Cuestionario para fiestas y negocios, y todo se pide por la página · Agente: Claude Code
+Pendiente: un teléfono y un correo de trabajo para aclaraciones, que la ley pide mostrar antes de cobrar; las respuestas de Vicente; y fotos y diseño, que van en la siguiente entrada.
 
 ## Skills instaladas en Claude
 

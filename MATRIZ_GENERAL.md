@@ -61,9 +61,9 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Estudio | 2 | 0 | 0 | 34 | 0 | 0 |
 | Productos | 2 | 3 | 20 | 1 | 0 | 0 |
 | Herramientas | 6 | 4 | 13 | -1 | 0 | 0 |
-| Sitios web | 3 | 4 | 26 | 0 | 0 | 0 |
+| Sitios web | 3 | 5 | 26 | -1 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 950, Emi 129, GitHub Actions 105, ChatGPT · Codex 36.
+Quién trabajó en los últimos 60 días (commits): Claude 950, Emi 130, GitHub Actions 105, ChatGPT · Codex 36.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -284,10 +284,10 @@ Sitios web de Emi ya publicados que se recuperan y mantienen: su página persona
 - **sistemas-digitales** (público) · https://github.com/lianfixx/sistemas-digitales · último cambio 25 nov 2026
   - Sitio público: https://emiliano-milla.emilianomilla.chatgpt.site
   - Último: 25 nov 2026 · Control automático entre IA (registro y secretos) · claude.ai (sesión en la nube desde Claude in Chrome, claude-opus-5-5)
-- **vicente-diablo** (público) · https://github.com/lianfixx/vicente-diablo · último cambio 29 dic 2026
+- **vicente-diablo** (público) · https://github.com/lianfixx/vicente-diablo · último cambio 30 dic 2026
   - Sitio de Vicente Diablo, músico de Puerto Escondido. Sirve para dejarle una propina, conocer su música y contratarlo.
-  - Último: 29 dic 2026 · Segunda revisión: arreglos después de publicar · Claude Code
-  - Pendiente: si una devolución falla en el banco del cliente, el panel no lo dice; se ve en Stripe. Es poco frecuente. Lo demás, en las entradas siguientes.
+  - Último: 30 dic 2026 · Cuestionario para fiestas y negocios, y todo se pide por la página · Claude Code
+  - Pendiente: un teléfono y un correo de trabajo para aclaraciones, que la ley pide mostrar antes de cobrar; las respuestas de Vicente; y fotos y diseño, que van en la siguiente entrada.
 
 ### Skills instaladas en Claude
 
