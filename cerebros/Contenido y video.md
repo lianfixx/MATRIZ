@@ -21,7 +21,7 @@ Parte de la [[MATRIZ]].
 - [[REDES|REDES]] · público · 30 dic 2026 · 1 skill(s)
 - [[Instagram|Instagram]] · público · 13 nov 2026 · 1 skill(s)
 - [[TikTok|TikTok]] · público · 6 dic 2026 · 1 skill(s)
-- [[LinkedIn|LinkedIn]] · público · 15 dic 2026 · 1 skill(s)
+- [[LinkedIn|LinkedIn]] · público · 30 dic 2026 · 1 skill(s)
 - [[video-vox|video-vox]] · público · 14 jul 2026 · 1 skill(s)
 
 ## Tareas programadas

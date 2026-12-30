@@ -86,14 +86,14 @@ Skills: `tiktok-studio`
 
 ### LinkedIn (público)
 
-https://github.com/lianfixx/LinkedIn · último cambio: 15 dic 2026
+https://github.com/lianfixx/LinkedIn · último cambio: 30 dic 2026
 
 Skill para planear, redactar, revisar, entregar para publicar y medir lo que Emi publica en su perfil personal de LinkedIn (linkedin.com/in/emiliano-milla). Sirve en cualquier IA.
 
 Skills: `linkedin-pro`
 
-Último registro: 14 dic 2026 · Post del cierre como Enlace Universitario Banxico publicado · Agente: Claude Code (sesión en la nube)
-Pendiente: métricas a los 7 días (21/12); enlaces de los posts del mapa (18/11) y de The Economist (19/11).
+Último registro: 30 dic 2026 · Revisión del perfil y diez publicaciones borradas por orden de Emi · Agente: Claude Code (sesión en la nube)
+Pendiente: respuestas de Emi; anotar mapa y The Economist con `publicado`; revisión semanal de fuentes vencida; corregir los posts del 13 y 16/11, porque Hacienda publicó los sectores en el DOF del 27/11 (Acuerdo [expediente]).
 
 ### video-vox (público)
 
