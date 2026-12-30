@@ -1553,6 +1553,12 @@
           "registro": [
             {
               "fecha": "2026-12-30",
+              "titulo": "Bitácora: dominio nuevo de MILLA dado de alta, falta activarlo",
+              "agente": "Claude Code (sesión en la nube)",
+              "pendiente": "lo de Emi está en «Pendientes» de la bitácora."
+            },
+            {
+              "fecha": "2026-12-30",
               "titulo": "Bitácora: DNS del dominio de MILLA, en curso",
               "agente": "Claude Code (sesión en la nube)",
               "pendiente": "lo de Emi está en «Pendientes» de la bitácora."
@@ -1592,12 +1598,6 @@
               "titulo": "Bitácora: migración 0007 aplicada, conexión con GitHub pendiente de Emi y versión de wrangler",
               "agente": "Claude Code (sesión en la nube)",
               "pendiente": "Emi conecta los dos Workers con GitHub o recarga el Box; después Claude publica y comprueba."
-            },
-            {
-              "fecha": "2026-12-25",
-              "titulo": "Bitácora: Worker que no arrancaba, Workers Builds como vía sin Box y dos commits sin registrar",
-              "agente": "Claude Code (sesión en la nube)",
-              "pendiente": "Emi conecta los dos Workers con GitHub o recarga el Box; después Claude publica y comprueba."
             }
           ],
           "actividad": {
@@ -1619,10 +1619,10 @@
               2,
               0,
               12,
-              4
+              5
             ],
             "actores_60d": {
-              "Claude": 40,
+              "Claude": 41,
               "GitHub Actions": 1,
               "Emi": 3
             }
@@ -2544,9 +2544,9 @@
           2,
           4,
           13,
-          4
+          5
         ],
-        "esta_semana": 4,
+        "esta_semana": 5,
         "semana_pasada": 13,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2592,10 +2592,10 @@
       139,
       135,
       133,
-      36
+      37
     ],
     "actores_60d": {
-      "Claude": 950,
+      "Claude": 951,
       "Emi": 130,
       "GitHub Actions": 106,
       "ChatGPT · Codex": 36

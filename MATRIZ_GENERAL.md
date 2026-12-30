@@ -60,10 +60,10 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Contenido y video | 8 | 5 | 9 | 0 | 0 | 0 |
 | Estudio | 2 | 0 | 0 | 35 | 0 | 0 |
 | Productos | 2 | 3 | 20 | 2 | 0 | 0 |
-| Herramientas | 6 | 4 | 13 | 0 | 0 | 0 |
+| Herramientas | 6 | 5 | 13 | 0 | 0 | 0 |
 | Sitios web | 3 | 5 | 26 | 0 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 950, Emi 130, GitHub Actions 106, ChatGPT · Codex 36.
+Quién trabajó en los últimos 60 días (commits): Claude 951, Emi 130, GitHub Actions 106, ChatGPT · Codex 36.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -252,7 +252,7 @@ Piezas que sirven a todos los cerebros: estilo de Emi, selector de modelo, entor
 - **selector-modelos** (privado) · https://github.com/lianfixx/selector-modelos · último cambio 27 dic 2026
 - **cloudfare** (público) · https://github.com/lianfixx/cloudfare · último cambio 30 dic 2026
   - Entorno para que Claude Code, Codex y Muse trabajen con Cloudflare a través del CLI oficial cf. Solo la conexión, las reglas y el registro; no incluye proyectos.
-  - Último: 30 dic 2026 · Bitácora: DNS del dominio de MILLA, en curso · Claude Code (sesión en la nube)
+  - Último: 30 dic 2026 · Bitácora: dominio nuevo de MILLA dado de alta, falta activarlo · Claude Code (sesión en la nube)
   - Pendiente: lo de Emi está en «Pendientes» de la bitácora.
 - **box-simular** (privado) · https://github.com/lianfixx/box-simular · último cambio 11 nov 2026
 - **rea-ingenieria-inversa** (privado) · https://github.com/lianfixx/rea-ingenieria-inversa · último cambio 11 nov 2026
