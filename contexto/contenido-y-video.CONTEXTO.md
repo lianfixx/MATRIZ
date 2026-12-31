@@ -92,8 +92,8 @@ Skill para planear, redactar, revisar, entregar para publicar y medir lo que Emi
 
 Skills: `linkedin-pro`
 
-Último registro: 30 dic 2026 · «Acerca de» nuevo en el perfil · Agente: Claude Code (sesión en la nube)
-Pendiente: foto (la actual trae una marca de agua), aptitudes que no corresponden, destacados y publicaciones dudosas o por corregir.
+Último registro: 31 dic 2026 · Catorce aptitudes fuera del perfil · Agente: Claude Code (sesión en la nube)
+Pendiente: foto real de Emi; publicaciones dudosas y las nueve por corregir.
 
 ### video-vox (público)
 

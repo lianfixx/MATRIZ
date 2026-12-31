@@ -1122,6 +1122,12 @@
           "protocolo": "1.1.0",
           "registro": [
             {
+              "fecha": "2026-12-31",
+              "titulo": "Catorce aptitudes fuera del perfil",
+              "agente": "Claude Code (sesión en la nube)",
+              "pendiente": "foto real de Emi; publicaciones dudosas y las nueve por corregir."
+            },
+            {
               "fecha": "2026-12-30",
               "titulo": "«Acerca de» nuevo en el perfil",
               "agente": "Claude Code (sesión en la nube)",
@@ -1162,12 +1168,6 @@
               "titulo": "Post de The Economist aprobado para el jueves 19",
               "agente": "Claude Code (sesión en la nube)",
               "pendiente": "el enlace cuando salga el 19 a las 8:30."
-            },
-            {
-              "fecha": "2026-11-17",
-              "titulo": "Post del mapa aprobado; Emi lo publica él",
-              "agente": "Claude Code (sesión en la nube)",
-              "pendiente": "el enlace del post cuando salga; la pieza de The Economist (lunes 23) espera que Emi elija A o B."
             }
           ],
           "actividad": {
@@ -1189,10 +1189,10 @@
               0,
               1,
               0,
-              4
+              5
             ],
             "actores_60d": {
-              "Claude": 30,
+              "Claude": 31,
               "Emi": 1
             }
           }
@@ -2487,9 +2487,9 @@
           8,
           12,
           9,
-          9
+          10
         ],
-        "esta_semana": 9,
+        "esta_semana": 10,
         "semana_pasada": 9,
         "dias_sin_movimiento": -1,
         "pendientes_abiertos": 0,
@@ -2592,10 +2592,10 @@
       139,
       135,
       133,
-      45
+      46
     ],
     "actores_60d": {
-      "Claude": 956,
+      "Claude": 957,
       "Emi": 130,
       "GitHub Actions": 109,
       "ChatGPT · Codex": 36
