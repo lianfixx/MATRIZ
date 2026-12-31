@@ -57,13 +57,13 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Castorena | 5 | 19 | 60 | 1 | 0 | 0 |
 | MILLA ABOGADOS | 5 | 0 | 0 | 56 | 0 | 0 |
 | Acción Tlalnepantla | 1 | 0 | 5 | 6 | 0 | 0 |
-| Contenido y video | 8 | 7 | 9 | -1 | 0 | 0 |
+| Contenido y video | 8 | 8 | 9 | -1 | 0 | 0 |
 | Estudio | 2 | 0 | 0 | 35 | 0 | 0 |
 | Productos | 2 | 3 | 20 | 2 | 0 | 0 |
 | Herramientas | 6 | 5 | 13 | 0 | 0 | 0 |
 | Sitios web | 3 | 6 | 26 | 0 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 954, Emi 130, GitHub Actions 106, ChatGPT · Codex 36.
+Quién trabajó en los últimos 60 días (commits): Claude 955, Emi 130, GitHub Actions 106, ChatGPT · Codex 36.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -188,8 +188,8 @@ Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio,
   - Último: 6 dic 2026 · Fuentes de TikTok verificadas · GitHub Actions (workflow fuentes.yml)
 - **LinkedIn** (público) · https://github.com/lianfixx/LinkedIn · último cambio 31 dic 2026 · skills: linkedin-pro
   - Skill para planear, redactar, revisar, entregar para publicar y medir lo que Emi publica en su perfil personal de LinkedIn (linkedin.com/in/emiliano-milla). Sirve en cualquier IA.
-  - Último: 30 dic 2026 · Perfil sin servicio social; decisiones de Emi sobre partidos y titular · Claude Code (sesión en la nube)
-  - Pendiente: sí de Emi al titular y al «Acerca de»; foto, aptitudes y las demás publicaciones dudosas.
+  - Último: 30 dic 2026 · Titular nuevo en el perfil · Claude Code (sesión en la nube)
+  - Pendiente: sí de Emi al «Acerca de»; foto, aptitudes y publicaciones dudosas.
 - **video-vox** (público) · https://github.com/lianfixx/video-vox · último cambio 14 jul 2026 · skills: video-vox
   - Crea shorts verticales animados estilo Vox / documental educativo sobre cualquier tema, de punta a punta, con Claude Code + Remotion.
 

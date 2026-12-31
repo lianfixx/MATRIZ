@@ -19,7 +19,7 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 | [[Castorena]] | 5 | 19 commits | 1 días | 0 | Castorena Abogados: matriz de expedientes, INDEP, escritos y monitor del DOF. En pausa desde el 28/12/2026; el monitor del DOF sigue activo. |
 | [[MILLA ABOGADOS]] | 5 | 0 commits | 56 días | 0 | El despacho de Emi: sitio, asesorías, monitoreo de expedientes, captación e Impulso Libre. |
 | [[Acción Tlalnepantla]] | 1 | 0 commits | 6 días | 0 | Acción Política Juvenil Tlalnepantla (PAN): sitio, formatos, eventos y materiales. |
-| [[Contenido y video]] | 8 | 7 commits | -1 días | 0 | Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio, X, Instagram, TikTok, LinkedIn, la matriz de redes (REDES) e historias de Instagram. |
+| [[Contenido y video]] | 8 | 8 commits | -1 días | 0 | Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio, X, Instagram, TikTok, LinkedIn, la matriz de redes (REDES) e historias de Instagram. |
 | [[Estudio]] | 2 | 0 commits | 35 días | 0 | Maestría en Alta Dirección y pizarras de estudio. |
 | [[Productos]] | 2 | 3 commits | 2 días | 0 | Productos propios de Emi: PANEL FIRMA (gestión jurídica) y Mes (finanzas personales). |
 | [[Herramientas]] | 6 | 5 commits | 0 días | 0 | Piezas que sirven a todos los cerebros: estilo de Emi, selector de modelo, entorno de Cloudflare, computadora virtual (Simular Box), ingeniería inversa y biblioteca de templates web de Imperio (PRIVADO-IMPERIO). |
@@ -27,6 +27,7 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 
 ## Lo último que se hizo
 
+- 30 dic 2026 · **LinkedIn** · Titular nuevo en el perfil · Agente: Claude Code (sesión en la nube)
 - 30 dic 2026 · **LinkedIn** · Perfil sin servicio social; decisiones de Emi sobre partidos y titular · Agente: Claude Code (sesión en la nube)
 - 30 dic 2026 · **LinkedIn** · Revisión del perfil y diez publicaciones borradas por orden de Emi · Agente: Claude Code (sesión en la nube)
 - 30 dic 2026 · **cloudfare** · Bitácora: dominio nuevo de MILLA dado de alta, falta activarlo · Agente: Claude Code (sesión en la nube)
@@ -36,7 +37,6 @@ Para una IA: el archivo único es [MATRIZ_GENERAL.md](MATRIZ_GENERAL.md). Panel:
 - 29 dic 2026 · **cloudfare** · Bitácora: Panel de MILLA con avisos y sitio publicados · Agente: Claude Code (sesión en la nube)
 - 29 dic 2026 · **vicente-diablo** · Segunda revisión: arreglos después de publicar · Agente: Claude Code
 - 28 dic 2026 · **X** · Algoritmo de X por la API: el commit de X ya está en un pull request abierto · Agente: GitHub Actions (workflow «algoritmo-api.yml», corrida [teléfono]), sin modelo
-- 27 dic 2026 · **HISTORIAS-** · Revisión semanal del nicho (21 al 27 de diciembre) · Agente: Claude Code (sesión en la nube, tarea programada)
 
 ## Repositorios nuevos por clasificar
 

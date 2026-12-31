@@ -1123,6 +1123,12 @@
           "registro": [
             {
               "fecha": "2026-12-30",
+              "titulo": "Titular nuevo en el perfil",
+              "agente": "Claude Code (sesión en la nube)",
+              "pendiente": "sí de Emi al «Acerca de»; foto, aptitudes y publicaciones dudosas."
+            },
+            {
+              "fecha": "2026-12-30",
               "titulo": "Perfil sin servicio social; decisiones de Emi sobre partidos y titular",
               "agente": "Claude Code (sesión en la nube)",
               "pendiente": "sí de Emi al titular y al «Acerca de»; foto, aptitudes y las demás publicaciones dudosas."
@@ -1162,12 +1168,6 @@
               "titulo": "Documento de pagos digitales publicado",
               "agente": "Claude Code (sesión en la nube)",
               "pendiente": "métricas el 23/11/2026; las del video, el 20/11/2026."
-            },
-            {
-              "fecha": "2026-11-15",
-              "titulo": "Registro en el panel de redes",
-              "agente": "Claude Code (sesión en la nube)",
-              "pendiente": "registrar el documento como publicado, con su enlace, el 16/11."
             }
           ],
           "actividad": {
@@ -1189,10 +1189,10 @@
               0,
               1,
               0,
-              2
+              3
             ],
             "actores_60d": {
-              "Claude": 28,
+              "Claude": 29,
               "Emi": 1
             }
           }
@@ -2487,9 +2487,9 @@
           8,
           12,
           9,
-          7
+          8
         ],
-        "esta_semana": 7,
+        "esta_semana": 8,
         "semana_pasada": 9,
         "dias_sin_movimiento": -1,
         "pendientes_abiertos": 0,
@@ -2592,10 +2592,10 @@
       139,
       135,
       133,
-      40
+      41
     ],
     "actores_60d": {
-      "Claude": 954,
+      "Claude": 955,
       "Emi": 130,
       "GitHub Actions": 106,
       "ChatGPT · Codex": 36
