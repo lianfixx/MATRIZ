@@ -54,7 +54,7 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 
 | Cerebro | Repos | Commits esta semana | Semana pasada | Días sin movimiento | Pendientes | Vencidos |
 |---|---|---|---|---|---|---|
-| Castorena | 5 | 19 | 60 | 1 | 0 | 0 |
+| Castorena | 5 | 20 | 60 | 0 | 0 | 0 |
 | MILLA ABOGADOS | 5 | 0 | 0 | 56 | 0 | 0 |
 | Acción Tlalnepantla | 1 | 0 | 5 | 6 | 0 | 0 |
 | Contenido y video | 8 | 9 | 9 | -1 | 0 | 0 |
@@ -63,7 +63,7 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Herramientas | 6 | 5 | 13 | 0 | 0 | 0 |
 | Sitios web | 3 | 6 | 26 | 0 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 956, Emi 130, GitHub Actions 106, ChatGPT · Codex 36.
+Quién trabajó en los últimos 60 días (commits): Claude 956, Emi 130, GitHub Actions 107, ChatGPT · Codex 36.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -92,7 +92,7 @@ Castorena Abogados: matriz de expedientes, INDEP, escritos y monitor del DOF. En
 - **INDEP** (privado) · https://github.com/lianfixx/INDEP · último cambio 28 dic 2026
 - **Escritos-juridicos-CASTORENA** (público) · https://github.com/lianfixx/Escritos-juridicos-CASTORENA · último cambio 4 nov 2026 · skills: escritos-juridicos-castorena
 - **dof-juridico-monitor** (público) · https://github.com/lianfixx/dof-juridico-monitor · último cambio 29 dic 2026 · skills: dof-castorena
-- **dof-trabajo** (privado) · https://github.com/lianfixx/dof-trabajo · último cambio 29 dic 2026
+- **dof-trabajo** (privado) · https://github.com/lianfixx/dof-trabajo · último cambio 30 dic 2026
 
 ### Tareas programadas
 

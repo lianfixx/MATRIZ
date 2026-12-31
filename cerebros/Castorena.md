@@ -1,7 +1,7 @@
 ---
 tipo: "cerebro"
 repos: 5
-ultimo_cambio: 2026-12-29
+ultimo_cambio: 2026-12-30
 tags:
   - "cerebro"
 generado: "tools/generar.py · no editar a mano: se reescribe cada día"
@@ -19,7 +19,7 @@ Parte de la [[MATRIZ]].
 - [[INDEP|INDEP]] · privado · 28 dic 2026
 - [[Escritos-juridicos-CASTORENA|Escritos-juridicos-CASTORENA]] · público · 4 nov 2026 · 1 skill(s)
 - [[dof-juridico-monitor|dof-juridico-monitor]] · público · 29 dic 2026 · 1 skill(s)
-- [[dof-trabajo|dof-trabajo]] · privado · 29 dic 2026
+- [[dof-trabajo|dof-trabajo]] · privado · 30 dic 2026
 
 ## Tareas programadas
 
