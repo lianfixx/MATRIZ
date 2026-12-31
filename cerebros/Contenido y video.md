@@ -1,7 +1,7 @@
 ---
 tipo: "cerebro"
 repos: 8
-ultimo_cambio: 2026-12-30
+ultimo_cambio: 2026-12-31
 tags:
   - "cerebro"
 generado: "tools/generar.py · no editar a mano: se reescribe cada día"
@@ -21,7 +21,7 @@ Parte de la [[MATRIZ]].
 - [[REDES|REDES]] · público · 30 dic 2026 · 1 skill(s)
 - [[Instagram|Instagram]] · público · 13 nov 2026 · 1 skill(s)
 - [[TikTok|TikTok]] · público · 6 dic 2026 · 1 skill(s)
-- [[LinkedIn|LinkedIn]] · público · 30 dic 2026 · 1 skill(s)
+- [[LinkedIn|LinkedIn]] · público · 31 dic 2026 · 1 skill(s)
 - [[video-vox|video-vox]] · público · 14 jul 2026 · 1 skill(s)
 
 ## Tareas programadas
