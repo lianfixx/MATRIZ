@@ -71,14 +71,14 @@ Avisos: falló «Vigilante · relevo (anterior, reemplazada el 14/12)» (falló:
 
 ## Guardián (seguridad y privacidad)
 
-**41/100 · En riesgo** · revisión del 30 dic 2026. Audita todos los repositorios: llaves, historial de Git, credenciales, accesos, qué sale, datos de clientes, memoria para IA y origen de las skills. Aquí solo hay conteos; el detalle es privado (ver `docs/GUARDIAN.md`).
+**41/100 · En riesgo** · revisión del 31 dic 2026. Audita todos los repositorios: llaves, historial de Git, credenciales, accesos, qué sale, datos de clientes, memoria para IA y origen de las skills. Aquí solo hay conteos; el detalle es privado (ver `docs/GUARDIAN.md`).
 
 - 🔑 Llaves a la vista: Bien (3 bajo, 2 aviso)
 - 🕵️ Secretos en el historial de Git: Bien (3 aviso)
 - 🪪 Credenciales expuestas y vencimientos: Revisar (1 medio, 4 bajo)
 - 👥 Quién tiene acceso a qué: Revisar (1 medio, 6 bajo)
 - 📡 Qué sale de tu cuenta: Bien (2 aviso)
-- 🧾 Datos de clientes y personales expuestos: En riesgo (101 crítico, 183 alto, 44 bajo)
+- 🧾 Datos de clientes y personales expuestos: En riesgo (101 crítico, 183 alto, 46 bajo)
 - 🧠 Memoria para tus IA: Bien (sin hallazgos)
 - 📦 Origen de tus skills: Bien (sin hallazgos)
 
