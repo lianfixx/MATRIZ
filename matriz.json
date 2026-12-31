@@ -1,5 +1,5 @@
 {
-  "actualizada": "2026-12-30",
+  "actualizada": "2026-12-31",
   "propietario": "lianfixx",
   "panel": "https://matriz.milla-abogados.workers.dev",
   "cerebros": [
@@ -1546,11 +1546,17 @@
           "url": "https://github.com/lianfixx/cloudfare",
           "visibilidad": "público",
           "leido": true,
-          "ultimo_cambio": "2026-12-30",
+          "ultimo_cambio": "2026-12-31",
           "resumen": "Entorno para que Claude Code, Codex y Muse trabajen con Cloudflare a través del CLI oficial cf. Solo la conexión, las reglas y el registro; no incluye proyectos.",
           "skills": [],
           "protocolo": "1.1.0",
           "registro": [
+            {
+              "fecha": "2026-12-31",
+              "titulo": "Bitácora: dominio nuevo de MILLA activo y sitio publicado",
+              "agente": "Claude Code (sesión en la nube)",
+              "pendiente": "lo de Emi está en «Pendientes» de la bitácora."
+            },
             {
               "fecha": "2026-12-30",
               "titulo": "Bitácora: dominio nuevo de MILLA dado de alta, falta activarlo",
@@ -1592,12 +1598,6 @@
               "titulo": "Bitácora: npm de Workers Builds y nombre del Worker conectado",
               "agente": "Claude Code (sesión en la nube)",
               "pendiente": "Emi conecta los dos Workers con GitHub o recarga el Box; después Claude publica y comprueba."
-            },
-            {
-              "fecha": "2026-12-25",
-              "titulo": "Bitácora: migración 0007 aplicada, conexión con GitHub pendiente de Emi y versión de wrangler",
-              "agente": "Claude Code (sesión en la nube)",
-              "pendiente": "Emi conecta los dos Workers con GitHub o recarga el Box; después Claude publica y comprueba."
             }
           ],
           "actividad": {
@@ -1619,10 +1619,10 @@
               2,
               0,
               12,
-              5
+              6
             ],
             "actores_60d": {
-              "Claude": 41,
+              "Claude": 42,
               "GitHub Actions": 1,
               "Emi": 3
             }
@@ -2434,7 +2434,7 @@
         ],
         "esta_semana": 22,
         "semana_pasada": 60,
-        "dias_sin_movimiento": 0,
+        "dias_sin_movimiento": 1,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2453,7 +2453,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 0,
-        "dias_sin_movimiento": 56,
+        "dias_sin_movimiento": 57,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2472,7 +2472,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 5,
-        "dias_sin_movimiento": 6,
+        "dias_sin_movimiento": 7,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 1,
@@ -2491,7 +2491,7 @@
         ],
         "esta_semana": 10,
         "semana_pasada": 9,
-        "dias_sin_movimiento": -1,
+        "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 6,
@@ -2510,7 +2510,7 @@
         ],
         "esta_semana": 0,
         "semana_pasada": 0,
-        "dias_sin_movimiento": 35,
+        "dias_sin_movimiento": 36,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2529,7 +2529,7 @@
         ],
         "esta_semana": 3,
         "semana_pasada": 20,
-        "dias_sin_movimiento": 2,
+        "dias_sin_movimiento": 3,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 0,
@@ -2544,9 +2544,9 @@
           2,
           4,
           13,
-          5
+          6
         ],
-        "esta_semana": 5,
+        "esta_semana": 6,
         "semana_pasada": 13,
         "dias_sin_movimiento": 0,
         "pendientes_abiertos": 0,
@@ -2567,7 +2567,7 @@
         ],
         "esta_semana": 6,
         "semana_pasada": 26,
-        "dias_sin_movimiento": 0,
+        "dias_sin_movimiento": 1,
         "pendientes_abiertos": 0,
         "pendientes_vencidos": 0,
         "pendientes_de_repos": 1,
@@ -2592,10 +2592,10 @@
       139,
       135,
       133,
-      46
+      47
     ],
     "actores_60d": {
-      "Claude": 957,
+      "Claude": 958,
       "Emi": 130,
       "GitHub Actions": 109,
       "ChatGPT · Codex": 36
@@ -2605,31 +2605,31 @@
         "nombre": "Renovación de la conexión Claude–box",
         "fecha": "2027-01-07",
         "nota": "Intento automático mensual; si Google pide verificación, Emi la aprueba en el iPhone.",
-        "dias": 8
+        "dias": 7
       },
       {
         "nombre": "Token de GitHub «MATRIZ lectura»",
         "fecha": "2027-02-09",
         "nota": "Regenerarlo y guardarlo en el secreto MATRIZ_TOKEN.",
-        "dias": 41
+        "dias": 40
       },
       {
         "nombre": "Token de GitHub «MATRIZ escritura» (edición desde el panel)",
         "fecha": "2027-11-12",
         "nota": "Solo lianfixx/MATRIZ, Contents lectura y escritura. Regenerarlo y guardarlo en el secreto MATRIZ_ESCRITURA; si vence, el panel se ve pero no edita.",
-        "dias": 317
+        "dias": 316
       },
       {
         "nombre": "Llave de GitHub «Matriz administración (Claude)»",
         "fecha": "2027-11-12",
         "nota": "En la computadora virtual (~/.config/matriz/github-admin). Secretos, variables y workflows de los repositorios de Emi; no lee código. Regenerarla en GitHub con los mismos permisos.",
-        "dias": 317
+        "dias": 316
       },
       {
         "nombre": "Llave de Cloudflare «Matriz administración (Claude)»",
         "fecha": "2027-11-12",
         "nota": "En la computadora virtual (~/.config/matriz/cloudflare-admin). Solo «Tokens de API: Editar». Regenerarla con la plantilla «Crear tokens adicionales».",
-        "dias": 317
+        "dias": 316
       }
     ]
   },
