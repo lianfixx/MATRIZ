@@ -1,10 +1,10 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-31T02:00:50-0600",
+ "revisado": "2026-12-31T04:50:47-0600",
  "resumen": {
-  "ok": 11,
+  "ok": 10,
   "pendiente": 1,
-  "atencion": 2,
+  "atencion": 3,
   "falla": 0
  },
  "chequeos": [
@@ -102,10 +102,10 @@
    "id": "panel-extra-1",
    "area": "Paneles",
    "nombre": "Sitio de la Asociación (vista previa)",
-   "estado": "ok",
-   "detalle": "Responde.",
+   "estado": "atencion",
+   "detalle": "No respondió en esta revisión; lo vuelvo a probar en la siguiente.",
    "quien": "",
-   "desde": "2026-12-16T17:33"
+   "desde": "2026-12-31T04:50"
   },
   {
    "id": "panel-extra-2",
