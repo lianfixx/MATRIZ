@@ -1,5 +1,14 @@
 # Cambios
 
+## 2026-12-31 · MILLA ABOGADOS con dominio y correo nuevos
+
+- Agente: Claude Code (sesión en la nube con Emi)
+- Solicitud: Emi, 30/12/2026, en chat, que el dominio anterior de MILLA no aparezca; y 28/12/2026, guardar sus instrucciones para cualquier página «y vayamos mejorándolas».
+- Cambios: el canal de atención de la ficha de MILLA; un punto en «Antes de decir listo» y un renglón en la bitácora del estándar de páginas.
+- Archivos: `skills/nucleo-juridico/fichas/milla-abogados.datos.md`, `docs/ESTANDAR_PAGINAS.md`, `CHANGELOG.md`.
+- Verificación: `python3 -m unittest discover -s tools -p 'test_*.py'` y `python3 ia/test_guard.py`.
+- Pendiente: la skill de asesorías de MILLA todavía cita el correo anterior para licencias.
+
 ## 2026-12-30 · Estándar de páginas: fluidez medida
 
 - Agente: Claude Code (sesión en la nube con Emi)

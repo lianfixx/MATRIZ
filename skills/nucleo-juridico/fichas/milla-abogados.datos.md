@@ -13,7 +13,7 @@ Esta ficha no lleva datos de clientes, prospectos ni asuntos.
 - `verificacion_profesional_ref` → no viene en la skill (en blanco). Debe apuntar al documento privado donde consta la habilitación profesional.
 - `rol_de_quien_opera` → «por_confirmar» en la plantilla. Se fija en cada sesión: titular, persona abogada del equipo o auxiliar. Quien auxilia no se presenta como abogado.
 - `domicilio_profesional` → no viene en la skill. La skill pide confirmar el domicilio profesional real antes de emitir documentos y no reutilizar datos profesionales privados de otro expediente.
-- `canales_atencion` → no vienen en la skill los canales de atención a clientes. El único canal publicado es el de licencias: socios@millabogados.com (solicitudes y cotizaciones de licencia del método).
+- `canales_atencion` → contacto@millabogados.mx y el sitio https://millabogados.mx, públicos desde el 31 de diciembre de 2026 (dato de la firma; no viene en la skill). El correo del dominio anterior, que la skill todavía cita para licencias, ya no se usa.
 - `origen_del_metodo` → «MILLA Asesorías; no implica afiliación».
 
 ## Alcance autorizado

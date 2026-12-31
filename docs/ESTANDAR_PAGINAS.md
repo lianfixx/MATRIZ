@@ -149,6 +149,7 @@ Una marca puede pedir algo de esta lista: MILLA ABOGADOS usa marfil y Vicente Di
 - [ ] Copia de la base y migración antes que el código, con una restauración probada.
 - [ ] Se sabe quién atiende lo que llega y el aviso ya le llegó una vez.
 - [ ] Lo publicado es igual al repositorio, archivo por archivo.
+- [ ] Con dominio nuevo, revisada otra vez en su dirección final, con la consola abierta y un correo de ida y vuelta. El proveedor puede encender cosas por su cuenta, como un medidor de visitas.
 - [ ] Teclado, zoom al 200 %, contraste 4.5:1 en texto y axe sin fallas.
 - [ ] Sin 3D, sin JavaScript y con movimiento reducido se sigue entendiendo.
 - [ ] Teléfono real y Safari, o dicho con claridad que no se probó.
@@ -191,3 +192,4 @@ Cuando Emi corrige, aprueba o rechaza algo visual, la IA agrega un renglón aqu�
 | 29/12/2026 | MILLA ABOGADOS | El revisor marcaba enlaces «difíciles de tocar» que sí medían 44 px, porque medía la caja y no donde cae el dedo | El revisor mide punto por punto. Vive en este repositorio, en `tools/`, y desde ahí se copia |
 | 29/12/2026 | MILLA ABOGADOS | Con la letra del navegador al doble, el encabezado se salía a 1000 px de ancho | Los cortes en `em` se comprueban con el tamaño de letra del navegador, no solo con zoom |
 | 30/12/2026 | Sistemas Digitales | «Sin quitar calidad ni nada, hazme más fluida la página» | El dibujo vive dentro de su sección, el 3D se prepara por pasos y solo se dibuja lo que cambia. El trabajo al bajar la página quedó en cerca de la cuarta parte y se ve igual |
+| 31/12/2026 | MILLA ABOGADOS | Al abrir en su dominio, Cloudflare metió solo un medidor de visitas que el aviso de privacidad niega | La última revisión se hace en la dirección final, no en la de pruebas |
