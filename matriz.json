@@ -2844,11 +2844,11 @@
     ]
   },
   "vigilante": {
-    "revisado": "2026-12-31T04:50:47-0600",
+    "revisado": "2026-12-31T05:00:49-0600",
     "resumen": {
-      "ok": 10,
+      "ok": 11,
       "pendiente": 1,
-      "atencion": 3,
+      "atencion": 2,
       "falla": 0
     },
     "chequeos": [
@@ -2925,8 +2925,8 @@
       {
         "area": "Paneles",
         "nombre": "Sitio de la Asociación (vista previa)",
-        "estado": "atencion",
-        "detalle": "No respondió en esta revisión; lo vuelvo a probar en la siguiente.",
+        "estado": "ok",
+        "detalle": "Responde.",
         "quien": ""
       },
       {

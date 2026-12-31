@@ -1,13 +1,12 @@
 # Vigilante de las automatizaciones
 
-Última novedad registrada el 31/12/2026 a las 04:50 (hora de México). 10 en orden, 1 en espera, 3 con atención y 0 con falla.
+Última novedad registrada el 31/12/2026 a las 05:00 (hora de México). 11 en orden, 1 en espera, 2 con atención y 0 con falla.
 
 Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cómo funciona: `docs/VIGILANTE.md`.
 
 ## Qué necesita atención
 
 - **Rutinas de Claude (suscripción)** · Atención (lo toma el relevo de Claude). 1 de 27 rutinas fallaron o no corrieron en su último turno («Box · aviso de renovación de la conexión con Claude»). Desde 14/12 a las 19:51.
-- **Sitio de la Asociación (vista previa)** · Atención. No respondió en esta revisión; lo vuelvo a probar en la siguiente. Desde 31/12 a las 04:50.
 - **Renovación de la conexión Claude–box** · Atención (necesita a Emi). Vence en 7 día(s), el 07/01/2027. Desde 28/12 a las 00:03.
 
 ## Decisiones que esperan a Emi
@@ -35,7 +34,7 @@ No se vigila ni se relanza. Cómo reactivarlo: `docs/continuidad/PAUSAR_UN_TRABA
 | Paneles | Panel de la Matriz | En orden | Responde. |
 | Paneles | Panel de la firma | En orden | Responde. |
 | Paneles | Sitio de Acción Política Juvenil | En orden | Responde. |
-| Paneles | Sitio de la Asociación (vista previa) | Atención | No respondió en esta revisión; lo vuelvo a probar en la siguiente. |
+| Paneles | Sitio de la Asociación (vista previa) | En orden | Responde. |
 | Redes | Redes · inspiración por API | En orden | Al día («sin_novedades»). |
 | Vencimientos | Renovación de la conexión Claude–box | Atención | Vence en 7 día(s), el 07/01/2027. |
 
