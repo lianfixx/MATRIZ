@@ -1,9 +1,9 @@
 {
  "formato": "relevo-api-v1",
- "turno": "2026-12-31T19:50",
- "corrio": "2026-12-31T20:50",
+ "turno": "2027-01-01T07:50",
+ "corrio": "2027-01-01T08:50",
  "issue": 13,
- "mes": "2026-12",
+ "mes": "2027-01",
  "costo_mes_usd": 0.0,
  "llamadas_mes": 0,
  "ultima": {
