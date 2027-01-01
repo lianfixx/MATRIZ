@@ -1,6 +1,6 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2026-12-31T05:00:49-0600",
+ "revisado": "2026-12-31T20:50:46-0600",
  "resumen": {
   "ok": 11,
   "pendiente": 1,
@@ -130,8 +130,8 @@
    "area": "Claude",
    "nombre": "Rutinas de Claude (suscripción)",
    "estado": "atencion",
-   "detalle": "1 de 27 rutinas fallaron o no corrieron en su último turno («Box · aviso de renovación de la conexión con Claude»).",
-   "quien": "relevo",
+   "detalle": "El relevo de Claude no dejó su señal en el turno de las 19:50 de hoy; la última es de hoy.",
+   "quien": "emi",
    "desde": "2026-12-14T19:51"
   }
  ],
@@ -148,7 +148,7 @@
    "rutinas",
    "vence-0"
   ],
-  "huella": "6b23b7685bf2af11"
+  "huella": "60280fcb89f3a8ef"
  },
  "decisiones": [
   {
