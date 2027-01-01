@@ -1,11 +1,11 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2027-01-01T08:50:43-0600",
+ "revisado": "2027-01-01T14:00:43-0600",
  "resumen": {
   "ok": 11,
   "pendiente": 1,
-  "atencion": 2,
-  "falla": 0
+  "atencion": 1,
+  "falla": 1
  },
  "chequeos": [
   {
@@ -129,10 +129,10 @@
    "id": "rutinas",
    "area": "Claude",
    "nombre": "Rutinas de Claude (suscripción)",
-   "estado": "atencion",
-   "detalle": "El relevo de Claude no dejó su señal en el turno de las 07:50 de hoy; la última es de ayer.",
+   "estado": "falla",
+   "detalle": "Las rutinas de Claude no dan señal desde hace 30 horas; puede ser el límite de uso o un corte de la suscripción.",
    "quien": "emi",
-   "desde": "2026-12-14T19:51"
+   "desde": "2027-01-01T14:00"
   }
  ],
  "reparaciones": {
@@ -148,7 +148,7 @@
    "rutinas",
    "vence-0"
   ],
-  "huella": "23cdd6e3dff33a8b"
+  "huella": "a3bce4b40e74fdc8"
  },
  "decisiones": [
   {
