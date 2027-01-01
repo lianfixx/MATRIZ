@@ -1,12 +1,12 @@
 # Vigilante de las automatizaciones
 
-Última novedad registrada el 01/01/2027 a las 16:00 (hora de México). 11 en orden, 1 en espera, 1 con atención y 1 con falla.
+Última novedad registrada el 01/01/2027 a las 17:00 (hora de México). 11 en orden, 1 en espera, 1 con atención y 1 con falla.
 
 Lo escribe `tools/vigilante.py` en cada vuelta de «Actualizar la Matriz». Cómo funciona: `docs/VIGILANTE.md`.
 
 ## Qué necesita atención
 
-- **Rutinas de Claude (suscripción)** · Falla (necesita a Emi). Las rutinas de Claude no dan señal desde hace 32 horas; puede ser el límite de uso o un corte de la suscripción. Desde 01/01 a las 14:00.
+- **Rutinas de Claude (suscripción)** · Falla (necesita a Emi). Las rutinas de Claude no dan señal desde hace 33 horas; puede ser el límite de uso o un corte de la suscripción. Desde 01/01 a las 14:00.
 - **Renovación de la conexión Claude–box** · Atención (necesita a Emi). Vence en 6 día(s), el 07/01/2027. Desde 28/12 a las 00:03.
 
 ## Decisiones que esperan a Emi
@@ -23,7 +23,7 @@ No se vigila ni se relanza. Cómo reactivarlo: `docs/continuidad/PAUSAR_UN_TRABA
 
 | Área | Qué | Estado | Detalle |
 | --- | --- | --- | --- |
-| Claude | Rutinas de Claude (suscripción) | Falla | Las rutinas de Claude no dan señal desde hace 32 horas; puede ser el límite de uso o un corte de la suscripción. |
+| Claude | Rutinas de Claude (suscripción) | Falla | Las rutinas de Claude no dan señal desde hace 33 horas; puede ser el límite de uso o un corte de la suscripción. |
 | DOF | Lector del DOF por API | En orden | Su turno del miércoles 30/12 corrió bien. |
 | Matriz | Bucle de la Matriz (cada 10 minutos) | En orden | Corre sin huecos. |
 | Matriz | Guardián (revisión diaria de seguridad) | En orden | Revisó hoy. |
