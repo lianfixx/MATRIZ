@@ -57,13 +57,13 @@ Yohualli Emiliano García Milla («Emi»). Abogado en México, no programador: q
 | Castorena | 5 | 22 | 60 | 2 | 0 | 0 |
 | MILLA ABOGADOS | 5 | 0 | 0 | 58 | 0 | 0 |
 | Acción Tlalnepantla | 1 | 0 | 5 | 8 | 0 | 0 |
-| Contenido y video | 8 | 11 | 9 | 1 | 0 | 0 |
+| Contenido y video | 8 | 12 | 9 | 0 | 0 | 0 |
 | Estudio | 2 | 0 | 0 | 37 | 0 | 0 |
 | Productos | 2 | 3 | 20 | 4 | 0 | 0 |
 | Herramientas | 6 | 6 | 13 | 1 | 0 | 0 |
 | Sitios web | 3 | 6 | 26 | 2 | 0 | 0 |
 
-Quién trabajó en los últimos 60 días (commits): Claude 958, Emi 130, GitHub Actions 110, ChatGPT · Codex 36.
+Quién trabajó en los últimos 60 días (commits): Claude 958, Emi 130, GitHub Actions 111, ChatGPT · Codex 36.
 
 Vencimientos: Renovación de la conexión Claude–box el 7 ene 2027; Token de GitHub «MATRIZ lectura» el 9 feb 2027; Token de GitHub «MATRIZ escritura» (edición desde el panel) el 12 nov 2027; Llave de GitHub «Matriz administración (Claude)» el 12 nov 2027; Llave de Cloudflare «Matriz administración (Claude)» el 12 nov 2027.
 
@@ -175,7 +175,7 @@ Creación de videos y contenido: Vox Studio, Pizarra Studio, MILLA Video Studio,
   - Método, motor y memoria para hacer las historias de Instagram de Emi con cualquier IA: la IA pregunta, propone y dibuja; Emi decide.
   - Último: 27 dic 2026 · Revisión semanal del nicho (21 al 27 de diciembre) · Claude Code (sesión en la nube, tarea programada)
   - Pendiente: catalogar las 11 fotos de `personal/_fotos` al pedirse la primera secuencia; la box de Emi sigue sin saldo; Emi no ha respondido si la revisión semanal sigue o se pausa.
-- **REDES** (público) · https://github.com/lianfixx/REDES · último cambio 31 dic 2026 · skills: matriz-redes
+- **REDES** (público) · https://github.com/lianfixx/REDES · último cambio 1 ene 2027 · skills: matriz-redes
   - La capa de decisión por encima de las skills de cada red (X, LinkedIn, TikTok, Instagram) y de video (Vox Studio, Pizarra Studio, Editor Studio, MILLA Video Studio, Historias Studio). Registra las ideas, decide en qué red y formato sale cada una, arma el calendario de todas…
   - Último: 15 dic 2026 · Revisión botón por botón y guía del panel · Claude Code (claude-opus-5-5), tarea «Llevar segundo factor y revisión completa a tus otros paneles» del canal indep-castorena
   - Pendiente: nada.

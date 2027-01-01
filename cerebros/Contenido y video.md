@@ -1,7 +1,7 @@
 ---
 tipo: "cerebro"
 repos: 8
-ultimo_cambio: 2026-12-31
+ultimo_cambio: 2027-01-01
 tags:
   - "cerebro"
 generado: "tools/generar.py · no editar a mano: se reescribe cada día"
@@ -18,7 +18,7 @@ Parte de la [[MATRIZ]].
 - [[VIDEOS-IA-SKILL-MILLA|VIDEOS-IA-SKILL-MILLA]] · público · 11 dic 2026 · 4 skill(s)
 - [[X|X]] · público · 29 dic 2026 · 1 skill(s)
 - [[HISTORIAS|HISTORIAS-]] · público · 28 dic 2026 · 1 skill(s)
-- [[REDES|REDES]] · público · 31 dic 2026 · 1 skill(s)
+- [[REDES|REDES]] · público · 1 ene 2027 · 1 skill(s)
 - [[Instagram|Instagram]] · público · 13 nov 2026 · 1 skill(s)
 - [[TikTok|TikTok]] · público · 6 dic 2026 · 1 skill(s)
 - [[LinkedIn|LinkedIn]] · público · 31 dic 2026 · 1 skill(s)
