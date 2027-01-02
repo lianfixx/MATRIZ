@@ -2844,7 +2844,7 @@
     ]
   },
   "vigilante": {
-    "revisado": "2027-01-01T18:00:55-0600",
+    "revisado": "2027-01-01T19:00:55-0600",
     "resumen": {
       "ok": 11,
       "pendiente": 1,
@@ -2947,7 +2947,7 @@
         "area": "Claude",
         "nombre": "Rutinas de Claude (suscripción)",
         "estado": "falla",
-        "detalle": "Las rutinas de Claude no dan señal desde hace 34 horas; puede ser el límite de uso o un corte de la suscripción.",
+        "detalle": "Las rutinas de Claude no dan señal desde hace 35 horas; puede ser el límite de uso o un corte de la suscripción.",
         "quien": "emi"
       }
     ]
