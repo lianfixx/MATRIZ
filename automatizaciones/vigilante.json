@@ -1,6 +1,6 @@
 {
  "formato": "vigilante-v1",
- "revisado": "2027-01-02T03:00:53-0600",
+ "revisado": "2027-01-02T04:00:42-0600",
  "resumen": {
   "ok": 11,
   "pendiente": 1,
@@ -130,7 +130,7 @@
    "area": "Claude",
    "nombre": "Rutinas de Claude (suscripción)",
    "estado": "falla",
-   "detalle": "Las rutinas de Claude no dan señal desde hace 43 horas; puede ser el límite de uso o un corte de la suscripción.",
+   "detalle": "Las rutinas de Claude no dan señal desde hace 44 horas; puede ser el límite de uso o un corte de la suscripción.",
    "quien": "emi",
    "desde": "2027-01-01T14:00"
   }
@@ -148,7 +148,7 @@
    "rutinas",
    "vence-0"
   ],
-  "huella": "23ed173c1be47451"
+  "huella": "4734a5c7fde83782"
  },
  "decisiones": [
   {
