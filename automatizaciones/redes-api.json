@@ -1,13 +1,13 @@
 {
  "formato": "redes-api-v1",
- "fecha": "2027-01-01",
+ "fecha": "2027-01-02",
  "estado": "sin_novedades",
  "motivo": "",
  "inspiraciones": 0,
  "notas": 0,
  "usos": [],
  "costo_usd": 0,
- "run_id": "53097767208",
+ "run_id": "53257372425",
  "sync_pendientes": [],
  "sync_pendiente": false
 }
